@@ -1,0 +1,72 @@
+[
+  {
+    "id": "trash-panda",
+    "word": "trash panda",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "A raccoon.",
+    "backstory": "Internet slang that made the dictionary among 1,400 September additions.",
+    "tags": ["Slang"],
+    "source": {
+      "dictionary": "merriam-webster",
+      "url": "https://www.merriam-webster.com/dictionary/trash%20panda"
+    }
+  },
+  {
+    "id": "vibe-coding",
+    "word": "vibe coding",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "Writing computer code by describing what you want to an AI.",
+    "backstory": "From “vibe” + “coding”; one of the year’s defining tech terms.",
+    "tags": ["Tech"],
+    "source": {
+      "dictionary": "merriam-webster",
+      "url": "https://www.merriam-webster.com/dictionary/vibe%20coding"
+    }
+  },
+  {
+    "id": "looksmaxxing",
+    "word": "looksmaxxing",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "Trying to maximise your physical attractiveness, sometimes by extreme or dangerous means.",
+    "backstory": "From looks + maxxing; a social-media word now in print.",
+    "tags": ["Social media"],
+    "source": {
+      "dictionary": "merriam-webster",
+      "url": "https://www.merriam-webster.com/dictionary/looksmaxxing"
+    }
+  },
+  {
+    "id": "glow-up",
+    "word": "glow-up",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "A dramatic improvement in someone’s appearance, style or prospects.",
+    "backstory": "First a social-media staple; now a dictionary headword.",
+    "tags": ["Social media"],
+    "source": {
+      "dictionary": "merriam-webster",
+      "url": "https://www.merriam-webster.com/dictionary/glow-up"
+    }
+  },
+  {
+    "id": "parasocial",
+    "word": "parasocial",
+    "partOfSpeech": "adjective",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "Relating to a one-sided emotional bond with someone you don’t actually know.",
+    "backstory": "From psychology; mainstreamed by influencer culture.",
+    "tags": ["Psychology"],
+    "source": {
+      "dictionary": "merriam-webster",
+      "url": "https://www.merriam-webster.com/dictionary/parasocial"
+    }
+  }
+]

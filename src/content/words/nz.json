@@ -1,0 +1,72 @@
+[
+  {
+    "id": "crate-day",
+    "word": "Crate Day",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "The first Saturday of December, when Kiwis celebrate the start of summer by sharing crates of beer.",
+    "backstory": "Recorded since 2006; a radio-station promotion helped turn it into a national ritual.",
+    "tags": ["Kiwi tradition"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=Crate%20Day"
+    }
+  },
+  {
+    "id": "hospo",
+    "word": "hospo",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "Short for hospitality: the bars, cafés and hotels we eat and drink in — and the people who work in them.",
+    "backstory": "From 1995; used for the whole industry, a worker, or a single venue.",
+    "tags": ["Clipped word"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=hospo"
+    }
+  },
+  {
+    "id": "streety",
+    "word": "streety",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "A homeless person living on the streets.",
+    "backstory": "Recorded from 1987; a very New Zealand shortening with a blunt edge.",
+    "tags": ["Slang"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=streety"
+    }
+  },
+  {
+    "id": "unco",
+    "word": "unco",
+    "partOfSpeech": "adj. & noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "Clumsy or awkward, all elbows and knees — from “uncoordinated”.",
+    "backstory": "Recorded from 1984; shared with Australian English and usually said with affection.",
+    "tags": ["Said with affection"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=unco"
+    }
+  },
+  {
+    "id": "whakapapa",
+    "word": "whakapapa",
+    "partOfSpeech": "verb & noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "To trace your ancestry or recite your lineage; also the genealogy itself.",
+    "backstory": "The noun dates to 1880; the verb, first recorded in 1990, is new to the OED.",
+    "tags": ["Māori loanword"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=whakapapa"
+    }
+  }
+]

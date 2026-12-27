@@ -1,0 +1,86 @@
+[
+  {
+    "id": "doover",
+    "word": "doover",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "A thingummy: the word for whatever-it-is when you can’t remember its name.",
+    "backstory": "From “dooverlackie” — the classic Australian placeholder.",
+    "tags": ["Slang"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=doover"
+    }
+  },
+  {
+    "id": "saltie",
+    "word": "saltie",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "A saltwater crocodile.",
+    "backstory": "Often paired with “freshie”, a freshwater crocodile.",
+    "tags": ["Wildlife"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=saltie"
+    }
+  },
+  {
+    "id": "snot-block",
+    "word": "snot block",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "A vanilla slice: pastry, thick custard and icing.",
+    "backstory": "Named for the wobbly custard.",
+    "tags": ["Food"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=snot%20block"
+    }
+  },
+  {
+    "id": "yeah-nah",
+    "word": "yeah nah",
+    "partOfSpeech": "adverb",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "Australian for “no” — or a resigned “fair enough”, depending on the tone.",
+    "backstory": "Also common in New Zealand English; the meaning lives in the intonation.",
+    "tags": ["Phrase"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=yeah%20nah"
+    }
+  },
+  {
+    "id": "flannie",
+    "word": "flannie",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "A flannel shirt.",
+    "backstory": "One of 17 Australian words added in the June 2026 update.",
+    "tags": ["Clipped word"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=flannie"
+    }
+  },
+  {
+    "id": "grey-nomad",
+    "word": "grey nomad",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "A retiree touring Australia in a caravan or camper.",
+    "backstory": "A sun-seeking migration with its own dictionary entry.",
+    "tags": ["Lifestyle"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=grey%20nomad"
+    }
+  }
+]

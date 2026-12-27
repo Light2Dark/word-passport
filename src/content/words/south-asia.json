@@ -1,0 +1,58 @@
+[
+  {
+    "id": "karahi",
+    "word": "karahi",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "A deep cooking pot — and the curry cooked and served in it.",
+    "backstory": "From Urdu and Hindi; also spelled kadai.",
+    "tags": ["Food"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=karahi"
+    }
+  },
+  {
+    "id": "nihari",
+    "word": "nihari",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "A slow-cooked meat stew, traditionally eaten for breakfast.",
+    "backstory": "From Urdu; one of 11 South Asian English additions.",
+    "tags": ["Food"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=nihari"
+    }
+  },
+  {
+    "id": "alpana",
+    "word": "alpana",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "Traditional Bengali folk art: patterns painted on floors and walls.",
+    "backstory": "From Bengali; still made for festivals.",
+    "tags": ["Art"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=alpana"
+    }
+  },
+  {
+    "id": "out-of-station",
+    "word": "out of station",
+    "partOfSpeech": "phrase",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "Away from home or out of town.",
+    "backstory": "Indian English; also heard in East and West Africa.",
+    "tags": ["Phrase"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=out%20of%20station"
+    }
+  }
+]

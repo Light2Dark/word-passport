@@ -1,0 +1,58 @@
+[
+  {
+    "id": "chippy-sauce",
+    "word": "chippy sauce",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "Edinburgh’s chip-shop sauce: brown sauce thinned with malt vinegar.",
+    "backstory": "A local condiment now with its own dictionary entry.",
+    "tags": ["Food"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=chippy%20sauce"
+    }
+  },
+  {
+    "id": "rowie",
+    "word": "rowie",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "A flaky, buttery bread roll from Aberdeen.",
+    "backstory": "Also known as a buttery — the name depends on where you are.",
+    "tags": ["Food"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=rowie"
+    }
+  },
+  {
+    "id": "toorie",
+    "word": "toorie",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "The pom-pom on top of a tam o’ shanter.",
+    "backstory": "From Scots; one of nine Scottish English additions.",
+    "tags": ["Scots"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=toorie"
+    }
+  },
+  {
+    "id": "scaffie",
+    "word": "scaffie",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "A street cleaner or refuse collector.",
+    "backstory": "Scots slang; recorded in the June 2026 update.",
+    "tags": ["Slang"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=scaffie"
+    }
+  }
+]

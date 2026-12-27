@@ -1,0 +1,103 @@
+@import "@fontsource-variable/fraunces/full.css";
+@import "@fontsource-variable/fraunces/full-italic.css";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/jetbrains-mono";
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f4eee2;
+  --color-paper-deep: #ece3d2;
+  --color-card: #fffcf5;
+  --color-ink: #1c1a17;
+  --color-ink-soft: #3d382f;
+  --color-muted: #6e6657;
+  --color-cream: #fff7e8;
+  --color-orange: #ff5a2a;
+  --color-orange-deep: #d9481f;
+  --color-yellow: #ffc93c;
+  --color-blue: #2f55f5;
+  --font-display:
+    "Fraunces Variable", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-sans:
+    "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --shadow-pop-sm: 2px 2px 0 var(--color-ink);
+  --shadow-pop: 3px 3px 0 var(--color-ink);
+  --shadow-pop-lg: 5px 5px 0 var(--color-ink);
+  --shadow-pop-xl: 8px 8px 0 var(--color-ink);
+  --breakpoint-desk: 60rem;
+  --breakpoint-wide: 61.25rem;
+  --animate-pop: pop 1s ease 1;
+
+  @keyframes pop {
+    0% {
+      transform: scale(1);
+    }
+
+    25% {
+      transform: scale(1.04) rotate(-0.8deg);
+      box-shadow: 6px 6px 0 var(--color-ink);
+    }
+
+    100% {
+      transform: scale(1);
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-paper);
+    background-image: radial-gradient(
+      color-mix(in srgb, var(--color-ink) 7%, transparent) 1px,
+      transparent 1.2px
+    );
+    background-size: 22px 22px;
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: var(--color-yellow);
+    color: var(--color-ink);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@utility marker-highlight {
+  background: linear-gradient(
+    180deg,
+    transparent 60%,
+    var(--color-yellow) 60%,
+    var(--color-yellow) 91%,
+    transparent 91%
+  );
+  padding-inline: 0.05em;
+  margin-inline: -0.05em;
+  box-decoration-break: clone;
+}
+
+@utility ticker-fade {
+  mask-image: linear-gradient(90deg, #000 86%, transparent);
+}

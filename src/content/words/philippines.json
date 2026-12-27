@@ -1,0 +1,72 @@
+[
+  {
+    "id": "boodle-fight",
+    "word": "boodle fight",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "A communal meal spread over banana leaves and eaten with the hands.",
+    "backstory": "An army tradition turned Filipino feast.",
+    "tags": ["Food"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=boodle%20fight"
+    }
+  },
+  {
+    "id": "bunso",
+    "word": "bunso",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "The youngest child in the family.",
+    "backstory": "From Tagalog; one of seven Philippine English additions.",
+    "tags": ["Tagalog loanword"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=bunso"
+    }
+  },
+  {
+    "id": "inasal",
+    "word": "inasal",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "Grilled, marinated chicken — a Filipino barbecue staple.",
+    "backstory": "From Hiligaynon; best with rice and a vinegar dip.",
+    "tags": ["Food"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=inasal"
+    }
+  },
+  {
+    "id": "palengke",
+    "word": "palengke",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "A market.",
+    "backstory": "From Tagalog; the word you’ll see on every jeepney route.",
+    "tags": ["Tagalog loanword"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=palengke"
+    }
+  },
+  {
+    "id": "pinay",
+    "word": "Pinay",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "A Filipina woman.",
+    "backstory": "From “Pilipina”; the male counterpart is Pinoy.",
+    "tags": ["Tagalog loanword"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=Pinay"
+    }
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "agak-agak",
+    "word": "agak-agak",
+    "partOfSpeech": "noun & verb",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "A rough estimate; to estimate by feel rather than measuring.",
+    "backstory": "From Malay; the word every home cook needs — “agak-agak the salt”.",
+    "tags": ["Malay loanword"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=agak-agak"
+    }
+  },
+  {
+    "id": "jialat",
+    "word": "jialat",
+    "partOfSpeech": "adjective",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "Terrible, exhausting, in a bad way.",
+    "backstory": "From Hokkien; common in Singlish and Manglish.",
+    "tags": ["Singlish"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=jialat"
+    }
+  },
+  {
+    "id": "kaypoh",
+    "word": "kaypoh",
+    "partOfSpeech": "adjective & noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "Nosy; a busybody.",
+    "backstory": "From Hokkien; also used as a verb — to poke your nose in.",
+    "tags": ["Singlish"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=kaypoh"
+    }
+  },
+  {
+    "id": "assam-laksa",
+    "word": "assam laksa",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "A sour, fish-based noodle dish from Penang.",
+    "backstory": "Malay asam means tamarind; one of 14 new regional entries.",
+    "tags": ["Food"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=assam%20laksa"
+    }
+  },
+  {
+    "id": "ice-kacang",
+    "word": "ice kacang",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "Shaved ice doused in syrup and piled with sweet toppings.",
+    "backstory": "From Malay kacang, bean — for the beans hiding underneath.",
+    "tags": ["Food"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=ice%20kacang"
+    }
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "dan-tat",
+    "word": "dan tat",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "An egg tart — a cha chaan teng staple.",
+    "backstory": "From Cantonese; one of six Hong Kong English additions.",
+    "tags": ["Cantonese loanword"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=dan%20tat"
+    }
+  },
+  {
+    "id": "lap-sap",
+    "word": "lap sap",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "Rubbish; garbage.",
+    "backstory": "From Cantonese laap saap.",
+    "tags": ["Cantonese loanword"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=lap%20sap"
+    }
+  },
+  {
+    "id": "people-mountain-people-sea",
+    "word": "people mountain people sea",
+    "partOfSpeech": "phrase",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "A huge, teeming crowd.",
+    "backstory": "A word-for-word rendering of a Cantonese idiom.",
+    "tags": ["Phrase"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=people%20mountain%20people%20sea"
+    }
+  },
+  {
+    "id": "pineapple-bun",
+    "word": "pineapple bun",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "A sweet, crackle-topped bun from Hong Kong — it contains no pineapple.",
+    "backstory": "Named for its golden, cracked crust.",
+    "tags": ["Food"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=pineapple%20bun"
+    }
+  },
+  {
+    "id": "yin-yeung",
+    "word": "yin yeung",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "A Hong Kong café drink that mixes coffee and milk tea.",
+    "backstory": "From Cantonese; literally “yin-yang”.",
+    "tags": ["Cantonese loanword"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=yin%20yeung"
+    }
+  }
+]

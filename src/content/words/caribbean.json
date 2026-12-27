@@ -1,0 +1,72 @@
+[
+  {
+    "id": "douen",
+    "word": "douen",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "A folk spirit: the ghost of a child who died before baptism, said to lure children into the forest.",
+    "backstory": "From Trinidad and Tobago folklore; a variant of Spanish duende.",
+    "tags": ["Folklore"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=douen"
+    }
+  },
+  {
+    "id": "jablesse",
+    "word": "jablesse",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "A malevolent, shape-shifting female spirit with one cloven hoof.",
+    "backstory": "From French diablesse; a fixture of Trinidadian folklore.",
+    "tags": ["Folklore"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=jablesse"
+    }
+  },
+  {
+    "id": "vex-money",
+    "word": "vex money",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "Emergency money a woman keeps tucked away for a rainy day.",
+    "backstory": "Recorded in Caribbean English for decades; now in the OED.",
+    "tags": ["Everyday"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=vex%20money"
+    }
+  },
+  {
+    "id": "hornerman",
+    "word": "hornerman",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "An unfaithful man, or a man seeing someone else’s partner.",
+    "backstory": "Recorded in Trinidad and Tobago since 1975.",
+    "tags": ["Trinidad & Tobago"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=hornerman"
+    }
+  },
+  {
+    "id": "peanut-punch",
+    "word": "peanut punch",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "A rich, frothy peanut drink.",
+    "backstory": "A Christmas staple in Trinidad and across the Caribbean.",
+    "tags": ["Food"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=peanut%20punch"
+    }
+  }
+]

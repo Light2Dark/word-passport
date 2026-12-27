@@ -1,0 +1,58 @@
+[
+  {
+    "id": "hamma",
+    "word": "hamma",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "Friend; also a warm term of address — “Hey, hamma!”",
+    "backstory": "Recorded from 1980; origin unknown, though it sounds like “hammer”.",
+    "tags": ["Bermudian English"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=hamma"
+    }
+  },
+  {
+    "id": "bimpert",
+    "word": "bimpert",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "A stupid or foolish person.",
+    "backstory": "First seen in 2009; origin unknown.",
+    "tags": ["Bermudian English"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=bimpert"
+    }
+  },
+  {
+    "id": "shadeesh",
+    "word": "shadeesh",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "A spicy pork sausage — Bermuda’s chorizo.",
+    "backstory": "From Portuguese chouriço, via Azorean settlers; first seen in 2010.",
+    "tags": ["Food"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=shadeesh"
+    }
+  },
+  {
+    "id": "to-cut-someones-tail",
+    "word": "to cut someone’s tail",
+    "partOfSpeech": "phrase",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "To punish someone physically or beat them up.",
+    "backstory": "The earliest quotation is from Trinidadian writer Samuel Selvon, 1956.",
+    "tags": ["Phrase"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=to%20cut%20someone%E2%80%99s%20tail"
+    }
+  }
+]

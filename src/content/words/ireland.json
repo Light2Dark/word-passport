@@ -1,0 +1,72 @@
+[
+  {
+    "id": "skanger",
+    "word": "skanger",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "A scruffy, working-class young person — Dublin slang.",
+    "backstory": "One of 12 Irish English additions in March 2026.",
+    "tags": ["Slang"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=skanger"
+    }
+  },
+  {
+    "id": "full-irish",
+    "word": "full Irish",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "A full Irish breakfast: rashers, sausage, egg, pudding, toast and more.",
+    "backstory": "The phrase now stands on its own, no “breakfast” needed.",
+    "tags": ["Food"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=full%20Irish"
+    }
+  },
+  {
+    "id": "erin-go-bragh",
+    "word": "Erin go Bragh",
+    "partOfSpeech": "interjection",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "Ireland forever!",
+    "backstory": "An anglicised Irish slogan, now listed as an Irish English expression.",
+    "tags": ["Phrase"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=Erin%20go%20Bragh"
+    }
+  },
+  {
+    "id": "back-to-porridge",
+    "word": "back to porridge",
+    "partOfSpeech": "phrase",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "Back to work or routine after a break.",
+    "backstory": "An Irish way of saying the holiday is over.",
+    "tags": ["Phrase"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=back%20to%20porridge"
+    }
+  },
+  {
+    "id": "gubu",
+    "word": "GUBU",
+    "partOfSpeech": "noun & adjective",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "Grotesque, unbelievable, bizarre and unprecedented — chaotic and absurd.",
+    "backstory": "An acronym coined in 1982 during a notorious Irish scandal.",
+    "tags": ["Acronym"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=GUBU"
+    }
+  }
+]

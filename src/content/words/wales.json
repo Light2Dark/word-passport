@@ -1,0 +1,86 @@
+[
+  {
+    "id": "twpsyn",
+    "word": "twpsyn",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "An idiot or a fool.",
+    "backstory": "Recorded from 1941; a Welsh loanword with a very direct meaning.",
+    "tags": ["Welsh loanword"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=twpsyn"
+    }
+  },
+  {
+    "id": "bwbach",
+    "word": "bwbach",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "A household sprite from Welsh folklore: a helpful, sometimes mischievous goblin that does chores.",
+    "backstory": "The oldest word in this batch, attested from 1724.",
+    "tags": ["Folklore"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=bwbach"
+    }
+  },
+  {
+    "id": "bachgen",
+    "word": "bachgen",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "A boy — also used as a term of endearment.",
+    "backstory": "First attested in 1888; from Welsh.",
+    "tags": ["Welsh loanword"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=bachgen"
+    }
+  },
+  {
+    "id": "boys-bach",
+    "word": "boys bach",
+    "partOfSpeech": "noun & interjection",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "A warm way to address a group of men (or a mixed group) — “lads!” — and an exclamation of surprise.",
+    "backstory": "From the late 19th century; literally “dear boys”.",
+    "tags": ["Phrase"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=boys%20bach"
+    }
+  },
+  {
+    "id": "now-in-a-minute",
+    "word": "now in a minute",
+    "partOfSpeech": "phrase",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "In a moment; very soon — despite sounding like a contradiction.",
+    "backstory": "First attested in 1888; modelled on Welsh phrasing.",
+    "tags": ["Phrase"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=now%20in%20a%20minute"
+    }
+  },
+  {
+    "id": "in-ones-oils",
+    "word": "in one’s oils",
+    "partOfSpeech": "phrase",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "At ease, comfortable, in one’s element.",
+    "backstory": "Recorded from 1900; probably modelled on a Welsh phrase for being in good form.",
+    "tags": ["Phrase"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=in%20one%E2%80%99s%20oils"
+    }
+  }
+]

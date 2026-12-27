@@ -1,0 +1,58 @@
+[
+  {
+    "id": "kitty-corner",
+    "word": "kitty-corner",
+    "partOfSpeech": "adjective & adverb",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "Diagonally opposite.",
+    "backstory": "Canadian English; also heard as catty-corner.",
+    "tags": ["Canadian English"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=kitty-corner"
+    }
+  },
+  {
+    "id": "point-form",
+    "word": "point form",
+    "partOfSpeech": "noun & adverb",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "In bullet points.",
+    "backstory": "A Canadian classroom staple.",
+    "tags": ["Canadian English"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=point%20form"
+    }
+  },
+  {
+    "id": "land-acknowledgement",
+    "word": "land acknowledgement",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "A formal statement recognising the Indigenous peoples of the land where an event takes place.",
+    "backstory": "Now routine at Canadian events and institutions.",
+    "tags": ["Current affairs"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=land%20acknowledgement"
+    }
+  },
+  {
+    "id": "cashspiel",
+    "word": "cashspiel",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "A curling bonspiel with cash prizes.",
+    "backstory": "Canadian English; curling’s answer to a prize tournament.",
+    "tags": ["Sport"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=cashspiel"
+    }
+  }
+]

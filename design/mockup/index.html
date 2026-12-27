@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Word Passport — new English words of 2026, by country (mockup)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F4EEE2;
+    --paper-2:#ECE3D2;
+    --card:#FFFCF5;
+    --ink:#1C1A17;
+    --ink-2:#3D382F;
+    --muted:#6E6657;
+    --line:rgba(28,26,23,.16);
+    --orange:#FF5A2A;
+    --orange-deep:#D9481F;
+    --yellow:#FFC93C;
+    --blue:#2F55F5;
+    --cream:#FFF7E8;
+    --serif:"Fraunces","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background-color:var(--paper);
+    background-image:radial-gradient(rgba(28,26,23,.07) 1px, transparent 1.2px);
+    background-size:22px 22px;
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:16px;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  a{color:inherit}
+  .container{width:min(1120px, calc(100% - 40px));margin-inline:auto}
+  @media (max-width:560px){ .container{width:calc(100% - 28px)} }
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    position:sticky;top:0;z-index:40;
+    background:rgba(244,238,226,.88);
+    backdrop-filter:blur(10px);
+    border-bottom:1.5px solid var(--line);
+  }
+  .topbar-in{display:flex;align-items:center;justify-content:space-between;gap:14px;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+  .brand-mark{
+    width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--cream);
+    display:grid;place-items:center;font-family:var(--serif);font-weight:800;font-size:19px;line-height:1;flex:none;
+    box-shadow:2px 2px 0 var(--orange);
+  }
+  .brand-name{font-family:var(--serif);font-weight:700;font-size:20px;letter-spacing:-.01em;white-space:nowrap}
+  .brand-tag{
+    font:700 9.5px/1 var(--mono);text-transform:uppercase;letter-spacing:.1em;
+    padding:5px 7px;border-radius:999px;background:var(--yellow);border:1.5px solid var(--ink);white-space:nowrap;
+  }
+  .nav{display:flex;align-items:center;gap:22px}
+  .nav a{font-size:14px;font-weight:600;color:var(--ink-2);text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}
+  .nav a:hover{color:var(--ink);border-color:var(--ink)}
+  @media (max-width:780px){ .nav a{display:none} }
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    font:700 14px/1 var(--sans);padding:11px 17px;border-radius:999px;
+    border:2px solid var(--ink);cursor:pointer;text-decoration:none;
+    color:var(--ink);background:var(--card);white-space:nowrap;
+    transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+  }
+  .btn:hover{transform:translate(-1.5px,-1.5px);box-shadow:3px 3px 0 var(--ink)}
+  .btn:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+  .btn-ink{background:var(--ink);color:var(--cream)}
+  .btn-ink:hover{background:#000;box-shadow:3px 3px 0 var(--orange)}
+  .btn-ghost{background:transparent}
+  .btn-sm{padding:9px 14px;font-size:13px}
+
+  /* ---------- hero ---------- */
+  .hero{display:grid;grid-template-columns:1.06fr .94fr;gap:34px;align-items:center;padding:42px 0 26px}
+  .kicker{
+    display:flex;align-items:center;gap:9px;margin:0 0 18px;
+    font:700 11.5px/1 var(--sans);text-transform:uppercase;letter-spacing:.14em;color:var(--ink-2);
+  }
+  .kicker-dot{width:8px;height:8px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 4px rgba(255,90,42,.16);flex:none}
+  h1{
+    font-family:var(--serif);font-weight:700;font-size:clamp(40px,5.3vw,67px);line-height:.99;
+    letter-spacing:-.028em;margin:0 0 20px;text-wrap:balance;
+  }
+  h1 em{
+    font-style:italic;font-weight:600;
+    background:linear-gradient(transparent 60%, var(--yellow) 60%, var(--yellow) 91%, transparent 91%);
+    padding:0 .05em;margin:0 -.05em;
+  }
+  .lede{font-size:17px;line-height:1.56;color:var(--ink-2);max-width:46ch;margin:0 0 26px}
+  .picker-row{display:flex;align-items:stretch;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .picker{
+    flex:1 1 250px;max-width:360px;min-width:230px;
+    background:var(--card);border:2px solid var(--ink);border-radius:16px;
+    padding:9px 14px 9px 15px;box-shadow:3px 3px 0 var(--ink);
+    display:flex;flex-direction:column;gap:2px;
+  }
+  .picker:focus-within{outline:3px solid rgba(47,85,245,.4);outline-offset:2px}
+  .picker label{font:700 9.5px/1 var(--mono);text-transform:uppercase;letter-spacing:.14em;color:var(--muted)}
+  .picker-control{display:flex;align-items:center;gap:9px;position:relative}
+  .picker-flag{font-size:23px;line-height:1;flex:none;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+  .picker select{
+    appearance:none;-webkit-appearance:none;border:0;background:transparent;width:100%;
+    font:700 18px/1.25 var(--sans);color:var(--ink);padding:3px 26px 3px 0;cursor:pointer;outline:none;
+  }
+  .chev{position:absolute;right:0;top:50%;transform:translateY(-50%);width:16px;height:16px;pointer-events:none}
+  .hint{display:flex;gap:6px;align-items:flex-start;margin:11px 0 0;font-size:13px;color:var(--muted);line-height:1.4}
+  .hint .pin{flex:none;font-size:13px}
+  .fineprint{display:flex;gap:8px;align-items:center;margin:15px 0 0;font-size:12.5px;color:var(--ink-2)}
+  .fn-badge{
+    flex:none;display:grid;place-items:center;width:19px;height:19px;border-radius:50%;
+    border:1.5px solid var(--ink);font:italic 700 12px/1 var(--serif);
+  }
+
+  /* ---------- hero collage ---------- */
+  .collage{position:relative;height:408px;min-width:0}
+  .ticket{
+    position:absolute;display:flex;flex-direction:column;gap:2px;
+    background:var(--tint);border:2px solid var(--ink);border-radius:15px;
+    padding:13px 15px 11px;box-shadow:5px 5px 0 var(--ink);
+    transform:rotate(var(--rot));transition:transform .25s ease;
+  }
+  .ticket:hover{transform:rotate(var(--rot)) translateY(-5px)}
+  .t-overline{
+    display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-bottom:3px;
+    font:700 9px/1.35 var(--mono);text-transform:uppercase;letter-spacing:.07em;color:rgba(28,26,23,.72);
+  }
+  .t-word{font-family:var(--serif);font-weight:750;font-size:33px;line-height:1.02;letter-spacing:-.02em}
+  .t-def{font-size:12.5px;line-height:1.32;color:var(--ink-2)}
+  .t-foot{
+    display:flex;justify-content:space-between;gap:8px;margin-top:9px;padding-top:7px;
+    border-top:1.5px dashed rgba(28,26,23,.32);
+    font:700 8.5px/1 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:rgba(28,26,23,.62);
+  }
+  .t1{top:0;left:0;width:214px;--tint:#FFE07A;--rot:-6deg;--rot-sm:-2deg;z-index:2}
+  .t2{top:26px;right:0;width:218px;--tint:#CDEBD8;--rot:5deg;--rot-sm:2deg;z-index:3}
+  .t3{bottom:34px;left:14px;width:222px;--tint:#FFD3B8;--rot:3deg;--rot-sm:1.5deg;z-index:4}
+  .t4{bottom:0;right:10px;width:218px;--tint:#D7DDFB;--rot:-4deg;--rot-sm:-1.5deg;z-index:5}
+  .stamp{
+    position:absolute;top:152px;left:50%;width:104px;height:104px;z-index:6;
+    transform:translateX(-50%) rotate(-12deg);filter:drop-shadow(2px 3px 0 rgba(28,26,23,.9));
+  }
+  .stamp-ring{font:700 8.2px var(--mono);letter-spacing:.6px;fill:#1C1A17}
+  .stamp-big{font:800 34px var(--serif);fill:var(--orange-deep)}
+  .stamp-small{font:700 7px var(--mono);letter-spacing:1.2px;fill:#1C1A17}
+
+  @media (max-width:960px){
+    .hero{grid-template-columns:1fr;gap:24px;padding:30px 0 20px}
+    .lede{max-width:58ch}
+    .collage{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:600px}
+    .ticket{position:static;width:auto !important;transform:rotate(var(--rot-sm))}
+    .ticket:hover{transform:rotate(var(--rot-sm)) translateY(-4px)}
+    .stamp{display:none}
+  }
+  @media (max-width:560px){
+    .ticket{padding:11px 12px 10px;border-radius:13px;box-shadow:4px 4px 0 var(--ink)}
+    .t-word{font-size:27px}
+    .t-overline{font-size:8px;letter-spacing:.05em}
+    .t-def{font-size:11.5px}
+    .t-foot{font-size:8px}
+  }
+
+  /* ---------- country section ---------- */
+  .country{padding:22px 0 6px;scroll-margin-top:82px}
+  .country-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+  .country-id{display:flex;align-items:center;gap:14px;min-width:0}
+  .country-flag{
+    min-width:64px;height:64px;padding:0 10px;border-radius:18px;background:var(--card);
+    border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);
+    display:flex;align-items:center;justify-content:center;gap:2px;font-size:30px;line-height:1;flex:none;
+    font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;
+  }
+  .eyebrow{font:700 11px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.13em;color:var(--muted);margin:0 0 4px}
+  .country h2{
+    font-family:var(--serif);font-weight:700;font-size:clamp(32px,3.7vw,46px);line-height:1;letter-spacing:-.022em;margin:0;
+  }
+  .country-side{display:flex;flex-direction:column;align-items:flex-end;gap:9px}
+  .country-count{margin:0;font-size:14.5px;font-weight:600;color:var(--ink-2)}
+  .country-count b{font-weight:800;color:var(--ink)}
+  .country-count .dot{margin:0 6px;color:var(--muted)}
+  .src-link{
+    display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;text-decoration:none;
+    padding:7px 12px;border-radius:999px;border:1.5px solid var(--ink);background:var(--card);
+    transition:background .15s,color .15s,transform .15s;
+  }
+  .src-link:hover{background:var(--ink);color:var(--cream);transform:translateY(-1px)}
+  @media (max-width:640px){
+    .country-side{align-items:flex-start}
+  }
+
+  .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+  @media (max-width:980px){ .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px} }
+  @media (max-width:600px){ .cards{grid-template-columns:1fr} }
+
+  .card{
+    position:relative;display:flex;flex-direction:column;min-width:0;
+    background:var(--tint);border:2px solid var(--ink);border-radius:22px;
+    padding:19px 19px 17px;box-shadow:5px 5px 0 var(--ink);cursor:pointer;
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .card:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)}
+  .card:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+  .card-top{display:flex;align-items:center;gap:7px;margin-bottom:11px;flex-wrap:wrap}
+  .idx{font:700 11px/1 var(--mono);color:rgba(28,26,23,.5);letter-spacing:.04em;margin-right:1px}
+  .pill{
+    font:600 11px/1 var(--sans);padding:5px 9px;border-radius:999px;
+    border:1.5px solid var(--ink);background:rgba(255,255,255,.55);white-space:nowrap;
+  }
+  .qbadge{margin-left:auto;font:700 10px/1 var(--mono);text-transform:uppercase;letter-spacing:.07em;color:rgba(28,26,23,.66);white-space:nowrap}
+  .word{
+    font-family:var(--serif);font-weight:750;font-size:clamp(30px,3vw,39px);line-height:1.02;
+    letter-spacing:-.022em;margin:0 0 10px;overflow-wrap:anywhere;
+  }
+  .gloss{margin:0 0 12px;font-size:15px;line-height:1.46;color:var(--ink-2)}
+  .why{margin:0 0 15px;padding-top:10px;border-top:1.5px dashed rgba(28,26,23,.3)}
+  .why b{
+    display:block;font:700 9.5px/1 var(--sans);letter-spacing:.13em;text-transform:uppercase;
+    color:rgba(28,26,23,.6);margin-bottom:4px;
+  }
+  .why span{display:block;font-size:13px;line-height:1.43;color:var(--ink-2)}
+  .chart{margin-top:auto}
+  .chart-head{
+    display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:3px;
+    font:700 10px/1.2 var(--mono);text-transform:uppercase;letter-spacing:.05em;color:rgba(28,26,23,.62);
+  }
+  .spark{display:block;width:100%;height:auto;overflow:visible}
+  .months{
+    display:flex;justify-content:space-between;padding:2px 5px 0;
+    font:700 8.5px/1 var(--mono);color:rgba(28,26,23,.42);
+  }
+  .no-trend{
+    margin-top:auto;display:flex;flex-direction:column;gap:3px;
+    border:1.5px dashed rgba(28,26,23,.32);border-radius:13px;padding:11px 12px;
+    font-size:12px;line-height:1.35;color:rgba(28,26,23,.62);
+  }
+  .no-trend strong{color:var(--ink-2);font-weight:700}
+  .card-links{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+  .link-pill{
+    display:inline-flex;align-items:center;gap:4px;
+    font:700 12px/1 var(--sans);padding:8px 11px;border-radius:999px;
+    border:1.5px solid var(--ink);text-decoration:none;color:var(--ink);
+    background:rgba(255,255,255,.55);transition:background .15s,color .15s;white-space:nowrap;
+  }
+  .link-pill:hover{background:var(--ink);color:var(--cream)}
+  .link-pill.primary{background:var(--ink);color:var(--cream)}
+  .link-pill.primary:hover{background:#000}
+
+  /* ---------- world strip ---------- */
+  .world{padding:40px 0 8px;scroll-margin-top:82px}
+  .section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap;margin-bottom:17px}
+  .section-head h2{
+    font-family:var(--serif);font-weight:700;font-size:clamp(28px,3.3vw,40px);line-height:1.03;letter-spacing:-.022em;margin:0;
+  }
+  .section-sub{max-width:44ch;margin:0;font-size:14px;line-height:1.5;color:var(--muted)}
+  .world-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+  @media (max-width:980px){ .world-grid{grid-template-columns:repeat(4,minmax(0,1fr))} }
+  @media (max-width:760px){ .world-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px} }
+  @media (max-width:520px){ .world-grid{grid-template-columns:repeat(2,minmax(0,1fr))} }
+  .mini{
+    display:flex;flex-direction:column;align-items:flex-start;gap:1px;text-align:left;min-width:0;
+    padding:11px 12px 10px;border-radius:16px;border:1.5px solid var(--line);
+    background:rgba(255,252,245,.74);cursor:pointer;font-family:var(--sans);color:var(--ink);
+    transition:transform .15s ease, box-shadow .15s ease, border-color .15s ease, background .15s ease;
+  }
+  .mini:hover{border-color:var(--ink);transform:translateY(-2px);box-shadow:3px 3px 0 var(--ink);background:var(--card)}
+  .mini:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+  .mini.active{background:var(--ink);color:var(--cream);border-color:var(--ink);box-shadow:3px 3px 0 var(--orange)}
+  .mini-flag{font-size:19px;line-height:1.15;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+  .mini-name{font-weight:700;font-size:13.5px;line-height:1.22}
+  .mini-word{font-family:var(--serif);font-style:italic;font-size:14.5px;line-height:1.28;color:var(--muted);overflow-wrap:anywhere}
+  .mini-count{font:700 9.5px/1 var(--mono);text-transform:uppercase;letter-spacing:.07em;margin-top:6px;color:var(--muted)}
+  .mini.active .mini-word{color:#DBD2C0}
+  .mini.active .mini-count{color:var(--yellow)}
+  .mini-more{
+    cursor:default;border:1.5px dashed rgba(28,26,23,.34);background:transparent;justify-content:center;
+  }
+  .mini-more:hover{transform:none;box-shadow:none;border-color:rgba(28,26,23,.34);background:transparent}
+  .mini-more .mini-name{font-size:12.5px}
+  .mini-more .mini-word{font-family:var(--sans);font-style:normal;font-size:11.5px;line-height:1.35}
+
+  /* ---------- footer ---------- */
+  .site-footer{background:var(--ink);color:rgba(255,247,232,.72);border-radius:36px 36px 0 0;margin-top:36px;padding:26px 0 34px}
+  .footer-in{border-top:1px solid rgba(255,247,232,.2);padding-top:16px}
+  .site-footer p{margin:0;font-size:14px;line-height:1.7}
+  @media (max-width:600px){ .site-footer{border-radius:26px 26px 0 0;padding:20px 0 28px} }
+
+  /* ---------- flags (PNG flags, emoji only as fallback) ---------- */
+  .flag{display:inline-flex;align-items:center;gap:2px;line-height:1;flex:none}
+  .flag-img{display:inline-block;height:1em;width:auto;border-radius:2px;box-shadow:0 0 0 1px rgba(28,26,23,.18);vertical-align:middle;flex:none}
+  .t-flag .flag-img{height:11px}
+  .picker-flag .flag-img{height:21px}
+  .country-flag .flag-img{height:30px;border-radius:5px}
+  .country-flag .flag{gap:3px}
+  .mini-flag .flag-img{height:17px;border-radius:3px}
+  .modal-flag .flag-img{height:15px}
+
+  /* ---------- modal (word spotlight) ---------- */
+  .modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:20px}
+  .modal.open{display:flex}
+  .modal-backdrop{position:absolute;inset:0;background:rgba(28,26,23,.58);backdrop-filter:blur(3px)}
+  .modal-panel{
+    position:relative;width:min(640px,100%);max-height:680px;overflow:auto;
+    background:var(--card);border:2px solid var(--ink);border-radius:26px;
+    box-shadow:8px 8px 0 var(--ink);padding:26px 28px 24px;
+    animation:pop .2s ease;
+  }
+  @keyframes pop{from{transform:translateY(10px) scale(.985);opacity:0}to{transform:none;opacity:1}}
+  .modal-close{
+    position:absolute;top:15px;right:15px;width:36px;height:36px;border-radius:50%;
+    border:2px solid var(--ink);background:var(--card);font:700 20px/1 var(--sans);
+    display:grid;place-items:center;cursor:pointer;color:var(--ink);
+  }
+  .modal-close:hover{background:var(--yellow)}
+  .modal-top{
+    display:flex;flex-wrap:wrap;align-items:center;gap:7px;padding-right:42px;margin-bottom:14px;
+    font:700 10.5px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);
+  }
+  .modal-flag{font-size:19px;line-height:1;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+  .modal-top .dot{color:var(--muted)}
+  .modal-word{font-family:var(--serif);font-weight:750;font-size:clamp(40px,6vw,58px);line-height:.99;letter-spacing:-.025em;margin:0 0 9px;overflow-wrap:anywhere}
+  .modal-pos{font-size:13px;font-weight:600;color:var(--muted);margin:0 0 15px}
+  .modal-gloss{font-size:19px;line-height:1.45;margin:0 0 14px}
+  .modal-why{font-size:14px;line-height:1.52;color:var(--ink-2);margin:0 0 17px;padding:12px 14px;background:var(--paper);border-radius:14px;border:1.5px dashed rgba(28,26,23,.26)}
+  .modal-why b{display:block;font:700 9.5px/1 var(--sans);letter-spacing:.13em;text-transform:uppercase;color:rgba(28,26,23,.6);margin-bottom:4px}
+  .modal-chart{background:var(--paper);border:1.5px solid var(--line);border-radius:16px;padding:13px 14px 10px;margin-bottom:16px}
+  .modal-chart .no-trend{margin-top:0;border-color:rgba(28,26,23,.25)}
+  .modal-tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}
+  .modal-tags .pill{background:var(--paper)}
+  .modal-links{display:flex;flex-wrap:wrap;gap:9px}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  @media (max-width:560px){ .modal-panel{padding:22px 18px 20px} }
+  @media (max-width:980px){ .country-side{align-items:flex-start} }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar-in">
+    <a class="brand" href="#" aria-label="Word Passport home">
+      <span class="brand-mark" aria-hidden="true">W</span>
+      <span class="brand-name">Word Passport</span>
+      <span class="brand-tag">mockup</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#country">This year</a>
+      <a href="#countries">Places</a>
+      <button class="btn btn-ink btn-sm" id="surpriseTop" type="button">Surprise me <span aria-hidden="true">🎲</span></button>
+    </nav>
+    <button class="btn btn-ink btn-sm" id="surpriseMobile" type="button" style="display:none">Surprise me <span aria-hidden="true">🎲</span></button>
+  </div>
+</header>
+
+<main>
+  <!-- ======================= HERO ======================= -->
+  <section class="hero container">
+    <div class="hero-copy">
+      <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span> New in English · the 2026 edition</p>
+      <h1>What did <em>your country</em> give English in&nbsp;2026?</h1>
+      <p class="lede">Dictionaries let in hundreds of new words this year — and the best ones are gloriously local. Pick a country to meet its 2026 additions, what they mean, and how the world is looking them up.</p>
+
+      <div class="picker-row">
+        <div class="picker">
+          <label for="countrySelect">Your country</label>
+          <div class="picker-control">
+            <span class="picker-flag" id="pickerFlag" aria-hidden="true">🇳🇿</span>
+            <select id="countrySelect" aria-describedby="pickerHint"></select>
+            <svg class="chev" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 6l5 5 5-5" stroke="#1C1A17" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+        <a class="btn btn-ghost" href="#countries">Browse all places <span aria-hidden="true">→</span></a>
+      </div>
+      <p class="hint" id="pickerHint"><span class="pin" aria-hidden="true">📍</span> We guessed from your location — shown as New Zealand in this mockup. Change it anytime.</p>
+      <p class="fineprint"><span class="fn-badge" aria-hidden="true">i</span> “New” means new to the dictionary in 2026 — not necessarily coined this year.</p>
+    </div>
+
+    <div class="collage" aria-hidden="true">
+      <div class="ticket t1">
+        <span class="t-overline"><span class="t-flag"><img class="flag-img" src="https://flagcdn.com/w40/gb-wls.png" alt="" onerror="this.replaceWith('🏴')"></span> Welsh English · noun</span>
+        <span class="t-word">twpsyn</span>
+        <span class="t-def">an idiot; a fool</span>
+        <span class="t-foot"><span>New to the OED</span><span>Sep 2026</span></span>
+      </div>
+      <div class="ticket t2">
+        <span class="t-overline"><span class="t-flag"><img class="flag-img" src="https://flagcdn.com/w40/bm.png" alt="" onerror="this.replaceWith('🇧🇲')"></span> Bermudian English · noun</span>
+        <span class="t-word">hamma</span>
+        <span class="t-def">a friend — “Hey, hamma!”</span>
+        <span class="t-foot"><span>New to the OED</span><span>Sep 2026</span></span>
+      </div>
+      <div class="ticket t3">
+        <span class="t-overline"><span class="t-flag"><img class="flag-img" src="https://flagcdn.com/w40/kr.png" alt="" onerror="this.replaceWith('🇰🇷')"></span> Korean English · noun</span>
+        <span class="t-word">ramyeon</span>
+        <span class="t-def">Korean instant noodles</span>
+        <span class="t-foot"><span>New to the OED</span><span>Jan 2026</span></span>
+      </div>
+      <div class="ticket t4">
+        <span class="t-overline"><span class="t-flag"><img class="flag-img" src="https://flagcdn.com/w40/my.png" alt="" onerror="this.replaceWith('🇲🇾')"><img class="flag-img" src="https://flagcdn.com/w40/sg.png" alt="" onerror="this.replaceWith('🇸🇬')"></span> Malaysian &amp; Singapore English · noun</span>
+        <span class="t-word">agak-agak</span>
+        <span class="t-def">a rough estimate, by feel</span>
+        <span class="t-foot"><span>New to the OED</span><span>Mar 2026</span></span>
+      </div>
+      <svg class="stamp" viewBox="0 0 120 120">
+        <defs><path id="stampCircle" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
+        <circle cx="60" cy="60" r="56" fill="#FFF6E3" stroke="#1C1A17" stroke-width="2.5"/>
+        <circle cx="60" cy="60" r="34" fill="none" stroke="#D9481F" stroke-width="1.6" stroke-dasharray="3 3.4"/>
+        <text class="stamp-ring"><textPath href="#stampCircle" startOffset="0">· WORD PASSPORT · NEW IN ENGLISH · 2026 · </textPath></text>
+        <text x="60" y="65" text-anchor="middle" class="stamp-big">W</text>
+        <text x="60" y="80" text-anchor="middle" class="stamp-small">EST. 2026</text>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ======================= SELECTED COUNTRY ======================= -->
+  <section class="country container" id="country" aria-live="polite">
+    <div class="country-head">
+      <div class="country-id">
+        <span class="country-flag" id="cFlag" aria-hidden="true">🇳🇿</span>
+        <div>
+          <p class="eyebrow" id="cVariety">New Zealand English</p>
+          <h2 id="cName">New Zealand</h2>
+        </div>
+      </div>
+      <div class="country-side">
+        <p class="country-count" id="cCount"></p>
+        <a class="src-link" id="cSource" href="#" target="_blank" rel="noopener"></a>
+      </div>
+    </div>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <!-- ======================= WORLD STRIP ======================= -->
+  <section class="world container" id="countries">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Passport stamps</p>
+        <h2>More places, more words</h2>
+      </div>
+      <p class="section-sub">Tap a place to load its 2026 words. This mockup carries a curated sample; the full build would cover every addition in the OED’s 2026 updates (plus US picks from Merriam-Webster).</p>
+    </div>
+    <div class="world-grid" id="worldGrid"></div>
+  </section>
+
+  <!-- ======================= FOOTER ======================= -->
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-in">
+      <p>Word Passport — a working mockup · December 2026</p>
+      <p>Made for word nerds · Not affiliated with Oxford University Press</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ======================= WORD SPOTLIGHT MODAL ======================= -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="mWord">
+    <button class="modal-close" id="modalClose" type="button" data-close aria-label="Close word spotlight">×</button>
+    <div class="modal-top" id="mTop"></div>
+    <h2 class="modal-word" id="mWord"></h2>
+    <p class="modal-pos" id="mPos"></p>
+    <p class="modal-gloss" id="mGloss"></p>
+    <div class="modal-why" id="mWhy"></div>
+    <div class="modal-chart" id="mChart"></div>
+    <div class="modal-tags" id="mTags"></div>
+    <div class="modal-links">
+      <a class="btn btn-ink btn-sm" id="mSource" href="#" target="_blank" rel="noopener"></a>
+      <a class="btn btn-ghost btn-sm" id="mTrends" href="#" target="_blank" rel="noopener">Compare on Google Trends <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</div>
+
+<script>
+/* =====================================================================
+   WORD PASSPORT — design mockup
+   Sample data only: glosses are paraphrased, charts are illustrative.
+   ===================================================================== */
+const AUTO_OPEN = null; // e.g. { country: "wales", index: 1 } — set in generated variant
+
+const SEP_WORLD = "https://www.oed.com/discover/new-words-from-around-the-world-in-the-oed-september-2026-update";
+const JUN_WORLD = "https://www.oed.com/discover/new-words-from-around-the-world-in-the-oed-june-2026-update";
+const MAR_WORLD = "https://www.oed.com/discover/new-words-from-around-the-world-in-the-oed-march-2026-update/";
+const MW_NEW    = "https://www.merriam-webster.com/wordplay/new-words-in-the-dictionary";
+
+const DATA = {
+  nz: {
+    name: "New Zealand", flag: "🇳🇿", variety: "New Zealand English", update: "September 2026", updateShort: "Sep 2026",
+    sourceName: "OED World English update, Sep 2026", sourceUrl: SEP_WORLD, accent: "#1D7A5B", sourceType: "oed",
+    words: [
+      { w: "Crate Day", pos: "noun", gloss: "The first Saturday of December, when Kiwis celebrate the start of summer by sharing crates of beer.", why: "Recorded since 2006; a radio-station promotion helped turn it into a national ritual.", tags: ["Kiwi tradition"], trend: "spike" },
+      { w: "hospo", pos: "noun", gloss: "Short for hospitality: the bars, cafés and hotels we eat and drink in — and the people who work in them.", why: "From 1995; used for the whole industry, a worker, or a single venue.", tags: ["Clipped word"], trend: null },
+      { w: "streety", pos: "noun", gloss: "A homeless person living on the streets.", why: "Recorded from 1987; a very New Zealand shortening with a blunt edge.", tags: ["Slang"], trend: null },
+      { w: "unco", pos: "adj. & noun", gloss: "Clumsy or awkward, all elbows and knees — from “uncoordinated”.", why: "Recorded from 1984; shared with Australian English and usually said with affection.", tags: ["Said with affection"], trend: "wave" },
+      { w: "whakapapa", pos: "verb & noun", gloss: "To trace your ancestry or recite your lineage; also the genealogy itself.", why: "The noun dates to 1880; the verb, first recorded in 1990, is new to the OED.", tags: ["Māori loanword"], trend: "rise" }
+    ]
+  },
+  wales: {
+    name: "Wales", flag: "🏴󠁧󠁢󠁷󠁬󠁳󠁿", variety: "Welsh English", update: "September 2026", updateShort: "Sep 2026",
+    sourceName: "OED World English update, Sep 2026", sourceUrl: SEP_WORLD, accent: "#C8102E", sourceType: "oed",
+    words: [
+      { w: "twpsyn", pos: "noun", gloss: "An idiot or a fool.", why: "Recorded from 1941; a Welsh loanword with a very direct meaning.", tags: ["Welsh loanword"], trend: null },
+      { w: "bwbach", pos: "noun", gloss: "A household sprite from Welsh folklore: a helpful, sometimes mischievous goblin that does chores.", why: "The oldest word in this batch, attested from 1724.", tags: ["Folklore"], trend: "wave" },
+      { w: "bachgen", pos: "noun", gloss: "A boy — also used as a term of endearment.", why: "First attested in 1888; from Welsh.", tags: ["Welsh loanword"], trend: null },
+      { w: "boys bach", pos: "noun & interjection", gloss: "A warm way to address a group of men (or a mixed group) — “lads!” — and an exclamation of surprise.", why: "From the late 19th century; literally “dear boys”.", tags: ["Phrase"], trend: "flat" },
+      { w: "now in a minute", pos: "phrase", gloss: "In a moment; very soon — despite sounding like a contradiction.", why: "First attested in 1888; modelled on Welsh phrasing.", tags: ["Phrase"], trend: null },
+      { w: "in one’s oils", pos: "phrase", gloss: "At ease, comfortable, in one’s element.", why: "Recorded from 1900; probably modelled on a Welsh phrase for being in good form.", tags: ["Phrase"], trend: null }
+    ]
+  },
+  bermuda: {
+    name: "Bermuda", flag: "🇧🇲", variety: "Bermudian English", update: "September 2026", updateShort: "Sep 2026",
+    sourceName: "OED World English update, Sep 2026", sourceUrl: SEP_WORLD, accent: "#1B6CA8", sourceType: "oed",
+    words: [
+      { w: "hamma", pos: "noun", gloss: "Friend; also a warm term of address — “Hey, hamma!”", why: "Recorded from 1980; origin unknown, though it sounds like “hammer”.", tags: ["Bermudian English"], trend: "wave" },
+      { w: "bimpert", pos: "noun", gloss: "A stupid or foolish person.", why: "First seen in 2009; origin unknown.", tags: ["Bermudian English"], trend: null },
+      { w: "shadeesh", pos: "noun", gloss: "A spicy pork sausage — Bermuda’s chorizo.", why: "From Portuguese chouriço, via Azorean settlers; first seen in 2010.", tags: ["Food"], trend: "flat" },
+      { w: "to cut someone’s tail", pos: "phrase", gloss: "To punish someone physically or beat them up.", why: "The earliest quotation is from Trinidadian writer Samuel Selvon, 1956.", tags: ["Phrase"], trend: null }
+    ]
+  },
+  korea: {
+    name: "South Korea", flag: "🇰🇷", variety: "Korean English", update: "January 2026", updateShort: "Jan 2026",
+    sourceName: "OED, Jan 2026 (via Korea Times)", sourceUrl: "https://www.koreatimes.co.kr/lifestyle/trends/20260107/ramyeon-among-8-new-korean-words-added-to-oxford-english-dictionary", accent: "#5B4BC4", sourceType: "oed",
+    words: [
+      { w: "ramyeon", pos: "noun", gloss: "Korean instant noodles, often eaten straight from the pot.", why: "One of eight Korean words added to the OED in January 2026.", tags: ["Korean loanword"], trend: "rise" },
+      { w: "haenyeo", pos: "noun", gloss: "Female free-divers of Jeju Island who harvest seafood without breathing gear.", why: "A centuries-old profession, now an English word too.", tags: ["Korean loanword"], trend: "wave" },
+      { w: "sunbae", pos: "noun", gloss: "A senior member of a group — at school, university or work.", why: "A Korean term of respect; the opposite number is hubae, a junior.", tags: ["Korean loanword"], trend: null },
+      { w: "bingsu", pos: "noun", gloss: "Korean shaved ice with sweet toppings.", why: "A summer favourite; one of the January additions.", tags: ["Food"], trend: "wave" },
+      { w: "jjimjilbang", pos: "noun", gloss: "A Korean bathhouse with hot rooms, pools and relaxation spaces.", why: "Now an English word for a very Korean kind of spa day.", tags: ["Korean loanword"], trend: null },
+      { w: "ajumma", pos: "noun", gloss: "A middle-aged Korean woman; also used as a form of address.", why: "One of eight Korean words added in January 2026.", tags: ["Korean loanword"], trend: null },
+      { w: "officetel", pos: "noun", gloss: "A Korean building mixing commercial and residential units.", why: "A portmanteau of office and hotel.", tags: ["Korean loanword"], trend: null }
+    ]
+  },
+  australia: {
+    name: "Australia", flag: "🇦🇺", variety: "Australian English", update: "June 2026", updateShort: "Jun 2026",
+    sourceName: "OED World English update, Jun 2026", sourceUrl: JUN_WORLD, accent: "#D97706", sourceType: "oed",
+    words: [
+      { w: "doover", pos: "noun", gloss: "A thingummy: the word for whatever-it-is when you can’t remember its name.", why: "From “dooverlackie” — the classic Australian placeholder.", tags: ["Slang"], trend: "wave" },
+      { w: "saltie", pos: "noun", gloss: "A saltwater crocodile.", why: "Often paired with “freshie”, a freshwater crocodile.", tags: ["Wildlife"], trend: "flat" },
+      { w: "snot block", pos: "noun", gloss: "A vanilla slice: pastry, thick custard and icing.", why: "Named for the wobbly custard.", tags: ["Food"], trend: null },
+      { w: "yeah nah", pos: "adverb", gloss: "Australian for “no” — or a resigned “fair enough”, depending on the tone.", why: "Also common in New Zealand English; the meaning lives in the intonation.", tags: ["Phrase"], trend: null },
+      { w: "flannie", pos: "noun", gloss: "A flannel shirt.", why: "One of 17 Australian words added in the June 2026 update.", tags: ["Clipped word"], trend: null },
+      { w: "grey nomad", pos: "noun", gloss: "A retiree touring Australia in a caravan or camper.", why: "A sun-seeking migration with its own dictionary entry.", tags: ["Lifestyle"], trend: "wave" }
+    ]
+  },
+  ireland: {
+    name: "Ireland", flag: "🇮🇪", variety: "Irish English", update: "March 2026", updateShort: "Mar 2026",
+    sourceName: "OED World English update, Mar 2026", sourceUrl: MAR_WORLD, accent: "#2F8F4E", sourceType: "oed",
+    words: [
+      { w: "skanger", pos: "noun", gloss: "A scruffy, working-class young person — Dublin slang.", why: "One of 12 Irish English additions in March 2026.", tags: ["Slang"], trend: null },
+      { w: "full Irish", pos: "noun", gloss: "A full Irish breakfast: rashers, sausage, egg, pudding, toast and more.", why: "The phrase now stands on its own, no “breakfast” needed.", tags: ["Food"], trend: "flat" },
+      { w: "Erin go Bragh", pos: "interjection", gloss: "Ireland forever!", why: "An anglicised Irish slogan, now listed as an Irish English expression.", tags: ["Phrase"], trend: null },
+      { w: "back to porridge", pos: "phrase", gloss: "Back to work or routine after a break.", why: "An Irish way of saying the holiday is over.", tags: ["Phrase"], trend: null },
+      { w: "GUBU", pos: "noun & adjective", gloss: "Grotesque, unbelievable, bizarre and unprecedented — chaotic and absurd.", why: "An acronym coined in 1982 during a notorious Irish scandal.", tags: ["Acronym"], trend: null }
+    ]
+  },
+  mssg: {
+    name: "Malaysia & Singapore", flag: "🇲🇾🇸🇬", variety: "Malaysian & Singapore English", update: "March 2026", updateShort: "Mar 2026",
+    sourceName: "OED World English update, Mar 2026", sourceUrl: MAR_WORLD, accent: "#C2334D", sourceType: "oed",
+    words: [
+      { w: "agak-agak", pos: "noun & verb", gloss: "A rough estimate; to estimate by feel rather than measuring.", why: "From Malay; the word every home cook needs — “agak-agak the salt”.", tags: ["Malay loanword"], trend: "wave" },
+      { w: "jialat", pos: "adjective", gloss: "Terrible, exhausting, in a bad way.", why: "From Hokkien; common in Singlish and Manglish.", tags: ["Singlish"], trend: null },
+      { w: "kaypoh", pos: "adjective & noun", gloss: "Nosy; a busybody.", why: "From Hokkien; also used as a verb — to poke your nose in.", tags: ["Singlish"], trend: null },
+      { w: "assam laksa", pos: "noun", gloss: "A sour, fish-based noodle dish from Penang.", why: "Malay asam means tamarind; one of 14 new regional entries.", tags: ["Food"], trend: "flat" },
+      { w: "ice kacang", pos: "noun", gloss: "Shaved ice doused in syrup and piled with sweet toppings.", why: "From Malay kacang, bean — for the beans hiding underneath.", tags: ["Food"], trend: null }
+    ]
+  },
+  hk: {
+    name: "Hong Kong", flag: "🇭🇰", variety: "Hong Kong English", update: "March 2026", updateShort: "Mar 2026",
+    sourceName: "OED World English update, Mar 2026", sourceUrl: MAR_WORLD, accent: "#C2185B", sourceType: "oed",
+    words: [
+      { w: "dan tat", pos: "noun", gloss: "An egg tart — a cha chaan teng staple.", why: "From Cantonese; one of six Hong Kong English additions.", tags: ["Cantonese loanword"], trend: "wave" },
+      { w: "lap sap", pos: "noun", gloss: "Rubbish; garbage.", why: "From Cantonese laap saap.", tags: ["Cantonese loanword"], trend: null },
+      { w: "people mountain people sea", pos: "phrase", gloss: "A huge, teeming crowd.", why: "A word-for-word rendering of a Cantonese idiom.", tags: ["Phrase"], trend: null },
+      { w: "pineapple bun", pos: "noun", gloss: "A sweet, crackle-topped bun from Hong Kong — it contains no pineapple.", why: "Named for its golden, cracked crust.", tags: ["Food"], trend: "flat" },
+      { w: "yin yeung", pos: "noun", gloss: "A Hong Kong café drink that mixes coffee and milk tea.", why: "From Cantonese; literally “yin-yang”.", tags: ["Cantonese loanword"], trend: null }
+    ]
+  },
+  philippines: {
+    name: "Philippines", flag: "🇵🇭", variety: "Philippine English", update: "March 2026", updateShort: "Mar 2026",
+    sourceName: "OED World English update, Mar 2026", sourceUrl: MAR_WORLD, accent: "#0E7C86", sourceType: "oed",
+    words: [
+      { w: "boodle fight", pos: "noun", gloss: "A communal meal spread over banana leaves and eaten with the hands.", why: "An army tradition turned Filipino feast.", tags: ["Food"], trend: "wave" },
+      { w: "bunso", pos: "noun", gloss: "The youngest child in the family.", why: "From Tagalog; one of seven Philippine English additions.", tags: ["Tagalog loanword"], trend: "wave" },
+      { w: "inasal", pos: "noun", gloss: "Grilled, marinated chicken — a Filipino barbecue staple.", why: "From Hiligaynon; best with rice and a vinegar dip.", tags: ["Food"], trend: "flat" },
+      { w: "palengke", pos: "noun", gloss: "A market.", why: "From Tagalog; the word you’ll see on every jeepney route.", tags: ["Tagalog loanword"], trend: null },
+      { w: "Pinay", pos: "noun", gloss: "A Filipina woman.", why: "From “Pilipina”; the male counterpart is Pinoy.", tags: ["Tagalog loanword"], trend: null }
+    ]
+  },
+  canada: {
+    name: "Canada", flag: "🇨🇦", variety: "Canadian English", update: "June 2026", updateShort: "Jun 2026",
+    sourceName: "OED World English update, Jun 2026", sourceUrl: JUN_WORLD, accent: "#B91C1C", sourceType: "oed",
+    words: [
+      { w: "kitty-corner", pos: "adjective & adverb", gloss: "Diagonally opposite.", why: "Canadian English; also heard as catty-corner.", tags: ["Canadian English"], trend: "wave" },
+      { w: "point form", pos: "noun & adverb", gloss: "In bullet points.", why: "A Canadian classroom staple.", tags: ["Canadian English"], trend: null },
+      { w: "land acknowledgement", pos: "noun", gloss: "A formal statement recognising the Indigenous peoples of the land where an event takes place.", why: "Now routine at Canadian events and institutions.", tags: ["Current affairs"], trend: "rise" },
+      { w: "cashspiel", pos: "noun", gloss: "A curling bonspiel with cash prizes.", why: "Canadian English; curling’s answer to a prize tournament.", tags: ["Sport"], trend: null }
+    ]
+  },
+  scotland: {
+    name: "Scotland", flag: "🏴󠁧󠁢󠁳󠁣󠁴󠁿", variety: "Scottish English", update: "June 2026", updateShort: "Jun 2026",
+    sourceName: "OED World English update, Jun 2026", sourceUrl: JUN_WORLD, accent: "#3A5FC8", sourceType: "oed",
+    words: [
+      { w: "chippy sauce", pos: "noun", gloss: "Edinburgh’s chip-shop sauce: brown sauce thinned with malt vinegar.", why: "A local condiment now with its own dictionary entry.", tags: ["Food"], trend: "wave" },
+      { w: "rowie", pos: "noun", gloss: "A flaky, buttery bread roll from Aberdeen.", why: "Also known as a buttery — the name depends on where you are.", tags: ["Food"], trend: null },
+      { w: "toorie", pos: "noun", gloss: "The pom-pom on top of a tam o’ shanter.", why: "From Scots; one of nine Scottish English additions.", tags: ["Scots"], trend: null },
+      { w: "scaffie", pos: "noun", gloss: "A street cleaner or refuse collector.", why: "Scots slang; recorded in the June 2026 update.", tags: ["Slang"], trend: null }
+    ]
+  },
+  southasia: {
+    name: "South Asia", flag: "🇮🇳", variety: "South Asian English", update: "June 2026", updateShort: "Jun 2026",
+    sourceName: "OED World English update, Jun 2026", sourceUrl: JUN_WORLD, accent: "#E07B00", sourceType: "oed",
+    words: [
+      { w: "karahi", pos: "noun", gloss: "A deep cooking pot — and the curry cooked and served in it.", why: "From Urdu and Hindi; also spelled kadai.", tags: ["Food"], trend: "wave" },
+      { w: "nihari", pos: "noun", gloss: "A slow-cooked meat stew, traditionally eaten for breakfast.", why: "From Urdu; one of 11 South Asian English additions.", tags: ["Food"], trend: null },
+      { w: "alpana", pos: "noun", gloss: "Traditional Bengali folk art: patterns painted on floors and walls.", why: "From Bengali; still made for festivals.", tags: ["Art"], trend: null },
+      { w: "out of station", pos: "phrase", gloss: "Away from home or out of town.", why: "Indian English; also heard in East and West Africa.", tags: ["Phrase"], trend: "flat" }
+    ]
+  },
+  eastafrica: {
+    name: "East Africa", flag: "🇰🇪", variety: "East African English", update: "September 2026", updateShort: "Sep 2026",
+    sourceName: "OED World English update, Sep 2026", sourceUrl: SEP_WORLD, accent: "#A45A1E", sourceType: "oed",
+    words: [
+      { w: "berbere", pos: "noun", gloss: "A fiery Ethiopian and Eritrean spice blend.", why: "One of ten East African English additions in September.", tags: ["Food"], trend: "flat" },
+      { w: "muchomo", pos: "noun", gloss: "Roasted or grilled meat — a street-food favourite.", why: "From Luganda; also used in Kenyan and Tanzanian English.", tags: ["Food"], trend: null },
+      { w: "azmari", pos: "noun", gloss: "A traditional Ethiopian musician or poet-entertainer.", why: "From Amharic.", tags: ["Amharic loanword"], trend: null },
+      { w: "ablution block", pos: "noun", gloss: "A building with toilets and washing facilities.", why: "Common in schools, camps and lodgings across East Africa.", tags: ["Everyday"], trend: null }
+    ]
+  },
+  caribbean: {
+    name: "Caribbean", flag: "🌴", variety: "Caribbean English", update: "September 2026", updateShort: "Sep 2026",
+    sourceName: "OED World English update, Sep 2026", sourceUrl: SEP_WORLD, accent: "#0E9F8A", sourceType: "oed",
+    words: [
+      { w: "douen", pos: "noun", gloss: "A folk spirit: the ghost of a child who died before baptism, said to lure children into the forest.", why: "From Trinidad and Tobago folklore; a variant of Spanish duende.", tags: ["Folklore"], trend: null },
+      { w: "jablesse", pos: "noun", gloss: "A malevolent, shape-shifting female spirit with one cloven hoof.", why: "From French diablesse; a fixture of Trinidadian folklore.", tags: ["Folklore"], trend: "wave" },
+      { w: "vex money", pos: "noun", gloss: "Emergency money a woman keeps tucked away for a rainy day.", why: "Recorded in Caribbean English for decades; now in the OED.", tags: ["Everyday"], trend: null },
+      { w: "hornerman", pos: "noun", gloss: "An unfaithful man, or a man seeing someone else’s partner.", why: "Recorded in Trinidad and Tobago since 1975.", tags: ["Trinidad & Tobago"], trend: null },
+      { w: "peanut punch", pos: "noun", gloss: "A rich, frothy peanut drink.", why: "A Christmas staple in Trinidad and across the Caribbean.", tags: ["Food"], trend: "flat" }
+    ]
+  },
+  us: {
+    name: "United States", flag: "🇺🇸", variety: "US English (Merriam-Webster)", update: "September 2026", updateShort: "Sep 2026",
+    sourceName: "Merriam-Webster, September 2026 additions", sourceUrl: MW_NEW, accent: "#3B49DF", sourceType: "mw",
+    words: [
+      { w: "trash panda", pos: "noun", gloss: "A raccoon.", why: "Internet slang that made the dictionary among 1,400 September additions.", tags: ["Slang"], trend: "wave" },
+      { w: "vibe coding", pos: "noun", gloss: "Writing computer code by describing what you want to an AI.", why: "From “vibe” + “coding”; one of the year’s defining tech terms.", tags: ["Tech"], trend: "rise" },
+      { w: "looksmaxxing", pos: "noun", gloss: "Trying to maximise your physical attractiveness, sometimes by extreme or dangerous means.", why: "From looks + maxxing; a social-media word now in print.", tags: ["Social media"], trend: null },
+      { w: "glow-up", pos: "noun", gloss: "A dramatic improvement in someone’s appearance, style or prospects.", why: "First a social-media staple; now a dictionary headword.", tags: ["Social media"], trend: null },
+      { w: "parasocial", pos: "adjective", gloss: "Relating to a one-sided emotional bond with someone you don’t actually know.", why: "From psychology; mainstreamed by influencer culture.", tags: ["Psychology"], trend: "rise" }
+    ]
+  }
+};
+
+const FLAG_EMOJI = { nz: "🇳🇿", "gb-wls": "🏴", bm: "🇧🇲", kr: "🇰🇷", au: "🇦🇺", ie: "🇮🇪", my: "🇲🇾", sg: "🇸🇬", hk: "🇭🇰", ph: "🇵🇭", ca: "🇨🇦", "gb-sct": "🏴", in: "🇮🇳", ke: "🇰🇪", tt: "🇹🇹", us: "🇺🇸" };
+const FLAG_CODES = { nz: ["nz"], wales: ["gb-wls"], bermuda: ["bm"], korea: ["kr"], australia: ["au"], ireland: ["ie"], mssg: ["my", "sg"], hk: ["hk"], philippines: ["ph"], canada: ["ca"], scotland: ["gb-sct"], southasia: ["in"], eastafrica: ["ke"], caribbean: ["tt"], us: ["us"] };
+
+function flagMarkup(id){
+  return '<span class="flag">' + FLAG_CODES[id].map(code =>
+    '<img class="flag-img" src="https://flagcdn.com/w80/' + code + '.png" alt="" onerror="this.replaceWith(\'' + (FLAG_EMOJI[code] || "") + '\')">'
+  ).join("") + "</span>";
+}
+
+const TINTS = ["#FFE3CF", "#DCEFE1", "#DEE4FF", "#FFF0BF", "#FADBE6", "#D9F0EE"];
+const MONTHS = ["J", "F", "M", "A", "M", "J", "J", "A", "S", "O", "N", "D"];
+
+function esc(s){
+  return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+function hash(str){
+  let h = 2166136261;
+  for (let i = 0; i < str.length; i++){ h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return h >>> 0;
+}
+function mulberry32(a){
+  return function(){
+    a |= 0; a = a + 0x6D2B79F5 | 0;
+    let t = Math.imul(a ^ a >>> 15, 1 | a);
+    t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+    return ((t ^ t >>> 14) >>> 0) / 4294967296;
+  };
+}
+
+/* Illustrative monthly series — the real build would fetch Wikipedia pageviews. */
+function seriesFor(word, profile){
+  if (!profile) return null;
+  const rnd = mulberry32(hash(word + "|" + profile));
+  const jitter = n => (rnd() - 0.5) * n;
+  switch (profile){
+    case "spike":
+      return Array.from({ length: 12 }, (_, i) => {
+        const base = 10 + rnd() * 9;
+        if (i === 9) return Math.round(base + 14 + rnd() * 5);
+        if (i === 10) return Math.round(base + 42 + rnd() * 10);
+        if (i === 11) return Math.round(base + 76 + rnd() * 12);
+        return Math.round(base);
+      });
+    case "rise":
+      return Array.from({ length: 12 }, (_, i) => Math.round(16 + i * 5.2 + jitter(10) + (i >= 8 ? (i - 7) * 6 : 0)));
+    case "wave":
+      return Array.from({ length: 12 }, (_, i) => Math.round(44 + Math.sin(i / 1.55 + 1.1) * 14 + jitter(7)));
+    case "flat":
+      return Array.from({ length: 12 }, (_, i) => Math.round(25 + jitter(8)));
+    default:
+      return null;
+  }
+}
+
+let gidCounter = 0;
+function sparkline(vals, color, w, h, opts){
+  opts = opts || {};
+  const padX = 6, top = 9, bottom = 8;
+  const max = Math.max.apply(null, vals);
+  const min = Math.min.apply(null, vals);
+  const range = (max - min) || 1;
+  const stepX = (w - padX * 2) / (vals.length - 1);
+  const pts = vals.map((v, i) => [padX + i * stepX, h - bottom - ((v - min) / range) * (h - top - bottom)]);
+  const line = pts.map((p, i) => (i === 0 ? "M" : "L") + p[0].toFixed(1) + " " + p[1].toFixed(1)).join(" ");
+  const area = line + " L " + (w - padX).toFixed(1) + " " + (h - bottom) + " L " + padX + " " + (h - bottom) + " Z";
+  const last = pts[pts.length - 1];
+  const id = "sg" + (++gidCounter);
+  let grid = "";
+  if (opts.grid){
+    [0.25, 0.5, 0.75].forEach(f => {
+      const y = (top + (h - top - bottom) * f).toFixed(1);
+      grid += '<line x1="' + padX + '" x2="' + (w - padX) + '" y1="' + y + '" y2="' + y + '" stroke="rgba(28,26,23,.11)" stroke-width="1" stroke-dasharray="3 4"/>';
+    });
+  }
+  return '<svg class="spark" viewBox="0 0 ' + w + " " + h + '" role="img" aria-label="Illustrative monthly lookup trend for 2026">'
+    + '<defs><linearGradient id="' + id + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="' + color + '" stop-opacity=".3"/><stop offset="1" stop-color="' + color + '" stop-opacity="0"/></linearGradient></defs>'
+    + grid
+    + '<line x1="' + padX + '" x2="' + (w - padX) + '" y1="' + (h - bottom) + '" y2="' + (h - bottom) + '" stroke="rgba(28,26,23,.24)" stroke-width="1.2" stroke-dasharray="2 4"/>'
+    + '<path d="' + area + '" fill="url(#' + id + ')"/>'
+    + '<path d="' + line + '" fill="none" stroke="' + color + '" stroke-width="' + (opts.stroke || 2.4) + '" stroke-linecap="round" stroke-linejoin="round"/>'
+    + '<circle cx="' + last[0].toFixed(1) + '" cy="' + last[1].toFixed(1) + '" r="' + (opts.dot || 3.6) + '" fill="' + color + '" stroke="#FFFCF5" stroke-width="1.8"/>'
+    + '</svg>';
+}
+function monthsRow(){
+  return '<div class="months">' + MONTHS.map(m => "<span>" + m + "</span>").join("") + "</div>";
+}
+
+function wordLinks(country, word){
+  const trends = "https://trends.google.com/trends/explore?date=2026-01-01%202026-12-31&q=" + encodeURIComponent(word.w);
+  if (country.sourceType === "mw"){
+    return { trends, src: "https://www.merriam-webster.com/dictionary/" + encodeURIComponent(word.w.toLowerCase()), srcLabel: "Merriam-Webster entry" };
+  }
+  return { trends, src: "https://www.oed.com/search/dictionary/?scope=Entries&q=" + encodeURIComponent(word.w), srcLabel: "OED entry" };
+}
+
+function cardHTML(c, w, i){
+  const tint = TINTS[i % TINTS.length];
+  const s = seriesFor(w.w, w.trend);
+  const links = wordLinks(c, w);
+  const chart = s
+    ? '<div class="chart"><div class="chart-head"><span>Wikipedia lookups · 2026</span></div>' + sparkline(s, c.accent, 260, 58, {}) + monthsRow() + "</div>"
+    : '<div class="no-trend"><strong>No Wikipedia article to chart — yet.</strong><span>Try Google Trends to see if the world is searching.</span></div>';
+  return '<article class="card" style="--tint:' + tint + '" tabindex="0" role="button" aria-label="' + esc(w.w) + ' — open word spotlight" data-i="' + i + '">'
+    + '<div class="card-top"><span class="idx">' + String(i + 1).padStart(2, "0") + '</span><span class="pill">' + esc(w.pos) + '</span><span class="qbadge">' + esc(c.updateShort) + "</span></div>"
+    + '<h3 class="word">' + esc(w.w) + "</h3>"
+    + '<p class="gloss">' + esc(w.gloss) + "</p>"
+    + '<div class="why"><b>Why it’s interesting</b><span>' + esc(w.why) + "</span></div>"
+    + chart
+    + '<div class="card-links">'
+    + '<a class="link-pill primary" href="' + links.src + '" target="_blank" rel="noopener" onclick="event.stopPropagation()">' + links.srcLabel + ' <span aria-hidden="true">↗</span></a>'
+    + '<a class="link-pill" href="' + links.trends + '" target="_blank" rel="noopener" onclick="event.stopPropagation()">Google Trends <span aria-hidden="true">↗</span></a>'
+    + "</div></article>";
+}
+
+let current = "nz";
+
+function renderCountry(id){
+  current = id;
+  const c = DATA[id];
+  document.getElementById("countrySelect").value = id;
+  document.getElementById("pickerFlag").innerHTML = flagMarkup(id);
+  document.getElementById("cFlag").innerHTML = flagMarkup(id);
+  document.getElementById("cVariety").textContent = c.variety;
+  document.getElementById("cName").textContent = c.name;
+  const n = c.words.length;
+  document.getElementById("cCount").innerHTML = "<b>" + n + " word" + (n === 1 ? "" : "s") + "</b> from the " + esc(c.update) + ' update<span class="dot">·</span>curated sample';
+  const src = document.getElementById("cSource");
+  src.href = c.sourceUrl;
+  src.innerHTML = esc(c.sourceName) + ' <span aria-hidden="true">↗</span>';
+  const wrap = document.getElementById("cards");
+  wrap.innerHTML = c.words.map((w, i) => cardHTML(c, w, i)).join("");
+  wrap.querySelectorAll(".card").forEach(card => {
+    card.addEventListener("click", () => openModal(current, +card.dataset.i));
+    card.addEventListener("keydown", e => {
+      if ((e.key === "Enter" || e.key === " ") && e.target === card){ e.preventDefault(); openModal(current, +card.dataset.i); }
+    });
+  });
+  document.querySelectorAll(".mini[data-country]").forEach(m => m.classList.toggle("active", m.dataset.country === id));
+}
+
+function openModal(cid, i){
+  const c = DATA[cid], w = c.words[i], links = wordLinks(c, w), s = seriesFor(w.w, w.trend);
+  const m = document.getElementById("modal");
+  document.getElementById("mTop").innerHTML = '<span class="modal-flag">' + flagMarkup(cid) + "</span> " + esc(c.variety) + ' <span class="dot">·</span> ' + esc(c.update) + " update";
+  document.getElementById("mWord").textContent = w.w;
+  document.getElementById("mPos").textContent = w.pos + (w.tags && w.tags.length ? "  ·  " + w.tags.join("  ·  ") : "");
+  document.getElementById("mGloss").textContent = w.gloss;
+  document.getElementById("mWhy").innerHTML = "<b>Why it’s interesting</b>" + esc(w.why);
+  const chartEl = document.getElementById("mChart");
+  if (s){
+    chartEl.innerHTML = '<div class="chart-head"><span>Wikipedia lookups · 2026</span><span>illustrative data</span></div>' + sparkline(s, c.accent, 560, 150, { grid: true, stroke: 3, dot: 5 }) + monthsRow();
+  } else {
+    chartEl.innerHTML = '<div class="no-trend"><strong>No Wikipedia article to chart — yet.</strong><span>Try Google Trends to see whether the world is searching for it.</span></div>';
+  }
+  document.getElementById("mTags").innerHTML = (w.tags || []).map(t => '<span class="pill">' + esc(t) + "</span>").join("");
+  const a = document.getElementById("mSource");
+  a.href = links.src;
+  a.innerHTML = links.srcLabel + ' <span aria-hidden="true">↗</span>';
+  document.getElementById("mTrends").href = links.trends;
+  m.classList.add("open");
+  m.setAttribute("aria-hidden", "false");
+  document.body.style.overflow = "hidden";
+  document.getElementById("modalClose").focus();
+}
+function closeModal(){
+  const m = document.getElementById("modal");
+  m.classList.remove("open");
+  m.setAttribute("aria-hidden", "true");
+  document.body.style.overflow = "";
+}
+function surprise(){
+  const ids = Object.keys(DATA);
+  const cid = ids[Math.floor(Math.random() * ids.length)];
+  const i = Math.floor(Math.random() * DATA[cid].words.length);
+  renderCountry(cid);
+  openModal(cid, i);
+}
+
+/* ---------- init ---------- */
+(function init(){
+  const sel = document.getElementById("countrySelect");
+  sel.innerHTML = Object.keys(DATA).map(id => '<option value="' + id + '">' + esc(DATA[id].name) + "</option>").join("");
+  sel.addEventListener("change", () => renderCountry(sel.value));
+
+  const grid = document.getElementById("worldGrid");
+  grid.innerHTML = Object.keys(DATA).map(id => {
+    const c = DATA[id];
+    return '<button class="mini" type="button" data-country="' + id + '" aria-label="Show words from ' + esc(c.name) + '">'
+      + '<span class="mini-flag" aria-hidden="true">' + flagMarkup(id) + "</span>"
+      + '<span class="mini-name">' + esc(c.name) + "</span>"
+      + '<span class="mini-word">' + esc(c.words[0].w) + "</span>"
+      + '<span class="mini-count">' + c.words.length + " word" + (c.words.length === 1 ? "" : "s") + "</span>"
+      + "</button>";
+  }).join("") + '<div class="mini mini-more"><span class="mini-name">Your country not here?</span><span class="mini-word">Most places added nothing in 2026 — the OED’s regional updates only cover certain varieties of English.</span></div>';
+
+  grid.querySelectorAll(".mini[data-country]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      renderCountry(btn.dataset.country);
+      document.getElementById("country").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
+
+  document.getElementById("surpriseTop").addEventListener("click", surprise);
+  document.querySelectorAll("[data-close]").forEach(el => el.addEventListener("click", closeModal));
+  document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
+
+  // compact "Surprise me" for narrow screens
+  const mq = window.matchMedia("(max-width: 780px)");
+  const applyMq = () => {
+    document.getElementById("surpriseTop").style.display = mq.matches ? "none" : "";
+    document.getElementById("surpriseMobile").style.display = mq.matches ? "" : "none";
+  };
+  applyMq();
+  if (mq.addEventListener) mq.addEventListener("change", applyMq);
+
+  renderCountry("nz");
+
+  if (AUTO_OPEN){
+    renderCountry(AUTO_OPEN.country);
+    setTimeout(() => openModal(AUTO_OPEN.country, AUTO_OPEN.index), 80);
+  }
+})();
+</script>
+</body>
+</html>

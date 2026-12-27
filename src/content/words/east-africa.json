@@ -1,0 +1,58 @@
+[
+  {
+    "id": "berbere",
+    "word": "berbere",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "A fiery Ethiopian and Eritrean spice blend.",
+    "backstory": "One of ten East African English additions in September.",
+    "tags": ["Food"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=berbere"
+    }
+  },
+  {
+    "id": "muchomo",
+    "word": "muchomo",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "Roasted or grilled meat — a street-food favourite.",
+    "backstory": "From Luganda; also used in Kenyan and Tanzanian English.",
+    "tags": ["Food"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=muchomo"
+    }
+  },
+  {
+    "id": "azmari",
+    "word": "azmari",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "A traditional Ethiopian musician or poet-entertainer.",
+    "backstory": "From Amharic.",
+    "tags": ["Amharic loanword"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=azmari"
+    }
+  },
+  {
+    "id": "ablution-block",
+    "word": "ablution block",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "A building with toilets and washing facilities.",
+    "backstory": "Common in schools, camps and lodgings across East Africa.",
+    "tags": ["Everyday"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=ablution%20block"
+    }
+  }
+]
