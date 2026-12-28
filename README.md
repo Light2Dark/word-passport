@@ -130,8 +130,8 @@ dictionaries, trend providers or geo sources.
 
 ## Deployment
 
-Live at [word-passport.pages.dev](https://word-passport.pages.dev) on Cloudflare Pages (production
-branch: `master`).
+Live at [word-passport.pages.dev](https://word-passport.pages.dev) on Cloudflare Pages. Pushes to
+`master` automatically build and deploy to production; other branches get preview deployments.
 
 The build in `dist/` is fully static. Cloudflare Pages serves the SPA fallback for deep links. Until
 a Pages Function supplies an edge country header, the default place is guessed client-side from
