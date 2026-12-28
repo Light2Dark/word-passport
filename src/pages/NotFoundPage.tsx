@@ -2,11 +2,8 @@ import { Link } from "react-router";
 
 import { buttonStyles } from "@/components/ui/button";
 import { Container } from "@/components/ui/Container";
-import { usePageTitle } from "@/lib/use-page-title";
 
 export function NotFoundPage() {
-  usePageTitle("Page not found");
-
   return (
     <Container className="py-20 text-center">
       <p className="mb-3 font-mono text-[11px] font-bold tracking-[0.14em] text-orange-deep uppercase">
