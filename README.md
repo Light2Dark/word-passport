@@ -80,7 +80,7 @@ A pre-commit hook (Husky + lint-staged) lints and formats staged files.
 │  │  ├─ surprise/           # Rubber stamp button, imprint, choreography CSS
 │  │  ├─ trends/             # Sparkline geometry + SVG component
 │  │  └─ words/              # Word card, outbound link builders
-│  ├─ lib/                   # Framework-agnostic helpers (cn, CSS vars, geo, page title)
+│  ├─ lib/                   # Framework-agnostic helpers (cn, CSS vars, geo)
 │  ├─ pages/                 # Route components
 │  ├─ styles/global.css      # Tailwind import, design tokens, base styles, custom utilities
 │  └─ test/setup.ts          # Vitest setup (jest-dom)

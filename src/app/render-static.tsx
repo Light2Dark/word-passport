@@ -4,8 +4,8 @@ import { createMemoryRouter } from "react-router";
 import { RouterProvider } from "react-router/dom";
 
 import { catalog } from "@/content";
-import { getPageMetadata, SITE_ORIGIN } from "@/lib/page-metadata";
 
+import { getPageMetadata, SITE_ORIGIN } from "./page-metadata";
 import { routes } from "./routes";
 
 export { SITE_ORIGIN };

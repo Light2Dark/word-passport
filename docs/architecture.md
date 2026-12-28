@@ -18,7 +18,7 @@ flagcdn.com with an emoji fallback).
 │ content/                 schema (Zod) → catalog (read model)        │
 │   countries · varieties · words/*.json · trends.json                │
 ├─────────────────────────────────────────────────────────────────────┤
-│ lib/                     cn, CSS vars, geo guessing, page title     │
+│ lib/                     cn, CSS vars, geo guessing                 │
 └─────────────────────────────────────────────────────────────────────┘
 ```
 

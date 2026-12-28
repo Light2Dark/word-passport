@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { Outlet, useLocation } from "react-router";
 
-import { usePageMetadata } from "@/lib/use-page-metadata";
+import { usePageMetadata } from "@/app/use-page-metadata";
 
 import { SiteFooter } from "./SiteFooter";
 import { SiteHeader } from "./SiteHeader";
