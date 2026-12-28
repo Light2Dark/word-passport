@@ -5,8 +5,8 @@ import { StampButton } from "@/features/surprise/StampButton";
 import { CountryPicker } from "./CountryPicker";
 import { HeroCollage } from "./HeroCollage";
 
-const DICTIONARY_LINK =
-  "underline decoration-ink/35 decoration-1 underline-offset-[3px] transition-colors hover:text-ink hover:decoration-ink";
+const COPY_LINK =
+  "font-semibold text-ink underline decoration-orange decoration-2 underline-offset-[3px] transition-colors hover:text-orange-deep";
 
 interface HeroProps {
   /** Place to preselect in the picker; undefined when detection found nothing. */
@@ -29,25 +29,17 @@ export function Hero({ countryId, onSelectCountry }: HeroProps) {
         </h1>
 
         <p className="mb-6 max-w-[54ch] text-[17px] leading-[1.56] text-ink-soft">
-          Each year, the{" "}
+          Each year, the Oxford English Dictionary adds hundreds of words. The OED is regarded as
+          the{" "}
           <a
-            className={DICTIONARY_LINK}
-            href="https://www.oed.com/information/updates?tl=true"
+            className={COPY_LINK}
+            href="https://www.oed.com/information/about-the-oed?tl=true"
             target="_blank"
             rel="noreferrer"
           >
-            Oxford English Dictionary
-          </a>{" "}
-          and{" "}
-          <a
-            className={DICTIONARY_LINK}
-            href="https://www.merriam-webster.com/wordplay/new-words-in-the-dictionary"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Merriam-Webster
-          </a>{" "}
-          add hundreds of words. This is a selection of 2026 additions tied to particular places.
+            accepted authority on the English language
+          </a>
+          . This is a selection of 2026 additions tied to particular places.
         </p>
 
         <div className="mb-2.5 flex flex-wrap items-stretch gap-2.5">

@@ -2,7 +2,7 @@
   "name": "word-passport",
   "version": "0.1.0",
   "private": true,
-  "description": "New words added to the Oxford English Dictionary and Merriam-Webster in 2026, place by place.",
+  "description": "New words added to the Oxford English Dictionary in 2026, place by place.",
   "type": "module",
   "engines": {
     "node": ">=22.12.0"
