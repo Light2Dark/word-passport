@@ -1,11 +1,14 @@
 import { useEffect } from "react";
 import { Outlet, useLocation } from "react-router";
 
+import { usePageMetadata } from "@/lib/use-page-metadata";
+
 import { SiteFooter } from "./SiteFooter";
 import { SiteHeader } from "./SiteHeader";
 
 export function AppLayout() {
   const { hash, pathname } = useLocation();
+  usePageMetadata(pathname);
 
   useEffect(() => {
     if (!hash) {

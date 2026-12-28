@@ -4,7 +4,6 @@ import { Container } from "@/components/ui/Container";
 import { catalog } from "@/content";
 import { CountryView } from "@/features/countries/CountryView";
 import { Hero } from "@/features/countries/Hero";
-import { usePageTitle } from "@/lib/use-page-title";
 
 import { NotFoundPage } from "./NotFoundPage";
 
@@ -12,7 +11,6 @@ export function CountryPage() {
   const { countryId } = useParams<{ countryId: string }>();
   const navigate = useNavigate();
   const country = countryId ? catalog.getCountry(countryId) : undefined;
-  usePageTitle(country ? `${country.name}: new English words of 2026` : "Place not found");
 
   if (!country) {
     return <NotFoundPage />;

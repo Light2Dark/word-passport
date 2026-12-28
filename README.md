@@ -133,9 +133,10 @@ dictionaries, trend providers or geo sources.
 Live at [word-passport.pages.dev](https://word-passport.pages.dev) on Cloudflare Pages. Pushes to
 `master` automatically build and deploy to production; other branches get preview deployments.
 
-The build in `dist/` is fully static. Cloudflare Pages serves the SPA fallback for deep links. Until
-a Pages Function supplies an edge country header, the default place is guessed client-side from
-`Intl` locale and time zone (`src/lib/geo.ts`).
+The build in `dist/` contains HTML for the homepage and every place and word, plus a sitemap,
+`robots.txt`, and a custom 404 page. Cloudflare Pages serves the HTML at extensionless URLs.
+React hydrates the pages in the browser, and the homepage can then select a place using the
+browser’s locale and time zone (`src/lib/geo.ts`).
 
 ## Roadmap
 

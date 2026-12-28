@@ -1,7 +1,9 @@
 import { Mail } from "lucide-react";
+import { Link } from "react-router";
 
 import { Container } from "@/components/ui/Container";
 import { GitHubIcon } from "@/components/ui/GitHubIcon";
+import { catalog } from "@/content";
 
 const ICON_LINK =
   "inline-flex size-8 items-center justify-center rounded-full text-cream/70 transition-colors hover:bg-cream/10 hover:text-cream focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow";
@@ -62,6 +64,20 @@ export function SiteFooter() {
             <Mail className="size-[18px]" aria-hidden="true" />
           </a>
         </div>
+      </Container>
+      <Container className="mt-3">
+        <details className="text-sm">
+          <summary className="w-fit cursor-pointer">Browse places</summary>
+          <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-2">
+            {catalog.countries.map((country) => (
+              <li key={country.id}>
+                <Link className={SOURCE_LINK} to={`/c/${country.id}`}>
+                  {country.name}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </details>
       </Container>
     </footer>
   );

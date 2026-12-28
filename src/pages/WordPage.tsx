@@ -11,7 +11,6 @@ import { entryLinkLabel, googleTrendsUrl } from "@/features/words/links";
 import { PronunciationList } from "@/features/words/PronunciationList";
 import { cn } from "@/lib/cn";
 import { accentVars, type CSSVars } from "@/lib/css";
-import { usePageTitle } from "@/lib/use-page-title";
 
 import { NotFoundPage } from "./NotFoundPage";
 
@@ -20,7 +19,6 @@ export function WordPage() {
   const word = wordId ? catalog.getWord(wordId) : undefined;
   const country = word ? catalog.getCountry(word.countryId) : undefined;
   const variety = word ? catalog.getVarietyForCountry(word.countryId) : undefined;
-  usePageTitle(word && country ? `${word.word} — ${country.name}` : "Word not found");
 
   if (!word || !country || !variety) {
     return <NotFoundPage />;
