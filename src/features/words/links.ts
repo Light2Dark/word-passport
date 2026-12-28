@@ -1,4 +1,4 @@
-import type { DictionaryId, Word } from "@/content";
+import type { DictionaryId, Word, WordSource } from "@/content";
 
 const SOURCE_LABELS: Record<DictionaryId, string> = {
   oed: "OED entry",
@@ -8,6 +8,15 @@ const SOURCE_LABELS: Record<DictionaryId, string> = {
 
 export function sourceLabel(dictionary: DictionaryId): string {
   return SOURCE_LABELS[dictionary];
+}
+
+/** Button label for one source: plain "OED entry", or "OED verb entry" for a folded-in sense. */
+export function entryLinkLabel(source: WordSource): string {
+  if (!source.label) {
+    return sourceLabel(source.dictionary);
+  }
+  const prefix = source.dictionary === "oed" ? "OED" : sourceLabel(source.dictionary);
+  return `${prefix} ${source.label} entry`;
 }
 
 export function googleTrendsUrl(word: Pick<Word, "word">): string {

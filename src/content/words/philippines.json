@@ -10,8 +10,9 @@
     "tags": ["Food"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=boodle%20fight"
-    }
+      "url": "https://www.oed.com/dictionary/boodle-fight_n?tab=meaning_and_use&tl=true#1382183130"
+    },
+    "wiktionaryTitle": "boodle fight"
   },
   {
     "id": "bunso",
@@ -20,12 +21,13 @@
     "addedIn": "2026-03",
     "status": "new-entry",
     "gloss": "The youngest child in the family.",
-    "backstory": "From Tagalog; one of seven Philippine English additions.",
+    "backstory": "From Tagalog, where it can also be used affectionately as a form of address.",
     "tags": ["Tagalog loanword"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=bunso"
-    }
+      "url": "https://www.oed.com/dictionary/bunso_n?tab=meaning_and_use&tl=true#1506191040"
+    },
+    "wiktionaryTitle": "bunso"
   },
   {
     "id": "inasal",
@@ -38,8 +40,9 @@
     "tags": ["Food"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=inasal"
-    }
+      "url": "https://www.oed.com/dictionary/inasal_n?tab=meaning_and_use&tl=true#1512000840"
+    },
+    "wiktionaryTitle": "inasal"
   },
   {
     "id": "palengke",
@@ -52,21 +55,38 @@
     "tags": ["Tagalog loanword"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=palengke"
-    }
+      "url": "https://www.oed.com/dictionary/palengke_n?tab=meaning_and_use&tl=true#1513912850"
+    },
+    "wiktionaryTitle": "palengke"
   },
   {
-    "id": "pinay",
-    "word": "Pinay",
+    "id": "promdi",
+    "word": "promdi",
+    "partOfSpeech": "noun & adjective",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "Someone from a rural part of the Philippines, or relating to the provinces.",
+    "backstory": "The word comes from a playful rendering of “from the province”.",
+    "tags": ["Places"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/promdi_n?tab=meaning_and_use&tl=true#1512204150"
+    },
+    "wiktionaryTitle": "promdi"
+  },
+  {
+    "id": "bolo-knife",
+    "word": "bolo knife",
     "partOfSpeech": "noun",
     "addedIn": "2026-03",
     "status": "new-entry",
-    "gloss": "A Filipina woman.",
-    "backstory": "From “Pilipina”; the male counterpart is Pinoy.",
-    "tags": ["Tagalog loanword"],
+    "gloss": "A long Filipino chopping blade, or a similar knife.",
+    "backstory": "The same name was used for military knives modelled on the Filipino blade.",
+    "tags": ["Tools"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=Pinay"
-    }
+      "url": "https://www.oed.com/dictionary/bolo-knife_n?tab=meaning_and_use&tl=true#1499289380"
+    },
+    "wiktionaryTitle": "Bolo knife"
   }
 ]

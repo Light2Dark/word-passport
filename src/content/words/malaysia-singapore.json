@@ -1,59 +1,92 @@
 [
   {
-    "id": "agak-agak",
-    "word": "agak-agak",
-    "partOfSpeech": "noun & verb",
-    "addedIn": "2026-03",
-    "status": "new-entry",
-    "gloss": "A rough estimate; to estimate by feel rather than measuring.",
-    "backstory": "From Malay; the word every home cook needs — “agak-agak the salt”.",
-    "tags": ["Malay loanword"],
-    "source": {
-      "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=agak-agak"
-    }
-  },
-  {
-    "id": "jialat",
-    "word": "jialat",
-    "partOfSpeech": "adjective",
-    "addedIn": "2026-03",
-    "status": "new-entry",
-    "gloss": "Terrible, exhausting, in a bad way.",
-    "backstory": "From Hokkien; common in Singlish and Manglish.",
-    "tags": ["Singlish"],
-    "source": {
-      "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=jialat"
-    }
-  },
-  {
-    "id": "kaypoh",
-    "word": "kaypoh",
-    "partOfSpeech": "adjective & noun",
-    "addedIn": "2026-03",
-    "status": "new-entry",
-    "gloss": "Nosy; a busybody.",
-    "backstory": "From Hokkien; also used as a verb — to poke your nose in.",
-    "tags": ["Singlish"],
-    "source": {
-      "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=kaypoh"
-    }
-  },
-  {
     "id": "assam-laksa",
     "word": "assam laksa",
     "partOfSpeech": "noun",
     "addedIn": "2026-03",
     "status": "new-entry",
     "gloss": "A sour, fish-based noodle dish from Penang.",
-    "backstory": "Malay asam means tamarind; one of 14 new regional entries.",
+    "backstory": "The sourness often comes from tamarind, called “asam” in Malay.",
     "tags": ["Food"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=assam%20laksa"
-    }
+      "url": "https://www.oed.com/dictionary/assam-laksa_n?tab=meaning_and_use&tl=true#1498343920"
+    },
+    "wikipediaTitle": "Laksa"
+  },
+  {
+    "id": "agak-agak",
+    "word": "agak-agak",
+    "partOfSpeech": "noun & verb",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "A rough estimate made by feel, especially in the kitchen — or to estimate that way yourself.",
+    "backstory": "From Malay; the noun dates to 1975 and the verb to 1995. Both come in handy when measuring a pinch or splash.",
+    "tags": ["Malay loanword", "Cooking"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/agak-agak_n?tab=meaning_and_use&tl=true#1498418820"
+    },
+    "wiktionaryTitle": "agak-agak",
+    "additionalSources": [
+      {
+        "dictionary": "oed",
+        "url": "https://www.oed.com/dictionary/agak-agak_v?tab=meaning_and_use&tl=true#1498410160",
+        "label": "verb"
+      }
+    ]
+  },
+  {
+    "id": "boleh",
+    "word": "boleh",
+    "partOfSpeech": "verb & interjection",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "To be able to do something. As an interjection, “can do” or “yes, that works”.",
+    "backstory": "It features in the Malaysian expression “Malaysia boleh”.",
+    "tags": ["Malay loanword"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/boleh_v?tab=meaning_and_use&tl=true#1498321460"
+    },
+    "wiktionaryTitle": "boleh"
+  },
+  {
+    "id": "bto",
+    "word": "BTO",
+    "partOfSpeech": "noun & verb",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "Singapore’s Build to Order public housing scheme, a flat built under it — or to apply for one.",
+    "backstory": "Eligible buyers apply for flats in new developments; the housing abbreviation also works as an everyday verb.",
+    "tags": ["Housing"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/bto_n?tab=meaning_and_use&tl=true#1499842080"
+    },
+    "wiktionaryTitle": "BTO",
+    "additionalSources": [
+      {
+        "dictionary": "oed",
+        "url": "https://www.oed.com/dictionary/bto_v?tab=meaning_and_use&tl=true#1499863420",
+        "label": "verb"
+      }
+    ]
+  },
+  {
+    "id": "degazette",
+    "word": "degazette",
+    "partOfSpeech": "verb",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "To take land off an official register so its protected status is removed.",
+    "backstory": "The OED lists the term in both its Malaysian and Singapore English and South African English roundups.",
+    "tags": ["Public policy"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/degazette_v?tab=meaning_and_use&tl=true#1498307120"
+    },
+    "wiktionaryTitle": "degazette"
   },
   {
     "id": "ice-kacang",
@@ -66,7 +99,74 @@
     "tags": ["Food"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=ice%20kacang"
+      "url": "https://www.oed.com/dictionary/ice-kacang_n?tab=meaning_and_use&tl=true#1498399430"
+    },
+    "wiktionaryTitle": "ice kacang"
+  },
+  {
+    "id": "jialat",
+    "word": "jialat",
+    "partOfSpeech": "adjective",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "Terrible, exhausting, in a bad way.",
+    "backstory": "From Hokkien; common in Singlish and Manglish.",
+    "tags": ["Singlish"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/jialat_adj?tab=meaning_and_use&tl=true#1499294940"
+    },
+    "wiktionaryTitle": "jialat"
+  },
+  {
+    "id": "kaypoh",
+    "word": "kaypoh",
+    "partOfSpeech": "noun, adjective & verb",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "Nosy, or a person who pokes into other people’s business — also, to pry or meddle.",
+    "backstory": "From Hokkien; the verb shares its spelling with the word for a busybody.",
+    "tags": ["Singlish", "Hokkien loanword"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/kaypoh_n?tab=meaning_and_use&tl=true#1500543390"
+    },
+    "wiktionaryTitle": "kaypoh",
+    "additionalSources": [
+      {
+        "dictionary": "oed",
+        "url": "https://www.oed.com/dictionary/kaypoh_v?tab=meaning_and_use&tl=true#1500576350",
+        "label": "verb"
+      }
+    ]
+  },
+  {
+    "id": "mat-salleh",
+    "word": "Mat Salleh",
+    "partOfSpeech": "noun & adjective",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "A light-skinned person, especially a Westerner, or relating to such a person.",
+    "backstory": "The OED traces the expression to Malay and records it in Malaysia and Singapore.",
+    "tags": ["Malay loanword"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/mat-salleh_n?tab=meaning_and_use&tl=true#1499965800"
+    },
+    "wiktionaryTitle": "Mat Salleh"
+  },
+  {
+    "id": "play-play",
+    "word": "play play",
+    "partOfSpeech": "verb",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "To mess about or treat something lightly.",
+    "backstory": "“Don’t play play” tells someone to take the situation seriously.",
+    "tags": ["Everyday speech"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/play-play_v?tab=meaning_and_use&tl=true#1499889820"
     }
   }
 ]

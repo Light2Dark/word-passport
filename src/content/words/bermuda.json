@@ -1,19 +1,5 @@
 [
   {
-    "id": "hamma",
-    "word": "hamma",
-    "partOfSpeech": "noun",
-    "addedIn": "2026-09",
-    "status": "new-entry",
-    "gloss": "Friend; also a warm term of address — “Hey, hamma!”",
-    "backstory": "Recorded from 1980; origin unknown, though it sounds like “hammer”.",
-    "tags": ["Bermudian English"],
-    "source": {
-      "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=hamma"
-    }
-  },
-  {
     "id": "bimpert",
     "word": "bimpert",
     "partOfSpeech": "noun",
@@ -24,8 +10,24 @@
     "tags": ["Bermudian English"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=bimpert"
-    }
+      "url": "https://www.oed.com/dictionary/bimpert_n?tab=factsheet&tl=true#1648611980"
+    },
+    "wiktionaryTitle": "bimpert"
+  },
+  {
+    "id": "hamma",
+    "word": "hamma",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "Friend; also a warm term of address — “Hey, hamma!”",
+    "backstory": "Recorded from 1980; origin unknown, though it sounds like “hammer”.",
+    "tags": ["Bermudian English"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/hamma_n?tab=meaning_and_use&tl=true#1648986500"
+    },
+    "wiktionaryTitle": "hamma"
   },
   {
     "id": "shadeesh",
@@ -38,21 +40,7 @@
     "tags": ["Food"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=shadeesh"
-    }
-  },
-  {
-    "id": "to-cut-someones-tail",
-    "word": "to cut someone’s tail",
-    "partOfSpeech": "phrase",
-    "addedIn": "2026-09",
-    "status": "new-entry",
-    "gloss": "To punish someone physically or beat them up.",
-    "backstory": "The earliest quotation is from Trinidadian writer Samuel Selvon, 1956.",
-    "tags": ["Phrase"],
-    "source": {
-      "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=to%20cut%20someone%E2%80%99s%20tail"
+      "url": "https://www.oed.com/dictionary/shadeesh_n?tab=meaning_and_use&tl=true#1648828550"
     }
   }
 ]

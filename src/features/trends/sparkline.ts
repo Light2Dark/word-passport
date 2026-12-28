@@ -56,10 +56,3 @@ export function buildSparklineGeometry(
 }
 
 export const MONTH_INITIALS = ["J", "F", "M", "A", "M", "J", "J", "A", "S", "O", "N", "D"] as const;
-
-/** Orders trend points by month; the pageview API only needs month + views. */
-export function trendValues(
-  points: readonly { readonly month: number; readonly views: number }[],
-): number[] {
-  return [...points].sort((a, b) => a.month - b.month).map((point) => point.views);
-}

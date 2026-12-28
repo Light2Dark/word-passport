@@ -1,13 +1,13 @@
 import type { Variety } from "./schema";
 
 const OED_SEP_2026 =
-  "https://www.oed.com/discover/new-words-from-around-the-world-in-the-oed-september-2026-update";
+  "https://www.oed.com/discover/new-words-from-around-the-world-in-the-oed-september-2026-update?tl=true";
 const OED_JUN_2026 =
-  "https://www.oed.com/discover/new-words-from-around-the-world-in-the-oed-june-2026-update";
+  "https://www.oed.com/discover/new-words-from-around-the-world-in-the-oed-june-2026-update?tl=true";
 const OED_MAR_2026 =
-  "https://www.oed.com/discover/new-words-from-around-the-world-in-the-oed-march-2026-update/";
-const MERRIAM_WEBSTER_NEW_WORDS =
-  "https://www.merriam-webster.com/wordplay/new-words-in-the-dictionary";
+  "https://www.oed.com/discover/new-words-from-around-the-world-in-the-oed-march-2026-update/?tl=true";
+const OED_MAR_2026_NEW_ENTRIES =
+  "https://www.oed.com/information/updates/march-2026/new-word-entries?tl=true";
 
 /** Varieties of English as dictionaries tag them, with the palette used across the UI. */
 export const VARIETIES: readonly Variety[] = [
@@ -31,16 +31,6 @@ export const VARIETIES: readonly Variety[] = [
     accent: "#1b6ca8",
     accentSoft: "#e1eef8",
     release: { label: "OED World English update, Sep 2026", url: OED_SEP_2026 },
-  },
-  {
-    id: "korean",
-    label: "Korean English",
-    accent: "#5b4bc4",
-    accentSoft: "#e7e4f8",
-    release: {
-      label: "OED, Jan 2026 (via Korea Times)",
-      url: "https://www.koreatimes.co.kr/lifestyle/trends/20260107/ramyeon-among-8-new-korean-words-added-to-oxford-english-dictionary",
-    },
   },
   {
     id: "australian",
@@ -113,13 +103,20 @@ export const VARIETIES: readonly Variety[] = [
     release: { label: "OED World English update, Sep 2026", url: OED_SEP_2026 },
   },
   {
+    id: "south-african",
+    label: "South African English",
+    accent: "#774521",
+    accentSoft: "#f9e9d9",
+    release: { label: "OED World English update, Mar 2026", url: OED_MAR_2026 },
+  },
+  {
     id: "us-english",
-    label: "US English (Merriam-Webster)",
+    label: "US English",
     accent: "#3b49df",
     accentSoft: "#e1e4fb",
     release: {
-      label: "Merriam-Webster, September 2026 additions",
-      url: MERRIAM_WEBSTER_NEW_WORDS,
+      label: "OED new word entries, Mar 2026",
+      url: OED_MAR_2026_NEW_ENTRIES,
     },
   },
 ];

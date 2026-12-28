@@ -3,7 +3,6 @@ import { useNavigate } from "react-router";
 
 import { Container } from "@/components/ui/Container";
 import { catalog } from "@/content";
-import { CountryStrip } from "@/features/countries/CountryStrip";
 import { CountryView } from "@/features/countries/CountryView";
 import { detectCountry } from "@/features/countries/detect-country";
 import { Hero } from "@/features/countries/Hero";
@@ -19,21 +18,15 @@ export function HomePage() {
     return null;
   }
 
-  const hint = detected
-    ? `We guessed from your location — showing ${detected.name}. Change it anytime.`
-    : "We couldn’t guess from your location — pick a country, or browse the places below.";
-
   return (
     <Container>
       <Hero
         countryId={country.id}
-        hint={hint}
         onSelectCountry={(countryId) => {
           void navigate(`/c/${countryId}`);
         }}
       />
       <CountryView country={country} />
-      <CountryStrip currentCountryId={country.id} />
     </Container>
   );
 }

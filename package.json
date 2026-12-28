@@ -2,7 +2,7 @@
   "name": "word-passport",
   "version": "0.1.0",
   "private": true,
-  "description": "What did your country give English in 2026? A country-by-country guide to the words dictionaries added this year.",
+  "description": "New words added to the Oxford English Dictionary and Merriam-Webster in 2026, place by place.",
   "type": "module",
   "engines": {
     "node": ">=22.12.0"
@@ -22,8 +22,12 @@
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
     "content:review": "tsx scripts/build-review-sheet.ts",
+    "content:validate": "tsx scripts/validate-content.ts",
+    "content:pronunciations": "tsx scripts/fetch-pronunciations.ts",
     "check": "npm run typecheck && npm run lint && npm run lint:css && npm run format:check && npm run test",
-    "prepare": "husky"
+    "prepare": "husky",
+    "content:ingest": "tsx scripts/ingest-oed.ts",
+    "content:trends": "tsx scripts/fetch-trends.ts"
   },
   "lint-staged": {
     "*.{ts,tsx,js,mjs}": [
@@ -62,6 +66,7 @@
     "@vitejs/plugin-react": "^6.4.0",
     "@vitest/coverage-v8": "^5.1.2",
     "@vitest/eslint-plugin": "^1.6.29",
+    "cheerio": "^1.2.0",
     "eslint": "^9.39.5",
     "eslint-config-prettier": "^10.2.0",
     "eslint-import-resolver-typescript": "^4.4.6",

@@ -1,0 +1,2394 @@
+{
+  "dishlicker_n": {
+    "headword": "dishlicker",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈdɪʃˌlɪkə/",
+        "respelling": "DISH-lick-uh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/di/dis/dishlicker__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈdɪʃˌlɪkər/",
+        "respelling": "DISH-lick-uhr",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/di/dis/dishlicker__us_1.mp3"
+      },
+      {
+        "accent": "Australian English",
+        "ipa": "/ˈdɪʃˌlɪkə/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/di/dis/dishlicker__au_1.mp3"
+      }
+    ]
+  },
+  "donkey-vote_n": {
+    "headword": "donkey vote",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈdɒŋki vəʊt/",
+        "respelling": "DONG-kee voht",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/do/don/donkey_vote_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈdɔŋki ˌvoʊt/",
+        "respelling": "DAWNG-kee voht",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/do/don/donkey_vote_1_us_1.mp3"
+      },
+      {
+        "accent": "Australian English",
+        "ipa": "/ˈdɔŋki vəʉt/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/do/don/donkey_vote_1_au_1.mp3"
+      }
+    ]
+  },
+  "doover_n2": {
+    "headword": "doover",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈduːvə/",
+        "respelling": "DOO-vuh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/do/doo/doover__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈduvər/",
+        "respelling": "DOO-vuhr",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/do/doo/doover__us_1.mp3"
+      },
+      {
+        "accent": "Australian English",
+        "ipa": "/ˈdʉːvə/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/do/doo/doover__au_1.mp3"
+      }
+    ]
+  },
+  "flannie_n": {
+    "headword": "flannie",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈflani/",
+        "respelling": "FLAN-ee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/f/fl/fla/flannie__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈflæni/",
+        "respelling": "FLAN-ee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/f/fl/fla/flannie__us_1.mp3"
+      },
+      {
+        "accent": "Australian English",
+        "ipa": "/ˈflæni/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/f/fl/fla/flannie__au_1.mp3"
+      }
+    ]
+  },
+  "flog_n": {
+    "headword": "flog",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/flɒɡ/",
+        "respelling": "flog",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/f/fl/flo/flog__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/flɑɡ/",
+        "respelling": "flahg",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/f/fl/flo/flog__us_1.mp3"
+      },
+      {
+        "accent": "Australian English",
+        "ipa": "/flɔɡ/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/f/fl/flo/flog__au_1.mp3"
+      }
+    ]
+  },
+  "horse-doovers_n": {
+    "headword": "horse doovers",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˌhɔːs ˈduːvəz/",
+        "respelling": "horss DOO-vuhz",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/h/ho/hor/horse_doovers_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˌhɔrs ˈduvərz/",
+        "respelling": "horss DOO-vuhrz",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/h/ho/hor/horse_doovers_1_us_1.mp3"
+      }
+    ]
+  },
+  "kafoops_n": {
+    "headword": "Kafoops",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/kəˈfuːps/",
+        "respelling": "kuh-FOOPS",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/k/ka/kaf/kafoops_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/kəˈfups/",
+        "respelling": "kuh-FOOPS",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/k/ka/kaf/kafoops_1_us_1.mp3"
+      },
+      {
+        "accent": "Australian English",
+        "ipa": "/kəˈfʉːps/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/k/ka/kaf/kafoops_1_au_1.mp3"
+      }
+    ]
+  },
+  "love-job_n": {
+    "headword": "love job",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈlʌv dʒɒb/",
+        "respelling": "LUV job",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/l/lo/lov/love_job_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈləv ˌdʒɑb/",
+        "respelling": "LUV jahb",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/l/lo/lov/love_job_1_us_1.mp3"
+      },
+      {
+        "accent": "Australian English",
+        "ipa": "/ˈlʌv dʒɔb/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/l/lo/lov/love_job_1_au_1.mp3"
+      }
+    ]
+  },
+  "saltie_n": {
+    "headword": "saltie",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈsɒlti/",
+        "respelling": "SOL-tee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/sa/sal/salty__gb_2.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈsɔlti/",
+        "respelling": "SAWL-tee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/sa/sal/salty__us_1.mp3"
+      },
+      {
+        "accent": "Australian English",
+        "ipa": "/ˈsɔlti/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/sa/sal/salty__au_1.mp3"
+      }
+    ]
+  },
+  "scungies_n": {
+    "headword": "scungies",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈskʌndʒiz/",
+        "respelling": "SKUN-jeez",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/sc/scu/scungies__gb_2.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈskəndʒiz/",
+        "respelling": "SKUN-jeez",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/sc/scu/scungies__us_1.mp3"
+      },
+      {
+        "accent": "Australian English",
+        "ipa": "/ˈskʌndʒiz/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/sc/scu/scungies__au_1.mp3"
+      }
+    ]
+  },
+  "snot-block_n": {
+    "headword": "snot block",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈsnɒt blɒk/",
+        "respelling": "SNOT block",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/sn/sno/snot_block_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈsnɑt ˌblɑk/",
+        "respelling": "SNAHT blahk",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/sn/sno/snot_block_1_us_1.mp3"
+      },
+      {
+        "accent": "Australian English",
+        "ipa": "/ˈsnɔt blɔk/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/sn/sno/snot_block_1_au_1.mp3"
+      }
+    ]
+  },
+  "yeah-nah_adv": {
+    "headword": "yeah nah",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˌjɛː ˈna/",
+        "respelling": "yair NA",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/y/ye/yea/yeah_nah_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˌjɛ ˈnɑ/",
+        "respelling": "ye NAH",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/y/ye/yea/yeah_nah_1_us_1.mp3"
+      },
+      {
+        "accent": "Australian English",
+        "ipa": "/ˌjeː ˈnʌː/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/y/ye/yea/yeah_nah_1_au_1.mp3"
+      },
+      {
+        "accent": "New Zealand English",
+        "ipa": "/ˌjeə ˈnʌː/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/y/ye/yea/yeah_nah_1_nz_1.mp3"
+      }
+    ]
+  },
+  "bimpert_n": {
+    "headword": "bimpert",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈbɪmpət/",
+        "respelling": "BIM-puht",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bi/bim/bimpert__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈbɪmpərt/",
+        "respelling": "BIM-puhrt",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bi/bim/bimpert__us_1.mp3"
+      },
+      {
+        "accent": "Bermudian English",
+        "ipa": "/ˈbɪmpət/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bi/bim/bimpert__bm_1.mp3"
+      }
+    ]
+  },
+  "hamma_n": {
+    "headword": "hamma",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈhamə/",
+        "respelling": "HAM-uh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/h/ha/ham/hamma__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈhæmə/",
+        "respelling": "HAM-uh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/h/ha/ham/hamma__us_1.mp3"
+      },
+      {
+        "accent": "Bermudian English",
+        "ipa": "/ˈhæmə/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/h/ha/ham/hamma__bm_1.mp3"
+      }
+    ]
+  },
+  "shadeesh_n": {
+    "headword": "shadeesh",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ʃəˈdiːʃ/",
+        "respelling": "shuh-DEESH",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/sh/sha/shadeesh__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ʃəˈdiʃ/",
+        "respelling": "shuh-DEESH",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/sh/sha/shadeesh__us_1.mp3"
+      },
+      {
+        "accent": "Bermudian English",
+        "ipa": "/ʃəˈdiʃ/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/sh/sha/shadeesh__bm_1.mp3"
+      }
+    ]
+  },
+  "cashspiel_n": {
+    "headword": "cashspiel",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈkaʃspiːl/",
+        "respelling": "KASH-speel",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/c/ca/cas/cashspiel__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈkæʃˌspil/",
+        "respelling": "KASH-speel",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/c/ca/cas/cashspiel__us_1.mp3"
+      },
+      {
+        "accent": "Canadian English",
+        "ipa": "/ˈkæʃˌspɪil/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/c/ca/cas/cashspiel__cd_1.mp3"
+      }
+    ]
+  },
+  "elbows-up_phr": {
+    "headword": "elbows up",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˌɛlbəʊz ˈʌp/",
+        "respelling": "el-bohz UP",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/e/el/elb/elbows_up_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˌɛlˌboʊz ˈəp/",
+        "respelling": "el-bohz UP",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/e/el/elb/elbows_up_1_us_1.mp3"
+      },
+      {
+        "accent": "Canadian English",
+        "ipa": "/ˌɛlˌbɵʊz ˈʌp/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/e/el/elb/elbows_up_1_cd_1.mp3"
+      }
+    ]
+  },
+  "kitty-corner_adj": {
+    "headword": "kitty-corner",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈkɪtiˌkɔːnə/",
+        "respelling": "KIT-ee-kor-nuh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/k/ki/kit/kitty_corner_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈkɪdiˌkɔrnər/",
+        "respelling": "KID-ee-kor-nuhr",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/k/ki/kit/kitty_corner_1_us_1.mp3"
+      },
+      {
+        "accent": "Canadian English",
+        "ipa": "/ˈkɪdiˌkɔrnər/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/k/ki/kit/kitty_corner_1_cd_1.mp3"
+      }
+    ]
+  },
+  "kokum_n2": {
+    "headword": "kokum",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈkəʊkəm/",
+        "respelling": "KOH-kuhm",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/c/co/coc/cocum__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈkoʊkəm/",
+        "respelling": "KOH-kuhm",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/k/ko/kok/kokum__us_1.mp3"
+      },
+      {
+        "accent": "Canadian English",
+        "ipa": "/ˈkɵʊkəm/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/k/ko/kok/kokum__cd_1.mp3"
+      }
+    ]
+  },
+  "point-form_n": {
+    "headword": "point form",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈpɔɪnt fɔːm/",
+        "respelling": "POYNT form",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/p/po/poi/point_form_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈpɔɪnt ˌfɔrm/",
+        "respelling": "POYNT form",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/p/po/poi/point_form_1_us_1.mp3"
+      },
+      {
+        "accent": "Canadian English",
+        "ipa": "/ˈpɔɪnt ˌfɔrm/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/p/po/poi/point_form_1_cd_1.mp3"
+      }
+    ]
+  },
+  "canboulay_n": {
+    "headword": "Canboulay",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈkanbʊleɪ/",
+        "respelling": "KAN-boo-lay",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/c/ca/can/canboulay_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈkænbuˌleɪ/",
+        "respelling": "KAN-boo-lay",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/c/ca/can/canboulay_1_us_1.mp3"
+      },
+      {
+        "accent": "Caribbean English",
+        "ipa": "/ˈkæmbuːˌleː/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/c/ca/can/canboulay_1_cb_1.mp3"
+      }
+    ]
+  },
+  "douen_n": {
+    "headword": "douen",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/dwɛn/",
+        "respelling": "dwen",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/do/dou/douen__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/dwɛn/",
+        "respelling": "dwen",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/do/dou/douen__us_1.mp3"
+      },
+      {
+        "accent": "Caribbean English",
+        "ipa": "/dwɛn/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/do/dou/douen__cb_1.mp3"
+      }
+    ]
+  },
+  "hornerman_n": {
+    "headword": "hornerman",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈhɔːnəman/",
+        "respelling": "HOR-nuh-man",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/h/ho/hor/hornerman__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈhɔrnərˌmæn/",
+        "respelling": "HOR-nuhr-man",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/h/ho/hor/hornerman__us_1.mp3"
+      },
+      {
+        "accent": "Caribbean English",
+        "ipa": "/ˈhoː(r)nʌˌman/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/h/ho/hor/hornerman__cb_1.mp3"
+      }
+    ]
+  },
+  "jablesse_n": {
+    "headword": "jablesse",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/dʒaˈblɛs/",
+        "respelling": "jab-LESS",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/j/ja/jab/jablesse__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/dʒæˈblɛs/",
+        "respelling": "jab-LESS",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/j/ja/jab/jablesse__us_1.mp3"
+      },
+      {
+        "accent": "Caribbean English",
+        "ipa": "/dʒaˈblɛs/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/j/ja/jab/jablesse__cb_1.mp3"
+      }
+    ]
+  },
+  "nana_n3": {
+    "headword": "nana",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈnɑːnə/",
+        "respelling": "NAH-nuh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/n/na/nan/nana__gb_2.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈnɑnə/",
+        "respelling": "NAH-nuh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/n/no/non/nona__1_us_3.mp3"
+      },
+      {
+        "accent": "Indian English",
+        "ipa": "/ˈnaːna/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/n/na/nan/nana__in_3.mp3"
+      },
+      {
+        "accent": "Caribbean English",
+        "ipa": "/ˈnaːnʌ/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/n/na/nan/nana__cb_1.mp3"
+      }
+    ]
+  },
+  "nani_n": {
+    "headword": "nani",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈnɑːni/",
+        "respelling": "NAH-nee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/n/na/nan/nani__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈnɑni/",
+        "respelling": "NAH-nee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/n/na/nan/nani__us_1.mp3"
+      },
+      {
+        "accent": "Indian English",
+        "ipa": "/ˈnaːni/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/n/na/nan/nani__in_1.mp3"
+      },
+      {
+        "accent": "Caribbean English",
+        "ipa": "/ˈnaːni/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/n/na/nan/nani__cb_1.mp3"
+      }
+    ]
+  },
+  "trinbagonian_adj": {
+    "headword": "Trinbagonian",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˌtrɪnbeɪˈɡəʊniən/",
+        "respelling": "trin-bay-GOH-nee-uhn",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/t/tr/tri/trinbagonian_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˌtrɪnbeɪˈɡoʊniən/",
+        "respelling": "trin-bay-GOH-nee-uhn",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/t/tr/tri/trinbagonian_1_us_1.mp3"
+      },
+      {
+        "accent": "Caribbean English",
+        "ipa": "/ˌtrɪnbeːˈɡoːnjʌn/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/t/tr/tri/trinbagonian_1_cb_1.mp3"
+      }
+    ]
+  },
+  "vex-money_n": {
+    "headword": "vex money",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈvɛks ˌmʌni/",
+        "respelling": "VECKS mun-ee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/v/ve/vex/vex_money_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈvɛks ˌməni/",
+        "respelling": "VECKS mun-ee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/v/ve/vex/vex_money_1_us_1.mp3"
+      },
+      {
+        "accent": "West African English",
+        "ipa": "/ˈveks ˌmɔni/"
+      },
+      {
+        "accent": "Caribbean English",
+        "ipa": "/ˈvɛks ˌmʌni/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/v/ve/vex/vex_money_1_cb_1.mp3"
+      }
+    ]
+  },
+  "azmari_n": {
+    "headword": "azmari",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/azˈmɑːri/",
+        "respelling": "az-MAR-ee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/a/az/azm/azmari__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/æzˈmɑri/",
+        "respelling": "az-MAR-ee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/a/az/azm/azmari__us_1.mp3"
+      }
+    ]
+  },
+  "berbere_n": {
+    "headword": "berbere",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈbɛːbəreɪ/",
+        "respelling": "BAIR-buh-ray",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/be/ber/berbere__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈbɛrbəˌreɪ/",
+        "respelling": "BAIR-buh-ray",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/be/ber/berbere__us_1.mp3"
+      }
+    ]
+  },
+  "campuser_n": {
+    "headword": "campuser",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈkampəsə/",
+        "respelling": "KAM-puh-suh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/c/ca/cam/campuser__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈkæmpəsər/",
+        "respelling": "KAM-puh-suhr",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/c/ca/cam/campuser__us_1.mp3"
+      },
+      {
+        "accent": "East African English",
+        "ipa": "/ˈkampasa/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/c/ca/cam/campuser__ea_1.mp3"
+      }
+    ]
+  },
+  "detoother_n": {
+    "headword": "detoother",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/(ˌ)diːˈtuːθə/",
+        "respelling": "dee-TOO-thuh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/de/det/detoother__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/diˈtuθər/",
+        "respelling": "dee-TOO-thuhr",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/de/det/detoother__us_1.mp3"
+      },
+      {
+        "accent": "East African English",
+        "ipa": "/diˈtuθa/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/de/det/detoother__ea_1.mp3"
+      }
+    ]
+  },
+  "east-african-english_n": {
+    "headword": "East African English",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˌiːst ˌafrᵻk(ə)n ˈɪŋ(ɡ)lɪʃ/",
+        "respelling": "eest aff-ruh-kuhn ING-glish",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/e/ea/eas/east_african_english_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˌist ˌæfrəkən ˈɪŋ(ɡ)lɪʃ/",
+        "respelling": "eest aff-ruh-kuhn ING-glish",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/e/ea/eas/east_african_english_1_us_1.mp3"
+      }
+    ]
+  },
+  "kenyan-english_adj": {
+    "headword": "Kenyan English",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˌkɛnjən ˈɪŋ(ɡ)lɪʃ/",
+        "respelling": "ken-yuhn ING-glish",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/k/ke/ken/kenyan_english_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˌkɛnjən ˈɪŋ(ɡ)lɪʃ/",
+        "respelling": "ken-yuhn ING-glish",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/k/ke/ken/kenyan_english_1_us_1.mp3"
+      }
+    ]
+  },
+  "muchomo_n": {
+    "headword": "muchomo",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/muːˈtʃəʊməʊ/",
+        "respelling": "moo-CHOH-moh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/m/mu/muc/muchomo__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/muˈtʃoʊˌmoʊ/",
+        "respelling": "moo-CHOH-moh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/m/mu/muc/muchomo__us_1.mp3"
+      },
+      {
+        "accent": "East African English",
+        "ipa": "/muˈtʃomo/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/m/mu/muc/muchomo__ea_1.mp3"
+      }
+    ]
+  },
+  "tanzanian-english_n": {
+    "headword": "Tanzanian English",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˌtanzəˌniːən ˈɪŋ(ɡ)lɪʃ/",
+        "respelling": "tan-zuh-nee-uhn ING-glish",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/t/ta/tan/tanzanian_english_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˌtænzəˌniən ˈɪŋ(ɡ)lɪʃ/",
+        "respelling": "tan-zuh-nee-uhn ING-glish",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/t/ta/tan/tanzanian_english_1_us_1.mp3"
+      }
+    ]
+  },
+  "ugandan-english_n": {
+    "headword": "Ugandan English",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/juːˌɡandən ˈɪŋ(ɡ)lɪʃ/",
+        "respelling": "yoo-gan-duhn ING-glish",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/u/ug/uga/ugandan_english_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/juˌɡɑndən ˈɪŋ(ɡ)lɪʃ/",
+        "respelling": "yoo-gahn-duhn ING-glish",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/u/ug/uga/ugandan_english_1_us_1.mp3"
+      }
+    ]
+  },
+  "dan-tat_n": {
+    "headword": "dan tat",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˌdɑːn ˈtɑːt/",
+        "respelling": "dahn TAHT",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/da/dan/dan_tat_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˌdɑn ˈtɑt/",
+        "respelling": "dahn TAHT",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/da/dan/dan_tat_1_us_1.mp3"
+      },
+      {
+        "accent": "Hong Kong English",
+        "ipa": "/ˌdɑn ˈtɑt/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/da/dan/dan_tat_1_hk_1.mp3"
+      }
+    ]
+  },
+  "lap-sap_n": {
+    "headword": "lap sap",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˌlap ˈsap/",
+        "respelling": "lap SAP",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/l/la/lap/lap_sap_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˌlæp ˈsæp/",
+        "respelling": "lap SAP",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/l/la/lap/lap_sap_1_us_1.mp3"
+      },
+      {
+        "accent": "Hong Kong English",
+        "ipa": "/ˌlɑp ˈsɑp/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/l/la/lap/lap_sap_1_hk_2.mp3"
+      }
+    ]
+  },
+  "yin-yeung_n": {
+    "headword": "yin yeung",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˌjɪn ˈjʊŋ/",
+        "respelling": "yin YUUNG",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/y/yi/yin/yin_yeung_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˌjɪn ˈjəŋ/",
+        "respelling": "yin YUNG",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/y/yi/yin/yin_yeung_1_us_1.mp3"
+      },
+      {
+        "accent": "Hong Kong English",
+        "ipa": "/ˌjun ˈjɜŋ/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/y/yi/yin/yin_yeung_1_hk_1.mp3"
+      }
+    ]
+  },
+  "duchas_n": {
+    "headword": "duchas",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈduːxəs/",
+        "respelling": "DOO-khuhss",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/du/duc/duchas__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈdukəs/",
+        "respelling": "DOO-kuhss",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/du/duc/duchas__us_1.mp3"
+      },
+      {
+        "accent": "Irish English",
+        "ipa": "/ˈduːxəs/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/du/duc/duchas__ir_1.mp3"
+      }
+    ]
+  },
+  "erin-go-bragh_int": {
+    "headword": "Erin go Bragh",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˌɛrᵻn ɡə(ʊ) ˈbrɑː/",
+        "respelling": "err-uhn goh BRAH",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/e/er/eri/erin_go_bragh_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˌɛrən ɡə ˈbrɔ/",
+        "respelling": "air-uhn guh BRAW",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/e/er/eri/erin_go_bragh_1_us_1.mp3"
+      },
+      {
+        "accent": "Irish English",
+        "ipa": "/ˌeːrᵻn ɡə ˈbraː/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/e/er/eri/erin_go_bragh_1_ir_1.mp3"
+      }
+    ]
+  },
+  "galwegian_n2": {
+    "headword": "Galwegian",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ɡɔːlˈwiːdʒ(ə)n/",
+        "respelling": "gawl-WEE-juhn",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/g/ga/gal/galwegian_1_gb_2.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ɡɔlˈwidʒən/",
+        "respelling": "gawl-WEE-juhn",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/g/ga/gal/galwegian_1_us_1.mp3"
+      },
+      {
+        "accent": "Irish English",
+        "ipa": "/ɡɒːlˈwiːdʒən/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/g/ga/gal/galwegian_1_ir_1.mp3"
+      }
+    ]
+  },
+  "gubu_n2": {
+    "headword": "GUBU",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈɡuːbuː/",
+        "respelling": "GOO-boo",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/g/gu/gub/gubu__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈɡuˌbu/",
+        "respelling": "GOO-boo",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/g/gu/gub/gubu__us_1.mp3"
+      },
+      {
+        "accent": "Irish English",
+        "ipa": "/ˈɡuːbuː/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/g/gu/gub/gubu_1_ir_1_abbr.mp3"
+      }
+    ]
+  },
+  "hollier_n": {
+    "headword": "hollier",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈhɒliə/",
+        "respelling": "HOL-ee-uh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/h/ho/hol/hollier__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈhɑliər/",
+        "respelling": "HAH-lee-uhr",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/h/ho/hol/hollier__us_1.mp3"
+      },
+      {
+        "accent": "Irish English",
+        "ipa": "/ˈhɑliər/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/h/ho/hol/hollier__ir_1.mp3"
+      }
+    ]
+  },
+  "nip_n7": {
+    "headword": "nip",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/nɪp/",
+        "respelling": "nip",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/n/ni/nip/nip__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/nɪp/",
+        "respelling": "nip",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/n/ni/nip/nip__us_1.mp3"
+      },
+      {
+        "accent": "Irish English",
+        "ipa": "/nɪp/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/n/ni/nip/nip__ir_1.mp3"
+      }
+    ]
+  },
+  "skanger_n": {
+    "headword": "skanger",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈskaŋə/",
+        "respelling": "SKANG-uh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/sk/ska/skanger__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈskæŋər/",
+        "respelling": "SKANG-uhr",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/sk/ska/skanger__us_1.mp3"
+      },
+      {
+        "accent": "Irish English",
+        "ipa": "/ˈskæŋər/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/sk/ska/skanger__ir_1.mp3"
+      }
+    ]
+  },
+  "assam-laksa_n": {
+    "headword": "assam laksa",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˌasam ˈlaksə/",
+        "respelling": "ass-am LACK-suh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/a/as/ass/assam_laksa_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˌæsæm ˈlæksə/",
+        "respelling": "ass-am LACK-suh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/a/as/ass/assam_laksa_1_us_1.mp3"
+      },
+      {
+        "accent": "Malaysian English",
+        "ipa": "/ˌʌˌsʌm ˈlʌkˌsʌ/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/a/as/ass/assam_laksa_1_my_1.mp3"
+      },
+      {
+        "accent": "Singapore English",
+        "ipa": "/ˌʌsʌm ˈlʌkˌsʌ/"
+      }
+    ]
+  },
+  "agak-agak_n": {
+    "headword": "agak-agak",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/əˌɡakəˈɡak/",
+        "respelling": "uh-gack-uh-GACK",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/a/ag/aga/agak_agak_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/əˌɡɑkəˈɡɑk/",
+        "respelling": "uh-gahk-uh-GAHK",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/a/ag/aga/agak_agak_1_us_1.mp3"
+      },
+      {
+        "accent": "Malaysian English",
+        "ipa": "/əˌɡʌ(k)əˈɡʌ(k)/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/a/ag/aga/agak_agak_1_my_1.mp3"
+      },
+      {
+        "accent": "Singapore English",
+        "ipa": "/əˌɡʌkəˈɡʌk/"
+      }
+    ]
+  },
+  "agak-agak_v": {
+    "headword": "agak-agak",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/əˌɡakəˈɡak/",
+        "respelling": "uh-gack-uh-GACK",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/a/ag/aga/agak_agak_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/əˌɡɑkəˈɡɑk/",
+        "respelling": "uh-gahk-uh-GAHK",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/a/ag/aga/agak_agak_1_us_1.mp3"
+      },
+      {
+        "accent": "Malaysian English",
+        "ipa": "/əˌɡʌ(k)əˈɡʌ(k)/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/a/ag/aga/agak_agak_1_my_1.mp3"
+      },
+      {
+        "accent": "Singapore English",
+        "ipa": "/əˌɡʌkəˈɡʌk/"
+      }
+    ]
+  },
+  "boleh_v": {
+    "headword": "boleh",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈbəʊleɪ/",
+        "respelling": "BOH-lay",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bo/bol/boleh__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈboʊleɪ/",
+        "respelling": "BOH-lay",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bo/bol/boleh__us_1.mp3"
+      },
+      {
+        "accent": "Malaysian English",
+        "ipa": "/ˈbole(h)/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bo/bol/boleh__my_2.mp3"
+      }
+    ]
+  },
+  "bto_n": {
+    "headword": "BTO",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˌbiːtiːˈəʊ/",
+        "respelling": "bee-tee-OH",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bt/bto/bto_1_gb_1_abbr.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˌbiˌtiˈoʊ/",
+        "respelling": "bee-tee-OH",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bt/bto/bto_1_us_1_abbr.mp3"
+      },
+      {
+        "accent": "Singapore English",
+        "ipa": "/ˌbiˌtiˈo/"
+      }
+    ]
+  },
+  "bto_v": {
+    "headword": "BTO",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˌbiːtiːˈəʊ/",
+        "respelling": "bee-tee-OH",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bt/bto/bto_1_gb_1_abbr.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˌbiˌtiˈoʊ/",
+        "respelling": "bee-tee-OH",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bt/bto/bto_1_us_1_abbr.mp3"
+      },
+      {
+        "accent": "Singapore English",
+        "ipa": "/ˌbiˌtiˈo/"
+      }
+    ]
+  },
+  "degazette_v": {
+    "headword": "degazette",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˌdiːɡəˈzɛt/",
+        "respelling": "dee-guh-ZET",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/de/deg/degazette__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˌdiɡəˈzɛt/",
+        "respelling": "dee-guh-ZET",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/de/deg/degazette__us_1.mp3"
+      },
+      {
+        "accent": "Malaysian English",
+        "ipa": "/ˌdiɡəˈzɛt/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/de/deg/degazette__my_1.mp3"
+      },
+      {
+        "accent": "East African English",
+        "ipa": "/ˌdiɡaˈzet/"
+      },
+      {
+        "accent": "South African English",
+        "ipa": "/ˌdiːɡəˈzet/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/de/deg/degazette__sa_1.mp3"
+      }
+    ]
+  },
+  "ice-kacang_n": {
+    "headword": "ice kacang",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈʌɪs kəˌtʃaŋ/",
+        "respelling": "IGHSS kuh-chang",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/i/ic/ice/ice_kacang_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈaɪs kəˌtʃæŋ/",
+        "respelling": "IGHSS kuh-chang",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/i/ic/ice/ice_kacang_1_us_1.mp3"
+      },
+      {
+        "accent": "Malaysian English",
+        "ipa": "/ˈais ˌkʌˌtʃʌŋ/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/i/ic/ice/ice_kacang_1_my_1.mp3"
+      },
+      {
+        "accent": "Singapore English",
+        "ipa": "/ˈais ˌkʌˌtʃʌŋ/"
+      }
+    ]
+  },
+  "jialat_adj": {
+    "headword": "jialat",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈdʒalat/",
+        "respelling": "JAL-at",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/j/ji/jia/jialat__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈdʒɑˌlɑt/",
+        "respelling": "JAH-laht",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/j/ji/jia/jialat__us_1.mp3"
+      },
+      {
+        "accent": "Singapore English",
+        "ipa": "/ˈdʒjʌˌlʌt/"
+      },
+      {
+        "accent": "Malaysian English",
+        "ipa": "/ˈdʒjʌˌlʌ(t)/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/j/ji/jia/jialat__my_1.mp3"
+      }
+    ]
+  },
+  "kaypoh_n": {
+    "headword": "kaypoh",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈkeɪpəʊ/",
+        "respelling": "KAY-poh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/k/ka/kay/kaypoh__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈkeɪˌpoʊ/",
+        "respelling": "KAY-poh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/k/ka/kay/kaypoh__us_1.mp3"
+      },
+      {
+        "accent": "Singapore English",
+        "ipa": "/ˈkeˌpo/"
+      },
+      {
+        "accent": "Malaysian English",
+        "ipa": "/ˈkeˌpo/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/k/ka/kay/kaypoh__my_1.mp3"
+      }
+    ]
+  },
+  "kaypoh_v": {
+    "headword": "kaypoh",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈkeɪpəʊ/",
+        "respelling": "KAY-poh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/k/ka/kay/kaypoh__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈkeɪˌpoʊ/",
+        "respelling": "KAY-poh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/k/ka/kay/kaypoh__us_1.mp3"
+      },
+      {
+        "accent": "Singapore English",
+        "ipa": "/ˈkeˌpo/"
+      },
+      {
+        "accent": "Malaysian English",
+        "ipa": "/ˈkeˌpo/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/k/ka/kay/kaypoh__my_1.mp3"
+      }
+    ]
+  },
+  "mat-salleh_n": {
+    "headword": "Mat Salleh",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˌmat ˈsaleɪ/",
+        "respelling": "mat SAL-ay",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/m/ma/mat/mat_salleh_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˌmɑt ˈsɑleɪ/",
+        "respelling": "maht SAH-lay",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/m/ma/mat/mat_salleh_1_us_1.mp3"
+      },
+      {
+        "accent": "Malaysian English",
+        "ipa": "/ˌmʌ(t) ˈsʌˌle(h)/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/m/ma/mat/mat_salleh_1_my_1.mp3"
+      },
+      {
+        "accent": "Singapore English",
+        "ipa": "/ˌmʌt ˈsʌˌle(h)/"
+      }
+    ]
+  },
+  "play-play_v": {
+    "headword": "play play",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈpleɪ pleɪ/",
+        "respelling": "PLAY play",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/p/pl/pla/play_play_1_gb_2.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈpleɪ ˌpleɪ/",
+        "respelling": "PLAY play",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/p/pl/pla/play_play_1_us_2.mp3"
+      },
+      {
+        "accent": "Singapore English",
+        "ipa": "/ˈple ˌple/"
+      },
+      {
+        "accent": "Malaysian English",
+        "ipa": "/ˈple ˌple/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/p/pl/pla/play_play_1_my_1.mp3"
+      }
+    ]
+  },
+  "crate-day_n": {
+    "headword": "Crate Day",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈkreɪt deɪ/",
+        "respelling": "KRAYT day",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/c/cr/cra/crate_day_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈkreɪt ˌdeɪ/",
+        "respelling": "KRAYT day",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/c/cr/cra/crate_day_1_us_1.mp3"
+      },
+      {
+        "accent": "New Zealand English",
+        "ipa": "/ˈkræet dæe/"
+      }
+    ]
+  },
+  "hospo_n": {
+    "headword": "hospo",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈhɒspəʊ/",
+        "respelling": "HOSS-poh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/h/ho/hos/hospo__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈhɑspoʊ/",
+        "respelling": "HAH-spoh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/h/ho/hos/hospo__us_1.mp3"
+      },
+      {
+        "accent": "New Zealand English",
+        "ipa": "/ˈhɒspʌʉ/"
+      },
+      {
+        "accent": "Australian English",
+        "ipa": "/ˈhɔspəʉ/"
+      }
+    ]
+  },
+  "streety_n": {
+    "headword": "streety",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈstriːti/",
+        "respelling": "STREE-tee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/st/str/streety__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈstridi/",
+        "respelling": "STREE-dee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/st/str/streety__us_1.mp3"
+      },
+      {
+        "accent": "New Zealand English",
+        "ipa": "/ˈstriːdi/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/st/str/streety__nz_1.mp3"
+      },
+      {
+        "accent": "Australian English",
+        "ipa": "/ˈstriːti/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/st/str/streety__au_1.mp3"
+      },
+      {
+        "accent": "Indian English",
+        "ipa": "/ˈsʈriːʈi/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/st/str/streety__in_2.mp3"
+      }
+    ]
+  },
+  "unco_adj2": {
+    "headword": "unco",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈʌnkəʊ/",
+        "respelling": "UN-koh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/u/un/unc/unco__gb_3.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈənkoʊ/",
+        "respelling": "UN-koh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/u/un/unc/unco__us_3.mp3"
+      },
+      {
+        "accent": "Australian English",
+        "ipa": "/ˈʌnkəʉ/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/u/un/unc/unco__au_2.mp3"
+      },
+      {
+        "accent": "New Zealand English",
+        "ipa": "/ˈʌnkʌʉ/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/u/un/unc/unco__nz_1.mp3"
+      }
+    ]
+  },
+  "whakapapa_v": {
+    "headword": "whakapapa",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈfakəˌpapə/",
+        "respelling": "FACK-uh-pap-uh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/w/wh/wha/whakapapa__gb_3.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈfɑkəˌpɑpə/",
+        "respelling": "FAH-kuh-pah-puh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/w/wh/wha/whakapapa__us_1.mp3"
+      },
+      {
+        "accent": "New Zealand English",
+        "ipa": "/ˈfʌkəpəpə/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/w/wh/wha/whakapapa__nz_1.mp3"
+      }
+    ]
+  },
+  "new-zealand-english_n": {
+    "headword": "New Zealand English",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/njuː ˌziːlənd ˈɪŋ(ɡ)lɪʃ/",
+        "respelling": "nyoo zee-luhnd ING-glish",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/n/ne/new/new_zealand_english_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˌn(j)u ˌzilən(d) ˈɪŋ(ɡ)lɪʃ/",
+        "respelling": "nyoo zee-luhnd ING-glish",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/n/ne/new/new_zealand_english_1_us_1.mp3"
+      },
+      {
+        "accent": "New Zealand English",
+        "ipa": "/njʉː ˌziːlənd ˈɪŋ(ɡ)lɪʃ/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/n/ne/new/new_zealand_english_1_nz_1.mp3"
+      }
+    ]
+  },
+  "boodle-fight_n": {
+    "headword": "boodle fight",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈbuːdl fʌɪt/",
+        "respelling": "BOO-duhl fight",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bo/boo/boodle_fight_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈbud(ə)l ˌfaɪt/",
+        "respelling": "BOO-duhl fight",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bo/boo/boodle_fight_1_us_1.mp3"
+      },
+      {
+        "accent": "Philippine English",
+        "ipa": "/ˌbudul ˈfɑɪt/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bo/boo/boodle_fight_1_ph_1.mp3"
+      }
+    ]
+  },
+  "bunso_n": {
+    "headword": "bunso",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈbʊnsəʊ/",
+        "respelling": "BUUN-soh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bu/bun/bunso__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈbʊnsoʊ/",
+        "respelling": "BUUN-soh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bu/bun/bunso__us_1.mp3"
+      },
+      {
+        "accent": "Philippine English",
+        "ipa": "/ˈbunˌso/"
+      }
+    ]
+  },
+  "inasal_n": {
+    "headword": "inasal",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˌɪnəˈsal/",
+        "respelling": "in-uh-SAL",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/i/in/ina/inasal__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˌɪnəˈsɑl/",
+        "respelling": "in-uh-SAHL",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/i/in/ina/inasal__us_1.mp3"
+      },
+      {
+        "accent": "Philippine English",
+        "ipa": "/ˌiˌnɑˈsɑl/"
+      }
+    ]
+  },
+  "palengke_n": {
+    "headword": "palengke",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/pəˈlɛŋkeɪ/",
+        "respelling": "puh-LENG-kay",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/p/pa/pal/palengke__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/pəˈlɛŋkeɪ/",
+        "respelling": "puh-LENG-kay",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/p/pa/pal/palengke__us_1.mp3"
+      },
+      {
+        "accent": "Philippine English",
+        "ipa": "/ˌpɑˈlɛŋˌkeɪ/"
+      }
+    ]
+  },
+  "promdi_n": {
+    "headword": "promdi",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈprɒmdi/",
+        "respelling": "PROM-dee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/p/pr/pro/promdi__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈprɑmdi/",
+        "respelling": "PRAHM-dee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/p/pr/pro/promdi__us_1.mp3"
+      },
+      {
+        "accent": "Philippine English",
+        "ipa": "/ˈpromˌdi/"
+      }
+    ]
+  },
+  "bolo-knife_n": {
+    "headword": "bolo knife",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈbəʊləʊ nʌɪf/",
+        "respelling": "BOH-loh nighff",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bo/bol/bolo_knife_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈboʊloʊ ˌnaɪf/",
+        "respelling": "BOH-loh nighff",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bo/bol/bolo_knife_1_us_1.mp3"
+      },
+      {
+        "accent": "Philippine English",
+        "ipa": "/ˈboˌlo ˌnɑɪf/"
+      }
+    ]
+  },
+  "crow-road_n": {
+    "headword": "crow road",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈkrəʊ rəʊd/",
+        "respelling": "KROH rohd",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/c/cr/cro/crow_road_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈkroʊ ˌroʊd/",
+        "respelling": "KROH rohd",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/c/cr/cro/crow_road_1_us_1.mp3"
+      },
+      {
+        "accent": "Scottish English",
+        "ipa": "/ˈkro rod/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/c/cr/cro/crow_road_1_sc_1.mp3"
+      }
+    ]
+  },
+  "gowp_v": {
+    "headword": "gowp",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ɡaʊp/",
+        "respelling": "gowp",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/g/go/gow/gowp__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ɡaʊp/",
+        "respelling": "gowp",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/g/go/gow/gowp__us_1.mp3"
+      },
+      {
+        "accent": "Scottish English",
+        "ipa": "/ɡʌʉp/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/g/go/gow/gowp__sc_1.mp3"
+      }
+    ]
+  },
+  "rowie_n": {
+    "headword": "rowie",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈraʊi/",
+        "respelling": "ROW-ee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/r/ro/row/rowie__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈraʊi/",
+        "respelling": "ROW-ee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/r/ro/row/rowie__us_1.mp3"
+      },
+      {
+        "accent": "Scottish English",
+        "ipa": "/ˈrʌʉe/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/r/ro/row/rowie__sc_1.mp3"
+      }
+    ]
+  },
+  "scaffie_adj": {
+    "headword": "scaffie",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈskafi/",
+        "respelling": "SKAFF-ee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/sc/sca/scaffy__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈskæfi/",
+        "respelling": "SKAFF-ee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/sc/sca/scaffy__us_1.mp3"
+      },
+      {
+        "accent": "Scottish English",
+        "ipa": "/ˈskafe/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/sc/sca/scaffy__sc_1.mp3"
+      }
+    ]
+  },
+  "scrunted_adj": {
+    "headword": "scrunted",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈskrʌntᵻd/",
+        "respelling": "SKRUN-tuhd",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/sc/scr/scrunted__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈskrən(t)əd/",
+        "respelling": "SKRUN-tuhd",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/sc/scr/scrunted__us_1.mp3"
+      },
+      {
+        "accent": "Scottish English",
+        "ipa": "/ˈskrʌntᵻd/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/sc/scr/scrunted__sc_1.mp3"
+      }
+    ]
+  },
+  "toorie_n": {
+    "headword": "toorie",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈtuːri/",
+        "respelling": "TOO-ree",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/t/to/too/toorie__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈturi/",
+        "respelling": "TOO-ree",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/t/to/too/toorie__us_1.mp3"
+      },
+      {
+        "accent": "Scottish English",
+        "ipa": "/ˈtʉre/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/t/to/too/toorie__sc_1.mp3"
+      }
+    ]
+  },
+  "bliksem_n": {
+    "headword": "bliksem",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈblɪksəm/",
+        "respelling": "BLICK-suhm",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bl/bli/bliksem__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈblɪksəm/",
+        "respelling": "BLICK-suhm",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bl/bli/bliksem__us_1.mp3"
+      },
+      {
+        "accent": "South African English",
+        "ipa": "/ˈblɪksəm/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bl/bli/bliksem__sa_1.mp3"
+      }
+    ]
+  },
+  "bliksem_v": {
+    "headword": "bliksem",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈblɪksəm/",
+        "respelling": "BLICK-suhm",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bl/bli/bliksem__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈblɪksəm/",
+        "respelling": "BLICK-suhm",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bl/bli/bliksem__us_1.mp3"
+      },
+      {
+        "accent": "South African English",
+        "ipa": "/ˈblɪksəm/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bl/bli/bliksem__sa_1.mp3"
+      }
+    ]
+  },
+  "bosberaad_n": {
+    "headword": "bosberaad",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈbɒsbərɑːd/",
+        "respelling": "BOSS-buh-rahd",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bo/bos/bosberaad__gb_5.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈbɔsbəˌrɑd/",
+        "respelling": "BAWSS-buh-rahd",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bo/bos/bosberaad__us_5.mp3"
+      },
+      {
+        "accent": "South African English",
+        "ipa": "/ˈbɒsbərɑːt/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bo/bos/bosberaad__sa_2.mp3"
+      }
+    ]
+  },
+  "broekie_n": {
+    "headword": "broekie",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈbrʊki/",
+        "respelling": "BRUUK-ee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/br/bro/broekie__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈbrʊki/",
+        "respelling": "BRUUK-ee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/br/bro/broekie__us_1.mp3"
+      },
+      {
+        "accent": "South African English",
+        "ipa": "/ˈbrʊki/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/br/bro/broekie__sa_1.mp3"
+      }
+    ]
+  },
+  "chakalaka_n": {
+    "headword": "chakalaka",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˌtʃakəˈlakə/",
+        "respelling": "chack-uh-LACK-uh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/c/ch/cha/chakalaka__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˌtʃɑkəˈlɑkə/",
+        "respelling": "chah-kuh-LAH-kuh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/c/ch/cha/chakalaka__us_1.mp3"
+      },
+      {
+        "accent": "South African English",
+        "ipa": "/ˌtʃækəˈlækə/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/c/ch/cha/chakalaka__sa_1.mp3"
+      }
+    ]
+  },
+  "entjie_n": {
+    "headword": "entjie",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈɛŋki/",
+        "respelling": "ENG-kee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/e/en/ent/entjie__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈɛŋki/",
+        "respelling": "ENG-kee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/e/en/ent/entjie__us_1.mp3"
+      },
+      {
+        "accent": "South African English",
+        "ipa": "/ˈeŋki/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/e/en/ent/entjie__sa_1.mp3"
+      }
+    ]
+  },
+  "isicholo_n": {
+    "headword": "isicholo",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˌɪsɪˈtʃəʊləʊ/",
+        "respelling": "iss-itch-OH-loh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/i/is/isi/isicholo__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˌɪsiˈtʃoʊloʊ/",
+        "respelling": "iss-ee-CHOH-loh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/i/is/isi/isicholo__us_1.mp3"
+      },
+      {
+        "accent": "South African English",
+        "ipa": "/ˌɪsiˈtʃɒlɒ/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/i/is/isi/isicholo__sa_1.mp3"
+      }
+    ]
+  },
+  "izinyoka_n": {
+    "headword": "izinyoka",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˌɪzɪˈnjɔːkə/",
+        "respelling": "iz-in-YAW-kuh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/i/iz/izi/izinyoka__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˌɪzinˈjɔkə/",
+        "respelling": "iz-een-YAW-kuh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/i/iz/izi/izinyoka__us_1.mp3"
+      },
+      {
+        "accent": "South African English",
+        "ipa": "/ˌɪziˈnjɔːkə/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/i/iz/izi/izinyoka__sa_1.mp3"
+      }
+    ]
+  },
+  "papgeld_n": {
+    "headword": "papgeld",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈpapɡɛlt/",
+        "respelling": "PAP-gelt",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/p/pa/pap/papgeld__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈpæpˌɡɛlt/",
+        "respelling": "PAP-gelt",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/p/pa/pap/papgeld__us_1.mp3"
+      },
+      {
+        "accent": "South African English",
+        "ipa": "/ˈpʌpxelt/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/p/pa/pap/papgeld__sa_1.mp3"
+      }
+    ]
+  },
+  "plakkie_n2": {
+    "headword": "plakkie",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈplaki/",
+        "respelling": "PLACK-ee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/p/pl/pla/plakkie__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈplæki/",
+        "respelling": "PLACK-ee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/p/pl/pla/plakkie__us_1.mp3"
+      },
+      {
+        "accent": "South African English",
+        "ipa": "/ˈplʌki/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/p/pl/pla/plakkie__sa_1.mp3"
+      }
+    ]
+  },
+  "plakkie_n1": {
+    "headword": "plakkie",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈplaki/",
+        "respelling": "PLACK-ee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/p/pl/pla/plakkie__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈplæki/",
+        "respelling": "PLACK-ee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/p/pl/pla/plakkie__us_1.mp3"
+      },
+      {
+        "accent": "South African English",
+        "ipa": "/ˈplʌki/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/p/pl/pla/plakkie__sa_1.mp3"
+      }
+    ]
+  },
+  "representivity_n": {
+    "headword": "representivity",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˌrɛprᵻz(ɛ)nˈtɪvᵻti/",
+        "respelling": "rep-ruh-zen-TIV-uh-tee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/r/re/rep/representivity__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˌrɛprəˌzɛnˈtɪvᵻdi/",
+        "respelling": "rep-ruh-zen-TIV-uh-dee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/r/re/rep/representivity__us_1.mp3"
+      },
+      {
+        "accent": "South African English",
+        "ipa": "/ˌrɛprᵻzenˈtɪvᵻti/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/r/re/rep/representivity__sa_1.mp3"
+      }
+    ]
+  },
+  "affectee_n": {
+    "headword": "affectee",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˌafɛkˈtiː/",
+        "respelling": "aff-ek-TEE",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/a/af/aff/affectee__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˌæfɛkˈti/",
+        "respelling": "aff-ek-TEE",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/a/af/aff/affectee__us_1.mp3"
+      }
+    ]
+  },
+  "alpana_n": {
+    "headword": "alpana",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈɑːlpənɑː/",
+        "respelling": "AHL-puh-nah",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/a/al/alp/alpana__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈɑlpəˌnɑ/",
+        "respelling": "AHL-puh-nah",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/a/al/alp/alpana__us_1.mp3"
+      },
+      {
+        "accent": "Indian English",
+        "ipa": "/ˈaːlpona(ː)/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/a/al/alp/alpana__in_1.mp3"
+      }
+    ]
+  },
+  "chapan_n": {
+    "headword": "chapan",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/tʃaˈpan/",
+        "respelling": "chap-AN",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/c/ch/cha/chapan__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/tʃəˈpæn/",
+        "respelling": "chuh-PAN",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/c/ch/cha/chapan__us_1.mp3"
+      }
+    ]
+  },
+  "chapkan_n": {
+    "headword": "chapkan",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈtʃapkən/",
+        "respelling": "CHAP-kuhn",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/c/ch/cha/chapkan__gb_3.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈtʃæpkən/",
+        "respelling": "CHAP-kuhn",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/c/ch/cha/chapkan__us_2.mp3"
+      },
+      {
+        "accent": "Indian English",
+        "ipa": "/tʃəpˈkən/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/c/ch/cha/chapkan__in_1.mp3"
+      }
+    ]
+  },
+  "karahi_n": {
+    "headword": "karahi",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/kəˈrɑːhi/",
+        "respelling": "kuh-RAH-hee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/k/ka/kar/karahi__gb_2.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/kəˈrɑhi/",
+        "respelling": "kuh-RAH-hee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/k/ka/kar/karahi__us_1.mp3"
+      },
+      {
+        "accent": "Indian English",
+        "ipa": "/kəˈɽaːhi/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/k/ka/kar/karahi__in_1.mp3"
+      }
+    ]
+  },
+  "nazim_n": {
+    "headword": "Nazim",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈnɑːzɪm/",
+        "respelling": "NAH-zim",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/n/na/naz/nazim__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈnɑzəm/",
+        "respelling": "NAH-zuhm",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/n/na/naz/nazim__us_1.mp3"
+      },
+      {
+        "accent": "Indian English",
+        "ipa": "/naːˈzɪm/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/n/na/naz/nazim_1_in_1.mp3"
+      }
+    ]
+  },
+  "nihari_n": {
+    "headword": "nihari",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/nᵻˈhɑːri/",
+        "respelling": "nuh-HAR-ee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/n/ni/nih/nihari__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/nəˈhɑri/",
+        "respelling": "nuh-HAR-ee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/n/ni/nih/nihari__us_1.mp3"
+      },
+      {
+        "accent": "Indian English",
+        "ipa": "/nɪˈhaːri/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/n/ni/nih/nihari__in_1.mp3"
+      }
+    ]
+  },
+  "shutki_n": {
+    "headword": "shutki",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈʃʊtki/",
+        "respelling": "SHUUT-kee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/sh/shu/shutki__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈʃutki/",
+        "respelling": "SHOOT-kee",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/sh/shu/shutki__us_1.mp3"
+      },
+      {
+        "accent": "Indian English",
+        "ipa": "/ˈʃʊʈki/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/s/sh/shu/shutki__in_1.mp3"
+      }
+    ]
+  },
+  "upazila_n": {
+    "headword": "upazila",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈʊpəzɪlə/",
+        "respelling": "UUP-uh-zil-uh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/u/up/upa/upazila__gb_4.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈʊpəzɪlə/",
+        "respelling": "UUP-uh-zil-uh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/u/up/upa/upazila__us_4.mp3"
+      }
+    ]
+  },
+  "college-woman_n": {
+    "headword": "college woman",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈkɒlɪdʒ ˌwʊmən/",
+        "respelling": "KOL-ij wuum-uhn",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/c/co/col/college_woman_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈkɑlɪdʒ ˌwʊmən/",
+        "respelling": "KAH-lij wuum-uhn",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/c/co/col/college_woman_1_us_1.mp3"
+      }
+    ]
+  },
+  "drop-cloth_n": {
+    "headword": "drop cloth",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈdrɒp klɒθ/",
+        "respelling": "DROP kloth",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/dr/dro/drop_cloth_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈdrɑp ˌklɔθ/",
+        "respelling": "DRAHP klawth",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/dr/dro/drop_cloth_1_us_3.mp3"
+      }
+    ]
+  },
+  "drop-drill_n2": {
+    "headword": "drop drill",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈdrɒp drɪl/",
+        "respelling": "DROP dril",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/dr/dro/drop_drill_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈdrɑp ˌdrɪl/",
+        "respelling": "DRAHP dril",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/d/dr/dro/drop_drill_1_us_1.mp3"
+      }
+    ]
+  },
+  "gospel-bird_n": {
+    "headword": "gospel bird",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈɡɒspl bəːd/",
+        "respelling": "GOSS-puhl burd",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/g/go/gos/gospel_bird_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈɡɑsp(ə)l ˌbərd/",
+        "respelling": "GAH-spuhl burrd",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/g/go/gos/gospel_bird_1_us_1.mp3"
+      }
+    ]
+  },
+  "jelly-house_n": {
+    "headword": "jelly house",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈdʒɛli haʊs/",
+        "respelling": "JEL-ee howss",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/j/je/jel/jelly_house_1_gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈdʒɛli ˌhaʊs/",
+        "respelling": "JEL-ee howss",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/j/je/jel/jelly_house_1_us_1.mp3"
+      }
+    ]
+  },
+  "thrifter_n": {
+    "headword": "thrifter",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈθrɪftə/",
+        "respelling": "THRIFF-tuh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/t/th/thr/thrifter__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈθrɪftər/",
+        "respelling": "THRIFF-tuhr",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/t/th/thr/thrifter__us_1.mp3"
+      }
+    ]
+  },
+  "bachgen_n": {
+    "headword": "bachgen",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈbaxɡɛn/",
+        "respelling": "BAKH-gen",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/ba/bac/bachgen__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈbɑkˌɡɛn/",
+        "respelling": "BAHK-gen",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/ba/bac/bachgen__us_1.mp3"
+      },
+      {
+        "accent": "Welsh English",
+        "ipa": "/ˈba(ː)xɡɛn/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/ba/bac/bachgen__we_1.mp3"
+      }
+    ]
+  },
+  "boys-bach_n": {
+    "headword": "boys bach",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˌbɔɪz ˈbax/",
+        "respelling": "boyz BAKH",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bo/boy/boys_bach_1_gb_2.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˌbɔɪz ˈbɑk/",
+        "respelling": "boyz BAHK",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bo/boy/boys_bach_1_us_1.mp3"
+      },
+      {
+        "accent": "Welsh English",
+        "ipa": "/ˌbɔiz ˈba(ː)x/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bo/boy/boys_bach_1_we_1.mp3"
+      }
+    ]
+  },
+  "bwbach_n": {
+    "headword": "Bwbach",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈbuːbax/",
+        "respelling": "BOO-bakh",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bw/bwb/bwbach__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈbuˌbɑk/",
+        "respelling": "BOO-bahk",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bw/bwb/bwbach__us_1.mp3"
+      },
+      {
+        "accent": "Welsh English",
+        "ipa": "/ˈbuːba(ː)x/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/b/bw/bwb/bwbach__we_1.mp3"
+      }
+    ]
+  },
+  "twpsyn_n": {
+    "headword": "twpsyn",
+    "accents": [
+      {
+        "accent": "British English",
+        "ipa": "/ˈtʊpsɪn/",
+        "respelling": "TUUP-sin",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/t/tw/twp/twpsyn__gb_1.mp3"
+      },
+      {
+        "accent": "U.S. English",
+        "ipa": "/ˈtʊpsᵻn/",
+        "respelling": "TUUP-suhn",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/t/tw/twp/twpsyn__us_1.mp3"
+      },
+      {
+        "accent": "Welsh English",
+        "ipa": "/ˈtʊpsɪn/",
+        "audioUrl": "https://s3.eu-west-1.amazonaws.com/com.idmgroup.oed100.sounds.prod/mp3/t/tw/twp/twpsyn__we_1.mp3"
+      }
+    ]
+  }
+}

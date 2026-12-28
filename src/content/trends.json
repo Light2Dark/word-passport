@@ -1,1 +1,5062 @@
-{}
+{
+  "branch-stacking": {
+    "source": "wiktionary-pageviews",
+    "title": "branch stacking",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 5
+      },
+      {
+        "month": 2,
+        "views": 14
+      },
+      {
+        "month": 3,
+        "views": 3
+      },
+      {
+        "month": 4,
+        "views": 8
+      },
+      {
+        "month": 5,
+        "views": 4
+      },
+      {
+        "month": 6,
+        "views": 3
+      },
+      {
+        "month": 7,
+        "views": 10
+      },
+      {
+        "month": 8,
+        "views": 5
+      },
+      {
+        "month": 9,
+        "views": 4
+      },
+      {
+        "month": 10,
+        "views": 3
+      },
+      {
+        "month": 11,
+        "views": 4
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "checkout-chick": {
+    "source": "wiktionary-pageviews",
+    "title": "checkout chick",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 29
+      },
+      {
+        "month": 2,
+        "views": 36
+      },
+      {
+        "month": 3,
+        "views": 21
+      },
+      {
+        "month": 4,
+        "views": 17
+      },
+      {
+        "month": 5,
+        "views": 20
+      },
+      {
+        "month": 6,
+        "views": 23
+      },
+      {
+        "month": 7,
+        "views": 23
+      },
+      {
+        "month": 8,
+        "views": 18
+      },
+      {
+        "month": 9,
+        "views": 10
+      },
+      {
+        "month": 10,
+        "views": 15
+      },
+      {
+        "month": 11,
+        "views": 14
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "dishlicker": {
+    "source": "wiktionary-pageviews",
+    "title": "dishlicker",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 19
+      },
+      {
+        "month": 2,
+        "views": 14
+      },
+      {
+        "month": 3,
+        "views": 7
+      },
+      {
+        "month": 4,
+        "views": 9
+      },
+      {
+        "month": 5,
+        "views": 8
+      },
+      {
+        "month": 6,
+        "views": 11
+      },
+      {
+        "month": 7,
+        "views": 58
+      },
+      {
+        "month": 8,
+        "views": 8
+      },
+      {
+        "month": 9,
+        "views": 13
+      },
+      {
+        "month": 10,
+        "views": 22
+      },
+      {
+        "month": 11,
+        "views": 16
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "donkey-vote": {
+    "source": "wiktionary-pageviews",
+    "title": "donkey vote",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 21
+      },
+      {
+        "month": 2,
+        "views": 23
+      },
+      {
+        "month": 3,
+        "views": 15
+      },
+      {
+        "month": 4,
+        "views": 9
+      },
+      {
+        "month": 5,
+        "views": 17
+      },
+      {
+        "month": 6,
+        "views": 12
+      },
+      {
+        "month": 7,
+        "views": 15
+      },
+      {
+        "month": 8,
+        "views": 9
+      },
+      {
+        "month": 9,
+        "views": 19
+      },
+      {
+        "month": 10,
+        "views": 12
+      },
+      {
+        "month": 11,
+        "views": 22
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "doover": {
+    "source": "wiktionary-pageviews",
+    "title": "doover",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 22
+      },
+      {
+        "month": 2,
+        "views": 30
+      },
+      {
+        "month": 3,
+        "views": 25
+      },
+      {
+        "month": 4,
+        "views": 21
+      },
+      {
+        "month": 5,
+        "views": 28
+      },
+      {
+        "month": 6,
+        "views": 12
+      },
+      {
+        "month": 7,
+        "views": 14
+      },
+      {
+        "month": 8,
+        "views": 14
+      },
+      {
+        "month": 9,
+        "views": 19
+      },
+      {
+        "month": 10,
+        "views": 17
+      },
+      {
+        "month": 11,
+        "views": 11
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "flannie": {
+    "source": "wiktionary-pageviews",
+    "title": "flannie",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 16
+      },
+      {
+        "month": 2,
+        "views": 16
+      },
+      {
+        "month": 3,
+        "views": 8
+      },
+      {
+        "month": 4,
+        "views": 13
+      },
+      {
+        "month": 5,
+        "views": 14
+      },
+      {
+        "month": 6,
+        "views": 10
+      },
+      {
+        "month": 7,
+        "views": 8
+      },
+      {
+        "month": 8,
+        "views": 10
+      },
+      {
+        "month": 9,
+        "views": 9
+      },
+      {
+        "month": 10,
+        "views": 7
+      },
+      {
+        "month": 11,
+        "views": 8
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "flog": {
+    "source": "wiktionary-pageviews",
+    "title": "flog",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 405
+      },
+      {
+        "month": 2,
+        "views": 331
+      },
+      {
+        "month": 3,
+        "views": 380
+      },
+      {
+        "month": 4,
+        "views": 303
+      },
+      {
+        "month": 5,
+        "views": 375
+      },
+      {
+        "month": 6,
+        "views": 353
+      },
+      {
+        "month": 7,
+        "views": 334
+      },
+      {
+        "month": 8,
+        "views": 286
+      },
+      {
+        "month": 9,
+        "views": 344
+      },
+      {
+        "month": 10,
+        "views": 522
+      },
+      {
+        "month": 11,
+        "views": 652
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "grey-nomad": {
+    "source": "wiktionary-pageviews",
+    "title": "grey nomad",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 60
+      },
+      {
+        "month": 2,
+        "views": 40
+      },
+      {
+        "month": 3,
+        "views": 68
+      },
+      {
+        "month": 4,
+        "views": 39
+      },
+      {
+        "month": 5,
+        "views": 61
+      },
+      {
+        "month": 6,
+        "views": 27
+      },
+      {
+        "month": 7,
+        "views": 26
+      },
+      {
+        "month": 8,
+        "views": 33
+      },
+      {
+        "month": 9,
+        "views": 42
+      },
+      {
+        "month": 10,
+        "views": 30
+      },
+      {
+        "month": 11,
+        "views": 21
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "horse-doovers": {
+    "source": "wiktionary-pageviews",
+    "title": "horse doovers",
+    "year": 2026,
+    "points": [
+      {
+        "month": 6,
+        "views": 1
+      },
+      {
+        "month": 7,
+        "views": 0
+      },
+      {
+        "month": 8,
+        "views": 4
+      },
+      {
+        "month": 9,
+        "views": 3
+      },
+      {
+        "month": 10,
+        "views": 2
+      },
+      {
+        "month": 11,
+        "views": 1
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "kafoops": {
+    "source": "wiktionary-pageviews",
+    "title": "Kafoops",
+    "year": 2026,
+    "points": [
+      {
+        "month": 6,
+        "views": 0
+      },
+      {
+        "month": 7,
+        "views": 9
+      },
+      {
+        "month": 8,
+        "views": 12
+      },
+      {
+        "month": 9,
+        "views": 10
+      },
+      {
+        "month": 10,
+        "views": 8
+      },
+      {
+        "month": 11,
+        "views": 9
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "saltie": {
+    "source": "wiktionary-pageviews",
+    "title": "saltie",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 35
+      },
+      {
+        "month": 2,
+        "views": 27
+      },
+      {
+        "month": 3,
+        "views": 31
+      },
+      {
+        "month": 4,
+        "views": 23
+      },
+      {
+        "month": 5,
+        "views": 16
+      },
+      {
+        "month": 6,
+        "views": 18
+      },
+      {
+        "month": 7,
+        "views": 14
+      },
+      {
+        "month": 8,
+        "views": 15
+      },
+      {
+        "month": 9,
+        "views": 9
+      },
+      {
+        "month": 10,
+        "views": 17
+      },
+      {
+        "month": 11,
+        "views": 19
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "scungies": {
+    "source": "wiktionary-pageviews",
+    "title": "scungies",
+    "year": 2026,
+    "points": [
+      {
+        "month": 6,
+        "views": 2
+      },
+      {
+        "month": 7,
+        "views": 1
+      },
+      {
+        "month": 8,
+        "views": 2
+      },
+      {
+        "month": 9,
+        "views": 3
+      },
+      {
+        "month": 10,
+        "views": 1
+      },
+      {
+        "month": 11,
+        "views": 2
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "snot-block": {
+    "source": "wiktionary-pageviews",
+    "title": "snot block",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 7
+      },
+      {
+        "month": 2,
+        "views": 10
+      },
+      {
+        "month": 3,
+        "views": 9
+      },
+      {
+        "month": 4,
+        "views": 5
+      },
+      {
+        "month": 5,
+        "views": 19
+      },
+      {
+        "month": 6,
+        "views": 14
+      },
+      {
+        "month": 7,
+        "views": 18
+      },
+      {
+        "month": 8,
+        "views": 17
+      },
+      {
+        "month": 9,
+        "views": 15
+      },
+      {
+        "month": 10,
+        "views": 10
+      },
+      {
+        "month": 11,
+        "views": 12
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "yeah-nah": {
+    "source": "wiktionary-pageviews",
+    "title": "yeah nah",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 29
+      },
+      {
+        "month": 2,
+        "views": 13
+      },
+      {
+        "month": 3,
+        "views": 20
+      },
+      {
+        "month": 4,
+        "views": 23
+      },
+      {
+        "month": 5,
+        "views": 26
+      },
+      {
+        "month": 6,
+        "views": 27
+      },
+      {
+        "month": 7,
+        "views": 27
+      },
+      {
+        "month": 8,
+        "views": 28
+      },
+      {
+        "month": 9,
+        "views": 20
+      },
+      {
+        "month": 10,
+        "views": 25
+      },
+      {
+        "month": 11,
+        "views": 18
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "bimpert": {
+    "source": "wiktionary-pageviews",
+    "title": "bimpert",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 7
+      },
+      {
+        "month": 2,
+        "views": 9
+      },
+      {
+        "month": 3,
+        "views": 1
+      },
+      {
+        "month": 4,
+        "views": 9
+      },
+      {
+        "month": 5,
+        "views": 2
+      },
+      {
+        "month": 6,
+        "views": 6
+      },
+      {
+        "month": 7,
+        "views": 4
+      },
+      {
+        "month": 8,
+        "views": 6
+      },
+      {
+        "month": 9,
+        "views": 67
+      },
+      {
+        "month": 10,
+        "views": 22
+      },
+      {
+        "month": 11,
+        "views": 7
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "hamma": {
+    "source": "wiktionary-pageviews",
+    "title": "hamma",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 39
+      },
+      {
+        "month": 2,
+        "views": 51
+      },
+      {
+        "month": 3,
+        "views": 42
+      },
+      {
+        "month": 4,
+        "views": 26
+      },
+      {
+        "month": 5,
+        "views": 41
+      },
+      {
+        "month": 6,
+        "views": 29
+      },
+      {
+        "month": 7,
+        "views": 37
+      },
+      {
+        "month": 8,
+        "views": 35
+      },
+      {
+        "month": 9,
+        "views": 37
+      },
+      {
+        "month": 10,
+        "views": 16
+      },
+      {
+        "month": 11,
+        "views": 25
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "cashspiel": {
+    "source": "wiktionary-pageviews",
+    "title": "cashspiel",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 9
+      },
+      {
+        "month": 2,
+        "views": 27
+      },
+      {
+        "month": 3,
+        "views": 4
+      },
+      {
+        "month": 4,
+        "views": 7
+      },
+      {
+        "month": 5,
+        "views": 5
+      },
+      {
+        "month": 6,
+        "views": 14
+      },
+      {
+        "month": 7,
+        "views": 16
+      },
+      {
+        "month": 8,
+        "views": 13
+      },
+      {
+        "month": 9,
+        "views": 7
+      },
+      {
+        "month": 10,
+        "views": 7
+      },
+      {
+        "month": 11,
+        "views": 10
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "elbows-up": {
+    "source": "wiktionary-pageviews",
+    "title": "elbows up",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 130
+      },
+      {
+        "month": 2,
+        "views": 87
+      },
+      {
+        "month": 3,
+        "views": 59
+      },
+      {
+        "month": 4,
+        "views": 45
+      },
+      {
+        "month": 5,
+        "views": 180
+      },
+      {
+        "month": 6,
+        "views": 77
+      },
+      {
+        "month": 7,
+        "views": 66
+      },
+      {
+        "month": 8,
+        "views": 104
+      },
+      {
+        "month": 9,
+        "views": 218
+      },
+      {
+        "month": 10,
+        "views": 65
+      },
+      {
+        "month": 11,
+        "views": 46
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "kitty-corner": {
+    "source": "wiktionary-pageviews",
+    "title": "kitty-corner",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 87
+      },
+      {
+        "month": 2,
+        "views": 81
+      },
+      {
+        "month": 3,
+        "views": 94
+      },
+      {
+        "month": 4,
+        "views": 79
+      },
+      {
+        "month": 5,
+        "views": 130
+      },
+      {
+        "month": 6,
+        "views": 112
+      },
+      {
+        "month": 7,
+        "views": 127
+      },
+      {
+        "month": 8,
+        "views": 106
+      },
+      {
+        "month": 9,
+        "views": 186
+      },
+      {
+        "month": 10,
+        "views": 77
+      },
+      {
+        "month": 11,
+        "views": 110
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "kokum": {
+    "source": "wiktionary-pageviews",
+    "title": "kokum",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 17
+      },
+      {
+        "month": 2,
+        "views": 22
+      },
+      {
+        "month": 3,
+        "views": 17
+      },
+      {
+        "month": 4,
+        "views": 28
+      },
+      {
+        "month": 5,
+        "views": 14
+      },
+      {
+        "month": 6,
+        "views": 15
+      },
+      {
+        "month": 7,
+        "views": 11
+      },
+      {
+        "month": 8,
+        "views": 12
+      },
+      {
+        "month": 9,
+        "views": 16
+      },
+      {
+        "month": 10,
+        "views": 13
+      },
+      {
+        "month": 11,
+        "views": 19
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "land-acknowledgement": {
+    "source": "wiktionary-pageviews",
+    "title": "land acknowledgement",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 13
+      },
+      {
+        "month": 2,
+        "views": 10
+      },
+      {
+        "month": 3,
+        "views": 21
+      },
+      {
+        "month": 4,
+        "views": 11
+      },
+      {
+        "month": 5,
+        "views": 10
+      },
+      {
+        "month": 6,
+        "views": 14
+      },
+      {
+        "month": 7,
+        "views": 10
+      },
+      {
+        "month": 8,
+        "views": 8
+      },
+      {
+        "month": 9,
+        "views": 9
+      },
+      {
+        "month": 10,
+        "views": 8
+      },
+      {
+        "month": 11,
+        "views": 11
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "point-form": {
+    "source": "wiktionary-pageviews",
+    "title": "point form",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 74
+      },
+      {
+        "month": 2,
+        "views": 89
+      },
+      {
+        "month": 3,
+        "views": 91
+      },
+      {
+        "month": 4,
+        "views": 52
+      },
+      {
+        "month": 5,
+        "views": 47
+      },
+      {
+        "month": 6,
+        "views": 86
+      },
+      {
+        "month": 7,
+        "views": 131
+      },
+      {
+        "month": 8,
+        "views": 39
+      },
+      {
+        "month": 9,
+        "views": 77
+      },
+      {
+        "month": 10,
+        "views": 72
+      },
+      {
+        "month": 11,
+        "views": 63
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "canboulay": {
+    "source": "wiktionary-pageviews",
+    "title": "Canboulay",
+    "year": 2026,
+    "points": [
+      {
+        "month": 9,
+        "views": 2
+      },
+      {
+        "month": 10,
+        "views": 4
+      },
+      {
+        "month": 11,
+        "views": 0
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "douen": {
+    "source": "wiktionary-pageviews",
+    "title": "douen",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 24
+      },
+      {
+        "month": 2,
+        "views": 57
+      },
+      {
+        "month": 3,
+        "views": 30
+      },
+      {
+        "month": 4,
+        "views": 37
+      },
+      {
+        "month": 5,
+        "views": 39
+      },
+      {
+        "month": 6,
+        "views": 36
+      },
+      {
+        "month": 7,
+        "views": 24
+      },
+      {
+        "month": 8,
+        "views": 23
+      },
+      {
+        "month": 9,
+        "views": 31
+      },
+      {
+        "month": 10,
+        "views": 34
+      },
+      {
+        "month": 11,
+        "views": 28
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "jablesse": {
+    "source": "wiktionary-pageviews",
+    "title": "jablesse",
+    "year": 2026,
+    "points": [
+      {
+        "month": 9,
+        "views": 6
+      },
+      {
+        "month": 10,
+        "views": 7
+      },
+      {
+        "month": 11,
+        "views": 6
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "nana": {
+    "source": "wiktionary-pageviews",
+    "title": "nana",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 686
+      },
+      {
+        "month": 2,
+        "views": 534
+      },
+      {
+        "month": 3,
+        "views": 566
+      },
+      {
+        "month": 4,
+        "views": 491
+      },
+      {
+        "month": 5,
+        "views": 610
+      },
+      {
+        "month": 6,
+        "views": 397
+      },
+      {
+        "month": 7,
+        "views": 507
+      },
+      {
+        "month": 8,
+        "views": 454
+      },
+      {
+        "month": 9,
+        "views": 447
+      },
+      {
+        "month": 10,
+        "views": 420
+      },
+      {
+        "month": 11,
+        "views": 425
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "nani": {
+    "source": "wiktionary-pageviews",
+    "title": "nani",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 309
+      },
+      {
+        "month": 2,
+        "views": 241
+      },
+      {
+        "month": 3,
+        "views": 376
+      },
+      {
+        "month": 4,
+        "views": 286
+      },
+      {
+        "month": 5,
+        "views": 450
+      },
+      {
+        "month": 6,
+        "views": 266
+      },
+      {
+        "month": 7,
+        "views": 276
+      },
+      {
+        "month": 8,
+        "views": 221
+      },
+      {
+        "month": 9,
+        "views": 291
+      },
+      {
+        "month": 10,
+        "views": 202
+      },
+      {
+        "month": 11,
+        "views": 238
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "peanut-punch": {
+    "source": "wiktionary-pageviews",
+    "title": "peanut punch",
+    "year": 2026,
+    "points": [
+      {
+        "month": 9,
+        "views": 0
+      },
+      {
+        "month": 10,
+        "views": 4
+      },
+      {
+        "month": 11,
+        "views": 3
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "trinbagonian": {
+    "source": "wiktionary-pageviews",
+    "title": "Trinbagonian",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 9
+      },
+      {
+        "month": 2,
+        "views": 15
+      },
+      {
+        "month": 3,
+        "views": 5
+      },
+      {
+        "month": 4,
+        "views": 3
+      },
+      {
+        "month": 5,
+        "views": 8
+      },
+      {
+        "month": 6,
+        "views": 14
+      },
+      {
+        "month": 7,
+        "views": 4
+      },
+      {
+        "month": 8,
+        "views": 10
+      },
+      {
+        "month": 9,
+        "views": 6
+      },
+      {
+        "month": 10,
+        "views": 13
+      },
+      {
+        "month": 11,
+        "views": 9
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "vex-money": {
+    "source": "wiktionary-pageviews",
+    "title": "vex money",
+    "year": 2026,
+    "points": [
+      {
+        "month": 9,
+        "views": 5
+      },
+      {
+        "month": 10,
+        "views": 4
+      },
+      {
+        "month": 11,
+        "views": 1
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "ablution-block": {
+    "source": "wiktionary-pageviews",
+    "title": "ablution block",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 29
+      },
+      {
+        "month": 2,
+        "views": 17
+      },
+      {
+        "month": 3,
+        "views": 17
+      },
+      {
+        "month": 4,
+        "views": 8
+      },
+      {
+        "month": 5,
+        "views": 25
+      },
+      {
+        "month": 6,
+        "views": 26
+      },
+      {
+        "month": 7,
+        "views": 17
+      },
+      {
+        "month": 8,
+        "views": 13
+      },
+      {
+        "month": 9,
+        "views": 16
+      },
+      {
+        "month": 10,
+        "views": 12
+      },
+      {
+        "month": 11,
+        "views": 6
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "azmari": {
+    "source": "wiktionary-pageviews",
+    "title": "azmari",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 11
+      },
+      {
+        "month": 2,
+        "views": 9
+      },
+      {
+        "month": 3,
+        "views": 2
+      },
+      {
+        "month": 4,
+        "views": 5
+      },
+      {
+        "month": 5,
+        "views": 7
+      },
+      {
+        "month": 6,
+        "views": 7
+      },
+      {
+        "month": 7,
+        "views": 10
+      },
+      {
+        "month": 8,
+        "views": 4
+      },
+      {
+        "month": 9,
+        "views": 6
+      },
+      {
+        "month": 10,
+        "views": 4
+      },
+      {
+        "month": 11,
+        "views": 8
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "berbere": {
+    "source": "wiktionary-pageviews",
+    "title": "berbere",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 54
+      },
+      {
+        "month": 2,
+        "views": 123
+      },
+      {
+        "month": 3,
+        "views": 37
+      },
+      {
+        "month": 4,
+        "views": 31
+      },
+      {
+        "month": 5,
+        "views": 25
+      },
+      {
+        "month": 6,
+        "views": 23
+      },
+      {
+        "month": 7,
+        "views": 32
+      },
+      {
+        "month": 8,
+        "views": 30
+      },
+      {
+        "month": 9,
+        "views": 41
+      },
+      {
+        "month": 10,
+        "views": 21
+      },
+      {
+        "month": 11,
+        "views": 30
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "campuser": {
+    "source": "wiktionary-pageviews",
+    "title": "campuser",
+    "year": 2026,
+    "points": [
+      {
+        "month": 9,
+        "views": 2
+      },
+      {
+        "month": 10,
+        "views": 3
+      },
+      {
+        "month": 11,
+        "views": 3
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "detoother": {
+    "source": "wiktionary-pageviews",
+    "title": "detoother",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 8
+      },
+      {
+        "month": 2,
+        "views": 5
+      },
+      {
+        "month": 3,
+        "views": 0
+      },
+      {
+        "month": 4,
+        "views": 4
+      },
+      {
+        "month": 5,
+        "views": 3
+      },
+      {
+        "month": 6,
+        "views": 8
+      },
+      {
+        "month": 7,
+        "views": 1
+      },
+      {
+        "month": 8,
+        "views": 1
+      },
+      {
+        "month": 9,
+        "views": 1
+      },
+      {
+        "month": 10,
+        "views": 3
+      },
+      {
+        "month": 11,
+        "views": 1
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "kenyan-english": {
+    "source": "wiktionary-pageviews",
+    "title": "Kenyan English",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 12
+      },
+      {
+        "month": 2,
+        "views": 24
+      },
+      {
+        "month": 3,
+        "views": 10
+      },
+      {
+        "month": 4,
+        "views": 6
+      },
+      {
+        "month": 5,
+        "views": 7
+      },
+      {
+        "month": 6,
+        "views": 5
+      },
+      {
+        "month": 7,
+        "views": 4
+      },
+      {
+        "month": 8,
+        "views": 9
+      },
+      {
+        "month": 9,
+        "views": 2
+      },
+      {
+        "month": 10,
+        "views": 3
+      },
+      {
+        "month": 11,
+        "views": 2
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "muchomo": {
+    "source": "wiktionary-pageviews",
+    "title": "muchomo",
+    "year": 2026,
+    "points": [
+      {
+        "month": 9,
+        "views": 5
+      },
+      {
+        "month": 10,
+        "views": 3
+      },
+      {
+        "month": 11,
+        "views": 1
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "ugandan-english": {
+    "source": "wiktionary-pageviews",
+    "title": "Ugandan English",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 4
+      },
+      {
+        "month": 2,
+        "views": 17
+      },
+      {
+        "month": 3,
+        "views": 7
+      },
+      {
+        "month": 4,
+        "views": 5
+      },
+      {
+        "month": 5,
+        "views": 7
+      },
+      {
+        "month": 6,
+        "views": 9
+      },
+      {
+        "month": 7,
+        "views": 2
+      },
+      {
+        "month": 8,
+        "views": 4
+      },
+      {
+        "month": 9,
+        "views": 2
+      },
+      {
+        "month": 10,
+        "views": 1
+      },
+      {
+        "month": 11,
+        "views": 2
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "dan-tat": {
+    "source": "wiktionary-pageviews",
+    "title": "dan tat",
+    "year": 2026,
+    "points": [
+      {
+        "month": 3,
+        "views": 2
+      },
+      {
+        "month": 4,
+        "views": 1
+      },
+      {
+        "month": 5,
+        "views": 5
+      },
+      {
+        "month": 6,
+        "views": 7
+      },
+      {
+        "month": 7,
+        "views": 2
+      },
+      {
+        "month": 8,
+        "views": 0
+      },
+      {
+        "month": 9,
+        "views": 4
+      },
+      {
+        "month": 10,
+        "views": 2
+      },
+      {
+        "month": 11,
+        "views": 2
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "pineapple-bun": {
+    "source": "wiktionary-pageviews",
+    "title": "pineapple bun",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 12
+      },
+      {
+        "month": 2,
+        "views": 21
+      },
+      {
+        "month": 3,
+        "views": 9
+      },
+      {
+        "month": 4,
+        "views": 9
+      },
+      {
+        "month": 5,
+        "views": 22
+      },
+      {
+        "month": 6,
+        "views": 9
+      },
+      {
+        "month": 7,
+        "views": 6
+      },
+      {
+        "month": 8,
+        "views": 14
+      },
+      {
+        "month": 9,
+        "views": 22
+      },
+      {
+        "month": 10,
+        "views": 29
+      },
+      {
+        "month": 11,
+        "views": 16
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "singapore-noodles": {
+    "source": "wiktionary-pageviews",
+    "title": "Singapore noodles",
+    "year": 2026,
+    "points": [
+      {
+        "month": 3,
+        "views": 0
+      },
+      {
+        "month": 4,
+        "views": 5
+      },
+      {
+        "month": 5,
+        "views": 4
+      },
+      {
+        "month": 6,
+        "views": 5
+      },
+      {
+        "month": 7,
+        "views": 5
+      },
+      {
+        "month": 8,
+        "views": 3
+      },
+      {
+        "month": 9,
+        "views": 5
+      },
+      {
+        "month": 10,
+        "views": 4
+      },
+      {
+        "month": 11,
+        "views": 5
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "yin-yeung": {
+    "source": "wiktionary-pageviews",
+    "title": "yin yeung",
+    "year": 2026,
+    "points": [
+      {
+        "month": 3,
+        "views": 2
+      },
+      {
+        "month": 4,
+        "views": 2
+      },
+      {
+        "month": 5,
+        "views": 0
+      },
+      {
+        "month": 6,
+        "views": 3
+      },
+      {
+        "month": 7,
+        "views": 1
+      },
+      {
+        "month": 8,
+        "views": 2
+      },
+      {
+        "month": 9,
+        "views": 3
+      },
+      {
+        "month": 10,
+        "views": 3
+      },
+      {
+        "month": 11,
+        "views": 2
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "duchas": {
+    "source": "wiktionary-pageviews",
+    "title": "duchas",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 13
+      },
+      {
+        "month": 2,
+        "views": 18
+      },
+      {
+        "month": 3,
+        "views": 14
+      },
+      {
+        "month": 4,
+        "views": 18
+      },
+      {
+        "month": 5,
+        "views": 23
+      },
+      {
+        "month": 6,
+        "views": 8
+      },
+      {
+        "month": 7,
+        "views": 4
+      },
+      {
+        "month": 8,
+        "views": 7
+      },
+      {
+        "month": 9,
+        "views": 6
+      },
+      {
+        "month": 10,
+        "views": 5
+      },
+      {
+        "month": 11,
+        "views": 10
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "erin-go-bragh": {
+    "source": "wiktionary-pageviews",
+    "title": "Erin go bragh",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 25
+      },
+      {
+        "month": 2,
+        "views": 28
+      },
+      {
+        "month": 3,
+        "views": 73
+      },
+      {
+        "month": 4,
+        "views": 22
+      },
+      {
+        "month": 5,
+        "views": 32
+      },
+      {
+        "month": 6,
+        "views": 29
+      },
+      {
+        "month": 7,
+        "views": 25
+      },
+      {
+        "month": 8,
+        "views": 20
+      },
+      {
+        "month": 9,
+        "views": 24
+      },
+      {
+        "month": 10,
+        "views": 23
+      },
+      {
+        "month": 11,
+        "views": 17
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "full-irish": {
+    "source": "wiktionary-pageviews",
+    "title": "full Irish",
+    "year": 2026,
+    "points": [
+      {
+        "month": 3,
+        "views": 0
+      },
+      {
+        "month": 4,
+        "views": 3
+      },
+      {
+        "month": 5,
+        "views": 5
+      },
+      {
+        "month": 6,
+        "views": 3
+      },
+      {
+        "month": 7,
+        "views": 1
+      },
+      {
+        "month": 8,
+        "views": 5
+      },
+      {
+        "month": 9,
+        "views": 5
+      },
+      {
+        "month": 10,
+        "views": 5
+      },
+      {
+        "month": 11,
+        "views": 3
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "full-irish-breakfast": {
+    "source": "wiktionary-pageviews",
+    "title": "full Irish breakfast",
+    "year": 2026,
+    "points": [
+      {
+        "month": 2,
+        "views": 10
+      },
+      {
+        "month": 3,
+        "views": 16
+      },
+      {
+        "month": 4,
+        "views": 10
+      },
+      {
+        "month": 5,
+        "views": 12
+      },
+      {
+        "month": 6,
+        "views": 5
+      },
+      {
+        "month": 7,
+        "views": 7
+      },
+      {
+        "month": 8,
+        "views": 8
+      },
+      {
+        "month": 9,
+        "views": 3
+      },
+      {
+        "month": 10,
+        "views": 5
+      },
+      {
+        "month": 11,
+        "views": 4
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "galwegian": {
+    "source": "wiktionary-pageviews",
+    "title": "Galwegian",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 22
+      },
+      {
+        "month": 2,
+        "views": 48
+      },
+      {
+        "month": 3,
+        "views": 36
+      },
+      {
+        "month": 4,
+        "views": 22
+      },
+      {
+        "month": 5,
+        "views": 32
+      },
+      {
+        "month": 6,
+        "views": 27
+      },
+      {
+        "month": 7,
+        "views": 35
+      },
+      {
+        "month": 8,
+        "views": 46
+      },
+      {
+        "month": 9,
+        "views": 31
+      },
+      {
+        "month": 10,
+        "views": 26
+      },
+      {
+        "month": 11,
+        "views": 18
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "gubu": {
+    "source": "wiktionary-pageviews",
+    "title": "GUBU",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 31
+      },
+      {
+        "month": 2,
+        "views": 27
+      },
+      {
+        "month": 3,
+        "views": 52
+      },
+      {
+        "month": 4,
+        "views": 47
+      },
+      {
+        "month": 5,
+        "views": 13
+      },
+      {
+        "month": 6,
+        "views": 15
+      },
+      {
+        "month": 7,
+        "views": 17
+      },
+      {
+        "month": 8,
+        "views": 42
+      },
+      {
+        "month": 9,
+        "views": 28
+      },
+      {
+        "month": 10,
+        "views": 18
+      },
+      {
+        "month": 11,
+        "views": 16
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "hollier": {
+    "source": "wiktionary-pageviews",
+    "title": "hollier",
+    "year": 2026,
+    "points": [
+      {
+        "month": 9,
+        "views": 2
+      },
+      {
+        "month": 10,
+        "views": 3
+      },
+      {
+        "month": 11,
+        "views": 3
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "nip": {
+    "source": "wiktionary-pageviews",
+    "title": "nip",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 791
+      },
+      {
+        "month": 2,
+        "views": 836
+      },
+      {
+        "month": 3,
+        "views": 831
+      },
+      {
+        "month": 4,
+        "views": 693
+      },
+      {
+        "month": 5,
+        "views": 646
+      },
+      {
+        "month": 6,
+        "views": 842
+      },
+      {
+        "month": 7,
+        "views": 677
+      },
+      {
+        "month": 8,
+        "views": 760
+      },
+      {
+        "month": 9,
+        "views": 569
+      },
+      {
+        "month": 10,
+        "views": 436
+      },
+      {
+        "month": 11,
+        "views": 467
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "skanger": {
+    "source": "wiktionary-pageviews",
+    "title": "skanger",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 42
+      },
+      {
+        "month": 2,
+        "views": 39
+      },
+      {
+        "month": 3,
+        "views": 55
+      },
+      {
+        "month": 4,
+        "views": 32
+      },
+      {
+        "month": 5,
+        "views": 30
+      },
+      {
+        "month": 6,
+        "views": 37
+      },
+      {
+        "month": 7,
+        "views": 36
+      },
+      {
+        "month": 8,
+        "views": 35
+      },
+      {
+        "month": 9,
+        "views": 37
+      },
+      {
+        "month": 10,
+        "views": 39
+      },
+      {
+        "month": 11,
+        "views": 29
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "assam-laksa": {
+    "source": "wikipedia-pageviews",
+    "title": "Laksa",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 14175
+      },
+      {
+        "month": 2,
+        "views": 12639
+      },
+      {
+        "month": 3,
+        "views": 12286
+      },
+      {
+        "month": 4,
+        "views": 11964
+      },
+      {
+        "month": 5,
+        "views": 10785
+      },
+      {
+        "month": 6,
+        "views": 8531
+      },
+      {
+        "month": 7,
+        "views": 8397
+      },
+      {
+        "month": 8,
+        "views": 9718
+      },
+      {
+        "month": 9,
+        "views": 9751
+      },
+      {
+        "month": 10,
+        "views": 9606
+      },
+      {
+        "month": 11,
+        "views": 8472
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "agak-agak": {
+    "source": "wiktionary-pageviews",
+    "title": "agak-agak",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 38
+      },
+      {
+        "month": 2,
+        "views": 38
+      },
+      {
+        "month": 3,
+        "views": 71
+      },
+      {
+        "month": 4,
+        "views": 32
+      },
+      {
+        "month": 5,
+        "views": 38
+      },
+      {
+        "month": 6,
+        "views": 34
+      },
+      {
+        "month": 7,
+        "views": 43
+      },
+      {
+        "month": 8,
+        "views": 40
+      },
+      {
+        "month": 9,
+        "views": 50
+      },
+      {
+        "month": 10,
+        "views": 49
+      },
+      {
+        "month": 11,
+        "views": 36
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "boleh": {
+    "source": "wiktionary-pageviews",
+    "title": "boleh",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 382
+      },
+      {
+        "month": 2,
+        "views": 335
+      },
+      {
+        "month": 3,
+        "views": 286
+      },
+      {
+        "month": 4,
+        "views": 269
+      },
+      {
+        "month": 5,
+        "views": 359
+      },
+      {
+        "month": 6,
+        "views": 313
+      },
+      {
+        "month": 7,
+        "views": 303
+      },
+      {
+        "month": 8,
+        "views": 302
+      },
+      {
+        "month": 9,
+        "views": 361
+      },
+      {
+        "month": 10,
+        "views": 362
+      },
+      {
+        "month": 11,
+        "views": 496
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "bto": {
+    "source": "wiktionary-pageviews",
+    "title": "BTO",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 17
+      },
+      {
+        "month": 2,
+        "views": 35
+      },
+      {
+        "month": 3,
+        "views": 33
+      },
+      {
+        "month": 4,
+        "views": 24
+      },
+      {
+        "month": 5,
+        "views": 23
+      },
+      {
+        "month": 6,
+        "views": 27
+      },
+      {
+        "month": 7,
+        "views": 12
+      },
+      {
+        "month": 8,
+        "views": 11
+      },
+      {
+        "month": 9,
+        "views": 19
+      },
+      {
+        "month": 10,
+        "views": 15
+      },
+      {
+        "month": 11,
+        "views": 29
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "degazette": {
+    "source": "wiktionary-pageviews",
+    "title": "degazette",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 713
+      },
+      {
+        "month": 2,
+        "views": 893
+      },
+      {
+        "month": 3,
+        "views": 742
+      },
+      {
+        "month": 4,
+        "views": 453
+      },
+      {
+        "month": 5,
+        "views": 552
+      },
+      {
+        "month": 6,
+        "views": 303
+      },
+      {
+        "month": 7,
+        "views": 403
+      },
+      {
+        "month": 8,
+        "views": 406
+      },
+      {
+        "month": 9,
+        "views": 170
+      },
+      {
+        "month": 10,
+        "views": 325
+      },
+      {
+        "month": 11,
+        "views": 317
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "ice-kacang": {
+    "source": "wiktionary-pageviews",
+    "title": "ice kacang",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 1
+      },
+      {
+        "month": 2,
+        "views": 2
+      },
+      {
+        "month": 3,
+        "views": 2
+      },
+      {
+        "month": 4,
+        "views": 1
+      },
+      {
+        "month": 5,
+        "views": 2
+      },
+      {
+        "month": 6,
+        "views": 3
+      },
+      {
+        "month": 7,
+        "views": 0
+      },
+      {
+        "month": 8,
+        "views": 1
+      },
+      {
+        "month": 9,
+        "views": 3
+      },
+      {
+        "month": 10,
+        "views": 1
+      },
+      {
+        "month": 11,
+        "views": 2
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "jialat": {
+    "source": "wiktionary-pageviews",
+    "title": "jialat",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 158
+      },
+      {
+        "month": 2,
+        "views": 162
+      },
+      {
+        "month": 3,
+        "views": 260
+      },
+      {
+        "month": 4,
+        "views": 147
+      },
+      {
+        "month": 5,
+        "views": 117
+      },
+      {
+        "month": 6,
+        "views": 105
+      },
+      {
+        "month": 7,
+        "views": 118
+      },
+      {
+        "month": 8,
+        "views": 110
+      },
+      {
+        "month": 9,
+        "views": 98
+      },
+      {
+        "month": 10,
+        "views": 78
+      },
+      {
+        "month": 11,
+        "views": 65
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "kaypoh": {
+    "source": "wiktionary-pageviews",
+    "title": "kaypoh",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 209
+      },
+      {
+        "month": 2,
+        "views": 178
+      },
+      {
+        "month": 3,
+        "views": 280
+      },
+      {
+        "month": 4,
+        "views": 327
+      },
+      {
+        "month": 5,
+        "views": 170
+      },
+      {
+        "month": 6,
+        "views": 176
+      },
+      {
+        "month": 7,
+        "views": 171
+      },
+      {
+        "month": 8,
+        "views": 197
+      },
+      {
+        "month": 9,
+        "views": 177
+      },
+      {
+        "month": 10,
+        "views": 149
+      },
+      {
+        "month": 11,
+        "views": 136
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "mat-salleh": {
+    "source": "wiktionary-pageviews",
+    "title": "Mat Salleh",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 42
+      },
+      {
+        "month": 2,
+        "views": 75
+      },
+      {
+        "month": 3,
+        "views": 43
+      },
+      {
+        "month": 4,
+        "views": 20
+      },
+      {
+        "month": 5,
+        "views": 130
+      },
+      {
+        "month": 6,
+        "views": 28
+      },
+      {
+        "month": 7,
+        "views": 25
+      },
+      {
+        "month": 8,
+        "views": 27
+      },
+      {
+        "month": 9,
+        "views": 35
+      },
+      {
+        "month": 10,
+        "views": 20
+      },
+      {
+        "month": 11,
+        "views": 31
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "crate-day": {
+    "source": "wiktionary-pageviews",
+    "title": "Crate Day",
+    "year": 2026,
+    "points": [
+      {
+        "month": 9,
+        "views": 5
+      },
+      {
+        "month": 10,
+        "views": 2
+      },
+      {
+        "month": 11,
+        "views": 6
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "hospo": {
+    "source": "wiktionary-pageviews",
+    "title": "hospo",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 44
+      },
+      {
+        "month": 2,
+        "views": 45
+      },
+      {
+        "month": 3,
+        "views": 34
+      },
+      {
+        "month": 4,
+        "views": 19
+      },
+      {
+        "month": 5,
+        "views": 28
+      },
+      {
+        "month": 6,
+        "views": 33
+      },
+      {
+        "month": 7,
+        "views": 28
+      },
+      {
+        "month": 8,
+        "views": 23
+      },
+      {
+        "month": 9,
+        "views": 29
+      },
+      {
+        "month": 10,
+        "views": 26
+      },
+      {
+        "month": 11,
+        "views": 18
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "streety": {
+    "source": "wiktionary-pageviews",
+    "title": "streety",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 7
+      },
+      {
+        "month": 2,
+        "views": 10
+      },
+      {
+        "month": 3,
+        "views": 15
+      },
+      {
+        "month": 4,
+        "views": 14
+      },
+      {
+        "month": 5,
+        "views": 13
+      },
+      {
+        "month": 6,
+        "views": 13
+      },
+      {
+        "month": 7,
+        "views": 8
+      },
+      {
+        "month": 8,
+        "views": 11
+      },
+      {
+        "month": 9,
+        "views": 14
+      },
+      {
+        "month": 10,
+        "views": 5
+      },
+      {
+        "month": 11,
+        "views": 9
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "unco": {
+    "source": "wiktionary-pageviews",
+    "title": "unco",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 459
+      },
+      {
+        "month": 2,
+        "views": 274
+      },
+      {
+        "month": 3,
+        "views": 257
+      },
+      {
+        "month": 4,
+        "views": 265
+      },
+      {
+        "month": 5,
+        "views": 222
+      },
+      {
+        "month": 6,
+        "views": 198
+      },
+      {
+        "month": 7,
+        "views": 204
+      },
+      {
+        "month": 8,
+        "views": 232
+      },
+      {
+        "month": 9,
+        "views": 209
+      },
+      {
+        "month": 10,
+        "views": 186
+      },
+      {
+        "month": 11,
+        "views": 189
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "whakapapa": {
+    "source": "wiktionary-pageviews",
+    "title": "whakapapa",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 92
+      },
+      {
+        "month": 2,
+        "views": 74
+      },
+      {
+        "month": 3,
+        "views": 86
+      },
+      {
+        "month": 4,
+        "views": 128
+      },
+      {
+        "month": 5,
+        "views": 79
+      },
+      {
+        "month": 6,
+        "views": 97
+      },
+      {
+        "month": 7,
+        "views": 94
+      },
+      {
+        "month": 8,
+        "views": 108
+      },
+      {
+        "month": 9,
+        "views": 109
+      },
+      {
+        "month": 10,
+        "views": 87
+      },
+      {
+        "month": 11,
+        "views": 78
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "new-zealand-english": {
+    "source": "wiktionary-pageviews",
+    "title": "New Zealand English",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 44
+      },
+      {
+        "month": 2,
+        "views": 53
+      },
+      {
+        "month": 3,
+        "views": 77
+      },
+      {
+        "month": 4,
+        "views": 40
+      },
+      {
+        "month": 5,
+        "views": 51
+      },
+      {
+        "month": 6,
+        "views": 42
+      },
+      {
+        "month": 7,
+        "views": 55
+      },
+      {
+        "month": 8,
+        "views": 43
+      },
+      {
+        "month": 9,
+        "views": 47
+      },
+      {
+        "month": 10,
+        "views": 43
+      },
+      {
+        "month": 11,
+        "views": 33
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "boodle-fight": {
+    "source": "wiktionary-pageviews",
+    "title": "boodle fight",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 21
+      },
+      {
+        "month": 2,
+        "views": 35
+      },
+      {
+        "month": 3,
+        "views": 23
+      },
+      {
+        "month": 4,
+        "views": 26
+      },
+      {
+        "month": 5,
+        "views": 28
+      },
+      {
+        "month": 6,
+        "views": 29
+      },
+      {
+        "month": 7,
+        "views": 25
+      },
+      {
+        "month": 8,
+        "views": 38
+      },
+      {
+        "month": 9,
+        "views": 34
+      },
+      {
+        "month": 10,
+        "views": 24
+      },
+      {
+        "month": 11,
+        "views": 17
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "bunso": {
+    "source": "wiktionary-pageviews",
+    "title": "bunso",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 64
+      },
+      {
+        "month": 2,
+        "views": 112
+      },
+      {
+        "month": 3,
+        "views": 114
+      },
+      {
+        "month": 4,
+        "views": 94
+      },
+      {
+        "month": 5,
+        "views": 87
+      },
+      {
+        "month": 6,
+        "views": 72
+      },
+      {
+        "month": 7,
+        "views": 70
+      },
+      {
+        "month": 8,
+        "views": 59
+      },
+      {
+        "month": 9,
+        "views": 67
+      },
+      {
+        "month": 10,
+        "views": 58
+      },
+      {
+        "month": 11,
+        "views": 50
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "inasal": {
+    "source": "wiktionary-pageviews",
+    "title": "inasal",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 17
+      },
+      {
+        "month": 2,
+        "views": 19
+      },
+      {
+        "month": 3,
+        "views": 26
+      },
+      {
+        "month": 4,
+        "views": 21
+      },
+      {
+        "month": 5,
+        "views": 9
+      },
+      {
+        "month": 6,
+        "views": 18
+      },
+      {
+        "month": 7,
+        "views": 20
+      },
+      {
+        "month": 8,
+        "views": 27
+      },
+      {
+        "month": 9,
+        "views": 29
+      },
+      {
+        "month": 10,
+        "views": 12
+      },
+      {
+        "month": 11,
+        "views": 19
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "palengke": {
+    "source": "wiktionary-pageviews",
+    "title": "palengke",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 66
+      },
+      {
+        "month": 2,
+        "views": 54
+      },
+      {
+        "month": 3,
+        "views": 67
+      },
+      {
+        "month": 4,
+        "views": 55
+      },
+      {
+        "month": 5,
+        "views": 45
+      },
+      {
+        "month": 6,
+        "views": 32
+      },
+      {
+        "month": 7,
+        "views": 31
+      },
+      {
+        "month": 8,
+        "views": 33
+      },
+      {
+        "month": 9,
+        "views": 55
+      },
+      {
+        "month": 10,
+        "views": 42
+      },
+      {
+        "month": 11,
+        "views": 41
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "promdi": {
+    "source": "wiktionary-pageviews",
+    "title": "promdi",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 54
+      },
+      {
+        "month": 2,
+        "views": 64
+      },
+      {
+        "month": 3,
+        "views": 55
+      },
+      {
+        "month": 4,
+        "views": 54
+      },
+      {
+        "month": 5,
+        "views": 55
+      },
+      {
+        "month": 6,
+        "views": 34
+      },
+      {
+        "month": 7,
+        "views": 43
+      },
+      {
+        "month": 8,
+        "views": 36
+      },
+      {
+        "month": 9,
+        "views": 41
+      },
+      {
+        "month": 10,
+        "views": 24
+      },
+      {
+        "month": 11,
+        "views": 30
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "bolo-knife": {
+    "source": "wiktionary-pageviews",
+    "title": "Bolo knife",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 10
+      },
+      {
+        "month": 2,
+        "views": 4
+      },
+      {
+        "month": 3,
+        "views": 4
+      },
+      {
+        "month": 4,
+        "views": 4
+      },
+      {
+        "month": 5,
+        "views": 7
+      },
+      {
+        "month": 6,
+        "views": 6
+      },
+      {
+        "month": 7,
+        "views": 2
+      },
+      {
+        "month": 8,
+        "views": 5
+      },
+      {
+        "month": 9,
+        "views": 6
+      },
+      {
+        "month": 10,
+        "views": 7
+      },
+      {
+        "month": 11,
+        "views": 8
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "chippy-sauce": {
+    "source": "wiktionary-pageviews",
+    "title": "chippy sauce",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 11
+      },
+      {
+        "month": 2,
+        "views": 4
+      },
+      {
+        "month": 3,
+        "views": 9
+      },
+      {
+        "month": 4,
+        "views": 3
+      },
+      {
+        "month": 5,
+        "views": 11
+      },
+      {
+        "month": 6,
+        "views": 5
+      },
+      {
+        "month": 7,
+        "views": 8
+      },
+      {
+        "month": 8,
+        "views": 5
+      },
+      {
+        "month": 9,
+        "views": 5
+      },
+      {
+        "month": 10,
+        "views": 6
+      },
+      {
+        "month": 11,
+        "views": 5
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "gowp": {
+    "source": "wiktionary-pageviews",
+    "title": "gowp",
+    "year": 2026,
+    "points": [
+      {
+        "month": 8,
+        "views": 7
+      },
+      {
+        "month": 9,
+        "views": 3
+      },
+      {
+        "month": 10,
+        "views": 3
+      },
+      {
+        "month": 11,
+        "views": 2
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "rowie": {
+    "source": "wiktionary-pageviews",
+    "title": "rowie",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 12
+      },
+      {
+        "month": 2,
+        "views": 15
+      },
+      {
+        "month": 3,
+        "views": 18
+      },
+      {
+        "month": 4,
+        "views": 11
+      },
+      {
+        "month": 5,
+        "views": 12
+      },
+      {
+        "month": 6,
+        "views": 20
+      },
+      {
+        "month": 7,
+        "views": 8
+      },
+      {
+        "month": 8,
+        "views": 15
+      },
+      {
+        "month": 9,
+        "views": 19
+      },
+      {
+        "month": 10,
+        "views": 11
+      },
+      {
+        "month": 11,
+        "views": 13
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "scaffie": {
+    "source": "wiktionary-pageviews",
+    "title": "scaffie",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 11
+      },
+      {
+        "month": 2,
+        "views": 15
+      },
+      {
+        "month": 3,
+        "views": 7
+      },
+      {
+        "month": 4,
+        "views": 7
+      },
+      {
+        "month": 5,
+        "views": 3
+      },
+      {
+        "month": 6,
+        "views": 8
+      },
+      {
+        "month": 7,
+        "views": 6
+      },
+      {
+        "month": 8,
+        "views": 6
+      },
+      {
+        "month": 9,
+        "views": 5
+      },
+      {
+        "month": 10,
+        "views": 19
+      },
+      {
+        "month": 11,
+        "views": 9
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "scrunted": {
+    "source": "wiktionary-pageviews",
+    "title": "scrunted",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 7
+      },
+      {
+        "month": 2,
+        "views": 4
+      },
+      {
+        "month": 3,
+        "views": 1
+      },
+      {
+        "month": 4,
+        "views": 1
+      },
+      {
+        "month": 5,
+        "views": 0
+      },
+      {
+        "month": 6,
+        "views": 3
+      },
+      {
+        "month": 7,
+        "views": 4
+      },
+      {
+        "month": 8,
+        "views": 4
+      },
+      {
+        "month": 9,
+        "views": 2
+      },
+      {
+        "month": 10,
+        "views": 1
+      },
+      {
+        "month": 11,
+        "views": 5
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "toorie": {
+    "source": "wiktionary-pageviews",
+    "title": "toorie",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 11
+      },
+      {
+        "month": 2,
+        "views": 15
+      },
+      {
+        "month": 3,
+        "views": 7
+      },
+      {
+        "month": 4,
+        "views": 4
+      },
+      {
+        "month": 5,
+        "views": 15
+      },
+      {
+        "month": 6,
+        "views": 7
+      },
+      {
+        "month": 7,
+        "views": 10
+      },
+      {
+        "month": 8,
+        "views": 8
+      },
+      {
+        "month": 9,
+        "views": 16
+      },
+      {
+        "month": 10,
+        "views": 7
+      },
+      {
+        "month": 11,
+        "views": 11
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "bliksem": {
+    "source": "wiktionary-pageviews",
+    "title": "bliksem",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 154
+      },
+      {
+        "month": 2,
+        "views": 150
+      },
+      {
+        "month": 3,
+        "views": 157
+      },
+      {
+        "month": 4,
+        "views": 272
+      },
+      {
+        "month": 5,
+        "views": 182
+      },
+      {
+        "month": 6,
+        "views": 142
+      },
+      {
+        "month": 7,
+        "views": 112
+      },
+      {
+        "month": 8,
+        "views": 106
+      },
+      {
+        "month": 9,
+        "views": 135
+      },
+      {
+        "month": 10,
+        "views": 80
+      },
+      {
+        "month": 11,
+        "views": 108
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "bosberaad": {
+    "source": "wiktionary-pageviews",
+    "title": "bosberaad",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 10
+      },
+      {
+        "month": 2,
+        "views": 24
+      },
+      {
+        "month": 3,
+        "views": 10
+      },
+      {
+        "month": 4,
+        "views": 9
+      },
+      {
+        "month": 5,
+        "views": 12
+      },
+      {
+        "month": 6,
+        "views": 19
+      },
+      {
+        "month": 7,
+        "views": 6
+      },
+      {
+        "month": 8,
+        "views": 7
+      },
+      {
+        "month": 9,
+        "views": 10
+      },
+      {
+        "month": 10,
+        "views": 13
+      },
+      {
+        "month": 11,
+        "views": 16
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "broekie": {
+    "source": "wiktionary-pageviews",
+    "title": "broekie",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 18
+      },
+      {
+        "month": 2,
+        "views": 20
+      },
+      {
+        "month": 3,
+        "views": 23
+      },
+      {
+        "month": 4,
+        "views": 20
+      },
+      {
+        "month": 5,
+        "views": 25
+      },
+      {
+        "month": 6,
+        "views": 19
+      },
+      {
+        "month": 7,
+        "views": 16
+      },
+      {
+        "month": 8,
+        "views": 13
+      },
+      {
+        "month": 9,
+        "views": 19
+      },
+      {
+        "month": 10,
+        "views": 24
+      },
+      {
+        "month": 11,
+        "views": 12
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "chakalaka": {
+    "source": "wiktionary-pageviews",
+    "title": "chakalaka",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 21
+      },
+      {
+        "month": 2,
+        "views": 23
+      },
+      {
+        "month": 3,
+        "views": 32
+      },
+      {
+        "month": 4,
+        "views": 26
+      },
+      {
+        "month": 5,
+        "views": 17
+      },
+      {
+        "month": 6,
+        "views": 38
+      },
+      {
+        "month": 7,
+        "views": 25
+      },
+      {
+        "month": 8,
+        "views": 22
+      },
+      {
+        "month": 9,
+        "views": 18
+      },
+      {
+        "month": 10,
+        "views": 23
+      },
+      {
+        "month": 11,
+        "views": 29
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "degazette-south-africa": {
+    "source": "wiktionary-pageviews",
+    "title": "degazette",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 713
+      },
+      {
+        "month": 2,
+        "views": 893
+      },
+      {
+        "month": 3,
+        "views": 742
+      },
+      {
+        "month": 4,
+        "views": 453
+      },
+      {
+        "month": 5,
+        "views": 552
+      },
+      {
+        "month": 6,
+        "views": 303
+      },
+      {
+        "month": 7,
+        "views": 403
+      },
+      {
+        "month": 8,
+        "views": 406
+      },
+      {
+        "month": 9,
+        "views": 170
+      },
+      {
+        "month": 10,
+        "views": 325
+      },
+      {
+        "month": 11,
+        "views": 317
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "entjie": {
+    "source": "wiktionary-pageviews",
+    "title": "entjie",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 19
+      },
+      {
+        "month": 2,
+        "views": 13
+      },
+      {
+        "month": 3,
+        "views": 14
+      },
+      {
+        "month": 4,
+        "views": 5
+      },
+      {
+        "month": 5,
+        "views": 13
+      },
+      {
+        "month": 6,
+        "views": 13
+      },
+      {
+        "month": 7,
+        "views": 7
+      },
+      {
+        "month": 8,
+        "views": 10
+      },
+      {
+        "month": 9,
+        "views": 9
+      },
+      {
+        "month": 10,
+        "views": 4
+      },
+      {
+        "month": 11,
+        "views": 7
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "isicholo": {
+    "source": "wiktionary-pageviews",
+    "title": "isicholo",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 3
+      },
+      {
+        "month": 2,
+        "views": 10
+      },
+      {
+        "month": 3,
+        "views": 2
+      },
+      {
+        "month": 4,
+        "views": 7
+      },
+      {
+        "month": 5,
+        "views": 14
+      },
+      {
+        "month": 6,
+        "views": 6
+      },
+      {
+        "month": 7,
+        "views": 8
+      },
+      {
+        "month": 8,
+        "views": 21
+      },
+      {
+        "month": 9,
+        "views": 15
+      },
+      {
+        "month": 10,
+        "views": 11
+      },
+      {
+        "month": 11,
+        "views": 8
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "izinyoka": {
+    "source": "wiktionary-pageviews",
+    "title": "izinyoka",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 3
+      },
+      {
+        "month": 2,
+        "views": 3
+      },
+      {
+        "month": 3,
+        "views": 4
+      },
+      {
+        "month": 4,
+        "views": 1
+      },
+      {
+        "month": 5,
+        "views": 1
+      },
+      {
+        "month": 6,
+        "views": 3
+      },
+      {
+        "month": 7,
+        "views": 16
+      },
+      {
+        "month": 8,
+        "views": 2
+      },
+      {
+        "month": 9,
+        "views": 5
+      },
+      {
+        "month": 10,
+        "views": 5
+      },
+      {
+        "month": 11,
+        "views": 3
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "papgeld": {
+    "source": "wiktionary-pageviews",
+    "title": "papgeld",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 6
+      },
+      {
+        "month": 2,
+        "views": 7
+      },
+      {
+        "month": 3,
+        "views": 5
+      },
+      {
+        "month": 4,
+        "views": 3
+      },
+      {
+        "month": 5,
+        "views": 5
+      },
+      {
+        "month": 6,
+        "views": 3
+      },
+      {
+        "month": 7,
+        "views": 0
+      },
+      {
+        "month": 8,
+        "views": 5
+      },
+      {
+        "month": 9,
+        "views": 74
+      },
+      {
+        "month": 10,
+        "views": 9
+      },
+      {
+        "month": 11,
+        "views": 7
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "plakkie": {
+    "source": "wiktionary-pageviews",
+    "title": "plakkie",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 5
+      },
+      {
+        "month": 2,
+        "views": 4
+      },
+      {
+        "month": 3,
+        "views": 2
+      },
+      {
+        "month": 4,
+        "views": 5
+      },
+      {
+        "month": 5,
+        "views": 1
+      },
+      {
+        "month": 6,
+        "views": 4
+      },
+      {
+        "month": 7,
+        "views": 5
+      },
+      {
+        "month": 8,
+        "views": 7
+      },
+      {
+        "month": 9,
+        "views": 6
+      },
+      {
+        "month": 10,
+        "views": 4
+      },
+      {
+        "month": 11,
+        "views": 7
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "representivity": {
+    "source": "wiktionary-pageviews",
+    "title": "representivity",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 3
+      },
+      {
+        "month": 2,
+        "views": 4
+      },
+      {
+        "month": 3,
+        "views": 4
+      },
+      {
+        "month": 4,
+        "views": 4
+      },
+      {
+        "month": 5,
+        "views": 5
+      },
+      {
+        "month": 6,
+        "views": 5
+      },
+      {
+        "month": 7,
+        "views": 5
+      },
+      {
+        "month": 8,
+        "views": 4
+      },
+      {
+        "month": 9,
+        "views": 3
+      },
+      {
+        "month": 10,
+        "views": 3
+      },
+      {
+        "month": 11,
+        "views": 3
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "affectee": {
+    "source": "wiktionary-pageviews",
+    "title": "affectee",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 22
+      },
+      {
+        "month": 2,
+        "views": 21
+      },
+      {
+        "month": 3,
+        "views": 17
+      },
+      {
+        "month": 4,
+        "views": 27
+      },
+      {
+        "month": 5,
+        "views": 18
+      },
+      {
+        "month": 6,
+        "views": 14
+      },
+      {
+        "month": 7,
+        "views": 10
+      },
+      {
+        "month": 8,
+        "views": 10
+      },
+      {
+        "month": 9,
+        "views": 18
+      },
+      {
+        "month": 10,
+        "views": 13
+      },
+      {
+        "month": 11,
+        "views": 17
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "alpana": {
+    "source": "wiktionary-pageviews",
+    "title": "alpana",
+    "year": 2026,
+    "points": [
+      {
+        "month": 6,
+        "views": 0
+      },
+      {
+        "month": 7,
+        "views": 6
+      },
+      {
+        "month": 8,
+        "views": 7
+      },
+      {
+        "month": 9,
+        "views": 7
+      },
+      {
+        "month": 10,
+        "views": 3
+      },
+      {
+        "month": 11,
+        "views": 1
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "chapan": {
+    "source": "wiktionary-pageviews",
+    "title": "chapan",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 4
+      },
+      {
+        "month": 2,
+        "views": 3
+      },
+      {
+        "month": 3,
+        "views": 2
+      },
+      {
+        "month": 4,
+        "views": 10
+      },
+      {
+        "month": 5,
+        "views": 3
+      },
+      {
+        "month": 6,
+        "views": 14
+      },
+      {
+        "month": 7,
+        "views": 8
+      },
+      {
+        "month": 8,
+        "views": 7
+      },
+      {
+        "month": 9,
+        "views": 13
+      },
+      {
+        "month": 10,
+        "views": 13
+      },
+      {
+        "month": 11,
+        "views": 19
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "chapkan": {
+    "source": "wiktionary-pageviews",
+    "title": "chapkan",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 23
+      },
+      {
+        "month": 2,
+        "views": 21
+      },
+      {
+        "month": 3,
+        "views": 12
+      },
+      {
+        "month": 4,
+        "views": 12
+      },
+      {
+        "month": 5,
+        "views": 8
+      },
+      {
+        "month": 6,
+        "views": 10
+      },
+      {
+        "month": 7,
+        "views": 13
+      },
+      {
+        "month": 8,
+        "views": 11
+      },
+      {
+        "month": 9,
+        "views": 18
+      },
+      {
+        "month": 10,
+        "views": 13
+      },
+      {
+        "month": 11,
+        "views": 17
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "karahi": {
+    "source": "wiktionary-pageviews",
+    "title": "karahi",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 64
+      },
+      {
+        "month": 2,
+        "views": 49
+      },
+      {
+        "month": 3,
+        "views": 45
+      },
+      {
+        "month": 4,
+        "views": 31
+      },
+      {
+        "month": 5,
+        "views": 59
+      },
+      {
+        "month": 6,
+        "views": 43
+      },
+      {
+        "month": 7,
+        "views": 34
+      },
+      {
+        "month": 8,
+        "views": 41
+      },
+      {
+        "month": 9,
+        "views": 34
+      },
+      {
+        "month": 10,
+        "views": 28
+      },
+      {
+        "month": 11,
+        "views": 51
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "nazim": {
+    "source": "wiktionary-pageviews",
+    "title": "nazim",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 6
+      },
+      {
+        "month": 2,
+        "views": 10
+      },
+      {
+        "month": 3,
+        "views": 11
+      },
+      {
+        "month": 4,
+        "views": 6
+      },
+      {
+        "month": 5,
+        "views": 14
+      },
+      {
+        "month": 6,
+        "views": 13
+      },
+      {
+        "month": 7,
+        "views": 14
+      },
+      {
+        "month": 8,
+        "views": 17
+      },
+      {
+        "month": 9,
+        "views": 10
+      },
+      {
+        "month": 10,
+        "views": 15
+      },
+      {
+        "month": 11,
+        "views": 6
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "nihari": {
+    "source": "wiktionary-pageviews",
+    "title": "nihari",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 13
+      },
+      {
+        "month": 2,
+        "views": 31
+      },
+      {
+        "month": 3,
+        "views": 24
+      },
+      {
+        "month": 4,
+        "views": 6
+      },
+      {
+        "month": 5,
+        "views": 40
+      },
+      {
+        "month": 6,
+        "views": 18
+      },
+      {
+        "month": 7,
+        "views": 7
+      },
+      {
+        "month": 8,
+        "views": 17
+      },
+      {
+        "month": 9,
+        "views": 28
+      },
+      {
+        "month": 10,
+        "views": 5
+      },
+      {
+        "month": 11,
+        "views": 14
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "public-call-office": {
+    "source": "wikipedia-pageviews",
+    "title": "Telephone booth",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 2979
+      },
+      {
+        "month": 2,
+        "views": 2698
+      },
+      {
+        "month": 3,
+        "views": 2986
+      },
+      {
+        "month": 4,
+        "views": 2571
+      },
+      {
+        "month": 5,
+        "views": 2910
+      },
+      {
+        "month": 6,
+        "views": 2621
+      },
+      {
+        "month": 7,
+        "views": 2526
+      },
+      {
+        "month": 8,
+        "views": 2590
+      },
+      {
+        "month": 9,
+        "views": 2707
+      },
+      {
+        "month": 10,
+        "views": 4511
+      },
+      {
+        "month": 11,
+        "views": 2742
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "shutki": {
+    "source": "wiktionary-pageviews",
+    "title": "shutki",
+    "year": 2026,
+    "points": [
+      {
+        "month": 6,
+        "views": 1
+      },
+      {
+        "month": 7,
+        "views": 2
+      },
+      {
+        "month": 8,
+        "views": 2
+      },
+      {
+        "month": 9,
+        "views": 2
+      },
+      {
+        "month": 10,
+        "views": 2
+      },
+      {
+        "month": 11,
+        "views": 2
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "upazila": {
+    "source": "wiktionary-pageviews",
+    "title": "upazila",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 58
+      },
+      {
+        "month": 2,
+        "views": 38
+      },
+      {
+        "month": 3,
+        "views": 34
+      },
+      {
+        "month": 4,
+        "views": 21
+      },
+      {
+        "month": 5,
+        "views": 49
+      },
+      {
+        "month": 6,
+        "views": 28
+      },
+      {
+        "month": 7,
+        "views": 79
+      },
+      {
+        "month": 8,
+        "views": 25
+      },
+      {
+        "month": 9,
+        "views": 27
+      },
+      {
+        "month": 10,
+        "views": 17
+      },
+      {
+        "month": 11,
+        "views": 24
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "drop-cloth": {
+    "source": "wiktionary-pageviews",
+    "title": "drop cloth",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 34
+      },
+      {
+        "month": 2,
+        "views": 32
+      },
+      {
+        "month": 3,
+        "views": 24
+      },
+      {
+        "month": 4,
+        "views": 18
+      },
+      {
+        "month": 5,
+        "views": 18
+      },
+      {
+        "month": 6,
+        "views": 16
+      },
+      {
+        "month": 7,
+        "views": 15
+      },
+      {
+        "month": 8,
+        "views": 14
+      },
+      {
+        "month": 9,
+        "views": 18
+      },
+      {
+        "month": 10,
+        "views": 11
+      },
+      {
+        "month": 11,
+        "views": 16
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "gospel-bird": {
+    "source": "wiktionary-pageviews",
+    "title": "gospel bird",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 4
+      },
+      {
+        "month": 2,
+        "views": 9
+      },
+      {
+        "month": 3,
+        "views": 11
+      },
+      {
+        "month": 4,
+        "views": 5
+      },
+      {
+        "month": 5,
+        "views": 5
+      },
+      {
+        "month": 6,
+        "views": 6
+      },
+      {
+        "month": 7,
+        "views": 3
+      },
+      {
+        "month": 8,
+        "views": 3
+      },
+      {
+        "month": 9,
+        "views": 6
+      },
+      {
+        "month": 10,
+        "views": 5
+      },
+      {
+        "month": 11,
+        "views": 7
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "thrifter": {
+    "source": "wiktionary-pageviews",
+    "title": "thrifter",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 33
+      },
+      {
+        "month": 2,
+        "views": 24
+      },
+      {
+        "month": 3,
+        "views": 28
+      },
+      {
+        "month": 4,
+        "views": 20
+      },
+      {
+        "month": 5,
+        "views": 28
+      },
+      {
+        "month": 6,
+        "views": 26
+      },
+      {
+        "month": 7,
+        "views": 12
+      },
+      {
+        "month": 8,
+        "views": 15
+      },
+      {
+        "month": 9,
+        "views": 23
+      },
+      {
+        "month": 10,
+        "views": 24
+      },
+      {
+        "month": 11,
+        "views": 13
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "bachgen": {
+    "source": "wiktionary-pageviews",
+    "title": "bachgen",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 81
+      },
+      {
+        "month": 2,
+        "views": 59
+      },
+      {
+        "month": 3,
+        "views": 110
+      },
+      {
+        "month": 4,
+        "views": 80
+      },
+      {
+        "month": 5,
+        "views": 93
+      },
+      {
+        "month": 6,
+        "views": 98
+      },
+      {
+        "month": 7,
+        "views": 83
+      },
+      {
+        "month": 8,
+        "views": 92
+      },
+      {
+        "month": 9,
+        "views": 83
+      },
+      {
+        "month": 10,
+        "views": 101
+      },
+      {
+        "month": 11,
+        "views": 93
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "boys-bach": {
+    "source": "wiktionary-pageviews",
+    "title": "boys bach",
+    "year": 2026,
+    "points": [
+      {
+        "month": 9,
+        "views": 8
+      },
+      {
+        "month": 10,
+        "views": 17
+      },
+      {
+        "month": 11,
+        "views": 19
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "bwbach": {
+    "source": "wiktionary-pageviews",
+    "title": "bwbach",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 34
+      },
+      {
+        "month": 2,
+        "views": 25
+      },
+      {
+        "month": 3,
+        "views": 20
+      },
+      {
+        "month": 4,
+        "views": 21
+      },
+      {
+        "month": 5,
+        "views": 20
+      },
+      {
+        "month": 6,
+        "views": 36
+      },
+      {
+        "month": 7,
+        "views": 28
+      },
+      {
+        "month": 8,
+        "views": 25
+      },
+      {
+        "month": 9,
+        "views": 56
+      },
+      {
+        "month": 10,
+        "views": 33
+      },
+      {
+        "month": 11,
+        "views": 37
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  },
+  "twpsyn": {
+    "source": "wiktionary-pageviews",
+    "title": "twpsyn",
+    "year": 2026,
+    "points": [
+      {
+        "month": 1,
+        "views": 26
+      },
+      {
+        "month": 2,
+        "views": 34
+      },
+      {
+        "month": 3,
+        "views": 44
+      },
+      {
+        "month": 4,
+        "views": 34
+      },
+      {
+        "month": 5,
+        "views": 39
+      },
+      {
+        "month": 6,
+        "views": 23
+      },
+      {
+        "month": 7,
+        "views": 33
+      },
+      {
+        "month": 8,
+        "views": 40
+      },
+      {
+        "month": 9,
+        "views": 182
+      },
+      {
+        "month": 10,
+        "views": 50
+      },
+      {
+        "month": 11,
+        "views": 38
+      }
+    ],
+    "fetchedAt": "2026-12-28"
+  }
+}

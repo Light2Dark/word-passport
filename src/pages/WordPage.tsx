@@ -6,9 +6,10 @@ import { Container } from "@/components/ui/Container";
 import { Flag } from "@/components/ui/Flag";
 import { catalog } from "@/content";
 import { updateLong } from "@/content/updates";
-import { MonthRow, Sparkline } from "@/features/trends/Sparkline";
-import { trendValues } from "@/features/trends/sparkline";
-import { googleTrendsUrl, sourceLabel } from "@/features/words/links";
+import { TrendChart } from "@/features/trends/TrendChart";
+import { entryLinkLabel, googleTrendsUrl } from "@/features/words/links";
+import { PronunciationList } from "@/features/words/PronunciationList";
+import { cn } from "@/lib/cn";
 import { accentVars, type CSSVars } from "@/lib/css";
 import { usePageTitle } from "@/lib/use-page-title";
 
@@ -26,8 +27,6 @@ export function WordPage() {
   }
 
   const style: CSSVars = accentVars(variety.accent, variety.accentSoft);
-  const values = word.trend ? trendValues(word.trend.points) : null;
-  const trendYear = word.trend?.year ?? 2026;
 
   return (
     <Container className="pt-7 pb-3 desk:pt-9">
@@ -53,39 +52,31 @@ export function WordPage() {
           <h1 className="mb-2 font-display text-[clamp(40px,6vw,58px)] leading-[0.99] font-bold tracking-[-0.025em] break-words">
             {word.word}
           </h1>
-          <p className="mb-3.5 text-[13px] font-semibold text-muted">{word.partOfSpeech}</p>
+          <p
+            className={cn(
+              "text-[13px] font-semibold text-muted",
+              word.pronunciation ? "mb-2.5" : "mb-3.5",
+            )}
+          >
+            {word.partOfSpeech}
+          </p>
+          {word.pronunciation ? (
+            <PronunciationList
+              pronunciation={word.pronunciation}
+              varietyId={variety.id}
+              word={word.word}
+              className="mb-4"
+            />
+          ) : null}
           <p className="mb-3.5 text-[19px] leading-[1.45]">{word.gloss}</p>
 
-          <div className="mb-4 rounded-[14px] border-[1.5px] border-dashed border-ink/25 bg-paper px-3.5 py-3">
-            <p className="mb-1 text-[9.5px] leading-none font-bold tracking-[0.13em] text-ink/60 uppercase">
-              Why it’s interesting
-            </p>
-            <p className="text-sm leading-[1.52] text-ink-soft">{word.backstory}</p>
-          </div>
+          <p className="mb-4 text-sm leading-[1.52] text-ink-soft">{word.backstory}</p>
 
-          <div className="mb-4 rounded-2xl border-[1.5px] border-ink/15 bg-paper px-3.5 pt-3 pb-2.5">
-            {values ? (
-              <>
-                <p className="mb-1 font-mono text-[10px] leading-tight font-bold tracking-[0.05em] text-ink/60 uppercase">
-                  Wikipedia lookups · {trendYear}
-                </p>
-                <Sparkline
-                  values={values}
-                  color={variety.accent}
-                  label={`Wikipedia pageviews by month, ${trendYear}`}
-                  variant="spotlight"
-                />
-                <MonthRow />
-              </>
-            ) : (
-              <div className="flex flex-col gap-1 rounded-xl border-[1.5px] border-dashed border-ink/25 px-3 py-2.5 text-xs leading-[1.35] text-ink/60">
-                <strong className="font-bold text-ink-soft">
-                  No Wikipedia article to chart — yet.
-                </strong>
-                <span>Try Google Trends to see whether the world is searching for it.</span>
-              </div>
-            )}
-          </div>
+          {word.trend ? (
+            <div className="mb-4 rounded-2xl border-[1.5px] border-ink/15 bg-paper px-3.5 pt-3 pb-2.5">
+              <TrendChart series={word.trend} color={variety.accent} variant="spotlight" />
+            </div>
+          ) : null}
 
           <div className="mb-4 flex flex-wrap gap-1.5">
             {word.tags.map((tag) => (
@@ -105,9 +96,19 @@ export function WordPage() {
               rel="noreferrer"
               className={buttonStyles({ variant: "ink", size: "sm" })}
             >
-              {sourceLabel(word.source.dictionary)}{" "}
-              <ArrowUpRight className="size-4" aria-hidden="true" />
+              {entryLinkLabel(word.source)} <ArrowUpRight className="size-4" aria-hidden="true" />
             </a>
+            {(word.additionalSources ?? []).map((extra) => (
+              <a
+                key={extra.url}
+                href={extra.url}
+                target="_blank"
+                rel="noreferrer"
+                className={buttonStyles({ variant: "outline", size: "sm" })}
+              >
+                {entryLinkLabel(extra)} <ArrowUpRight className="size-4" aria-hidden="true" />
+              </a>
+            ))}
             <a
               href={googleTrendsUrl(word)}
               target="_blank"

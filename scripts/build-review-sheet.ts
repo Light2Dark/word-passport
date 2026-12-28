@@ -2,50 +2,51 @@ import fs from "node:fs";
 import path from "node:path";
 
 import { COUNTRIES } from "../src/content/countries";
-import { type WordEntry, wordsFileSchema } from "../src/content/schema";
+import type { WordEntry } from "../src/content/schema";
 import { UPDATE_LABELS } from "../src/content/updates";
 import { VARIETIES } from "../src/content/varieties";
+import { readEditorialFiles } from "./lib/editorial";
+import { validateGoogleTrendsReview } from "./lib/google-trends-review";
+import { PATHS } from "./lib/paths";
 
-const ROOT = path.resolve(import.meta.dirname, "..");
-const WORDS_DIR = path.join(ROOT, "src/content/words");
-const OUT_FILE = path.join(ROOT, "docs/review/editorial-review.md");
-
-interface WordFile {
-  readonly countryId: string;
-  readonly entries: readonly WordEntry[];
-}
-
-function readWordFiles(): WordFile[] {
-  return fs
-    .readdirSync(WORDS_DIR)
-    .filter((name) => name.endsWith(".json"))
-    .sort()
-    .map((name) => ({
-      countryId: name.replace(/\.json$/, ""),
-      entries: wordsFileSchema.parse(
-        JSON.parse(fs.readFileSync(path.join(WORDS_DIR, name), "utf8")),
-      ),
-    }));
-}
+const OUT_FILE = path.join(PATHS.review, "editorial-review.md");
 
 function cell(text: string): string {
   return text.replaceAll("|", "\\|").replaceAll("\n", " ");
 }
 
+function sourceCell(entry: WordEntry): string {
+  return [entry.source, ...(entry.additionalSources ?? [])]
+    .map(
+      (source) =>
+        `[${source.dictionary}${source.label ? ` (${source.label})` : ""}](${source.url})`,
+    )
+    .join(" · ");
+}
+
 function row(entry: WordEntry, index: number): string {
   const update = UPDATE_LABELS[entry.addedIn].short;
-  return `| ${String(index + 1)} | **${cell(entry.word)}** | ${cell(entry.partOfSpeech)} | ${update} | ${entry.status} | ${cell(entry.gloss)} | ${cell(entry.backstory)} | ${cell(entry.tags.join(", "))} | [${entry.source.dictionary}](${entry.source.url}) |`;
+  const mappings = [
+    entry.wiktionaryTitle && `Wiktionary: ${entry.wiktionaryTitle}`,
+    entry.wikipediaTitle && `Wikipedia: ${entry.wikipediaTitle}`,
+  ].filter(Boolean);
+  return `| ${String(index + 1)} | **${cell(entry.word)}** | ${cell(entry.partOfSpeech)} | ${update} | ${entry.status} | ${cell(entry.gloss)} | ${cell(entry.backstory)} | ${cell(entry.tags.join(", "))} | ${cell(mappings.join(" · ") || "—")} | ${sourceCell(entry)} |`;
 }
 
 function main(): void {
-  const files = new Map(readWordFiles().map((file) => [file.countryId, file] as const));
+  const files = new Map(readEditorialFiles().map((file) => [file.countryId, file] as const));
+  validateGoogleTrendsReview([...files.values()].flatMap(({ entries }) => entries));
   const varietyById = new Map(VARIETIES.map((variety) => [variety.id, variety] as const));
 
   const lines: string[] = [
-    "# Editorial review sheet — 2026 sample",
+    "# Word Passport editorial review · 2026",
     "",
-    "One row per word: the gloss and backstory are the only editorial copy visitors read, so this is",
-    "the sheet to review. Edit `src/content/words/<place>.json` directly, or reply with row changes.",
+    "Draft glosses and backstories for the March, June and September OED World English releases",
+    "and U.S. picks identified by usage labels in the OED’s March new-entry list.",
+    "Edit `src/content/words/<place>.json` or reply with the place and row number.",
+    "",
+    "The same OED entry for *degazette* appears under Malaysia & Singapore and South Africa.",
+    "The OED’s Korean batch was released in December 2025 and is outside this edition.",
     "",
   ];
 
@@ -60,8 +61,8 @@ function main(): void {
     lines.push(
       `## ${country.name} — ${variety?.label ?? country.varietyId} (${String(file.entries.length)})`,
       "",
-      "| # | Word | Part of speech | Added | Status | Gloss | Backstory | Tags | Source |",
-      "| --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+      "| # | Word | Part of speech | Added | Status | Gloss | Backstory | Tags | Trend mappings | Source |",
+      "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
       ...file.entries.map(row),
       "",
     );
@@ -72,7 +73,7 @@ function main(): void {
   fs.mkdirSync(path.dirname(OUT_FILE), { recursive: true });
   fs.writeFileSync(OUT_FILE, lines.join("\n"), "utf8");
   console.log(
-    `Wrote ${path.relative(ROOT, OUT_FILE)} (${String(total)} words across ${String(files.size)} places).`,
+    `Wrote ${path.relative(PATHS.root, OUT_FILE)} (${String(total)} words across ${String(files.size)} places).`,
   );
 }
 

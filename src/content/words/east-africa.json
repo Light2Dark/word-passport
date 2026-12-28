@@ -1,47 +1,5 @@
 [
   {
-    "id": "berbere",
-    "word": "berbere",
-    "partOfSpeech": "noun",
-    "addedIn": "2026-09",
-    "status": "new-entry",
-    "gloss": "A fiery Ethiopian and Eritrean spice blend.",
-    "backstory": "One of ten East African English additions in September.",
-    "tags": ["Food"],
-    "source": {
-      "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=berbere"
-    }
-  },
-  {
-    "id": "muchomo",
-    "word": "muchomo",
-    "partOfSpeech": "noun",
-    "addedIn": "2026-09",
-    "status": "new-entry",
-    "gloss": "Roasted or grilled meat — a street-food favourite.",
-    "backstory": "From Luganda; also used in Kenyan and Tanzanian English.",
-    "tags": ["Food"],
-    "source": {
-      "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=muchomo"
-    }
-  },
-  {
-    "id": "azmari",
-    "word": "azmari",
-    "partOfSpeech": "noun",
-    "addedIn": "2026-09",
-    "status": "new-entry",
-    "gloss": "A traditional Ethiopian musician or poet-entertainer.",
-    "backstory": "From Amharic.",
-    "tags": ["Amharic loanword"],
-    "source": {
-      "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=azmari"
-    }
-  },
-  {
     "id": "ablution-block",
     "word": "ablution block",
     "partOfSpeech": "noun",
@@ -52,7 +10,142 @@
     "tags": ["Everyday"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=ablution%20block"
+      "url": "https://www.oed.com/dictionary/ablution-block_n?tab=meaning_and_use&tl=true#1630267670100"
+    },
+    "wiktionaryTitle": "ablution block"
+  },
+  {
+    "id": "azmari",
+    "word": "Azmari",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "An Ethiopian musician who improvises sung verse, often while playing a stringed instrument.",
+    "backstory": "From Amharic.",
+    "tags": ["Amharic loanword"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/azmari_n?tab=meaning_and_use&tl=true#1631723840"
+    },
+    "wiktionaryTitle": "azmari"
+  },
+  {
+    "id": "berbere",
+    "word": "berbere",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "A fiery Ethiopian and Eritrean spice blend.",
+    "backstory": "The name is found in both Amharic and Tigrinya.",
+    "tags": ["Food"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/berbere_n?tab=meaning_and_use&tl=true#1631611650"
+    },
+    "wiktionaryTitle": "berbere"
+  },
+  {
+    "id": "campuser",
+    "word": "campuser",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "A university student.",
+    "backstory": "The OED’s earliest evidence comes from the US, although it is chiefly Ugandan now.",
+    "tags": ["Education"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/campuser_n?tab=meaning_and_use&tl=true#1631594010"
+    },
+    "wiktionaryTitle": "campuser"
+  },
+  {
+    "id": "detoother",
+    "word": "detoother",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "A person who pursues a romantic relationship for money.",
+    "backstory": "The related Ugandan verb “detooth” comes from a Luganda metaphor about pulling a tooth.",
+    "tags": ["Slang"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/detoother_n?tab=meaning_and_use&tl=true#1631046230"
+    },
+    "wiktionaryTitle": "detoother"
+  },
+  {
+    "id": "east-african-english",
+    "word": "East African English",
+    "partOfSpeech": "noun & adjective",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "English as used in East Africa, or relating to those varieties.",
+    "backstory": "The regional label groups varieties with their own distinct vocabulary.",
+    "tags": ["Language"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/east-african-english_n?tab=meaning_and_use&tl=true#1630443000"
     }
+  },
+  {
+    "id": "kenyan-english",
+    "word": "Kenyan English",
+    "partOfSpeech": "adjective & noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "Relating to the English used in Kenya, or the name of that variety.",
+    "backstory": "The OED added the label alongside corresponding entries for Tanzania and Uganda.",
+    "tags": ["Language"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/kenyan-english_adj?tab=meaning_and_use&tl=true#1630624450"
+    },
+    "wiktionaryTitle": "Kenyan English"
+  },
+  {
+    "id": "muchomo",
+    "word": "muchomo",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "Roasted or grilled meat — a street-food favourite.",
+    "backstory": "From Ugandan Swahili. The meat is often sold on skewers by street vendors.",
+    "tags": ["Food"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/muchomo_n?tab=meaning_and_use&tl=true#1631574390"
+    },
+    "wiktionaryTitle": "muchomo"
+  },
+  {
+    "id": "tanzanian-english",
+    "word": "Tanzanian English",
+    "partOfSpeech": "noun & adjective",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "The English used in Tanzania, or relating to that variety.",
+    "backstory": "Some of its vocabulary is shared with other East African Englishes.",
+    "tags": ["Language"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/tanzanian-english_n?tab=meaning_and_use&tl=true#1630636010"
+    },
+    "wiktionaryTitle": "Tanzanian English"
+  },
+  {
+    "id": "ugandan-english",
+    "word": "Ugandan English",
+    "partOfSpeech": "noun & adjective",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "The English used in Uganda, or relating to that variety.",
+    "backstory": "“Campuser” and “detoother” are both featured in the same update.",
+    "tags": ["Language"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/ugandan-english_n?tab=meaning_and_use&tl=true#1631042120"
+    },
+    "wiktionaryTitle": "Ugandan English"
   }
 ]

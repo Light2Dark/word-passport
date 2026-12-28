@@ -1,72 +1,89 @@
 [
   {
-    "id": "trash-panda",
-    "word": "trash panda",
+    "id": "college-woman",
+    "word": "college woman",
     "partOfSpeech": "noun",
-    "addedIn": "2026-09",
+    "addedIn": "2026-03",
     "status": "new-entry",
-    "gloss": "A raccoon.",
-    "backstory": "Internet slang that made the dictionary among 1,400 September additions.",
-    "tags": ["Slang"],
+    "gloss": "A woman who studies at a college or university, or who has been educated at one.",
+    "backstory": "The expression applies to students and to women who have already left college.",
+    "tags": ["Education"],
     "source": {
-      "dictionary": "merriam-webster",
-      "url": "https://www.merriam-webster.com/dictionary/trash%20panda"
+      "dictionary": "oed",
+      "url": "https://oed.com/dictionary/college-woman_n?tl=true"
     }
   },
   {
-    "id": "vibe-coding",
-    "word": "vibe coding",
+    "id": "drop-cloth",
+    "word": "drop cloth",
     "partOfSpeech": "noun",
-    "addedIn": "2026-09",
+    "addedIn": "2026-03",
     "status": "new-entry",
-    "gloss": "Writing computer code by describing what you want to an AI.",
-    "backstory": "From “vibe” + “coding”; one of the year’s defining tech terms.",
-    "tags": ["Tech"],
+    "gloss": "A sheet laid over floors or furniture to catch paint, dust or debris.",
+    "backstory": "The OED labels this term chiefly North American. In Britain, “dust sheet” is the usual equivalent.",
+    "tags": ["Home"],
     "source": {
-      "dictionary": "merriam-webster",
-      "url": "https://www.merriam-webster.com/dictionary/vibe%20coding"
+      "dictionary": "oed",
+      "url": "https://oed.com/dictionary/drop-cloth_n?tl=true"
+    },
+    "wiktionaryTitle": "drop cloth"
+  },
+  {
+    "id": "drop-drill",
+    "word": "drop drill",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "An emergency practice in which people crouch down and take cover.",
+    "backstory": "The OED associates this use with California, where schools practise taking cover during earthquakes.",
+    "tags": ["Education"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://oed.com/dictionary/drop-drill_n2?tl=true"
     }
   },
   {
-    "id": "looksmaxxing",
-    "word": "looksmaxxing",
+    "id": "gospel-bird",
+    "word": "gospel bird",
     "partOfSpeech": "noun",
-    "addedIn": "2026-09",
+    "addedIn": "2026-03",
     "status": "new-entry",
-    "gloss": "Trying to maximise your physical attractiveness, sometimes by extreme or dangerous means.",
-    "backstory": "From looks + maxxing; a social-media word now in print.",
-    "tags": ["Social media"],
+    "gloss": "A nickname for chicken served as food, especially fried chicken.",
+    "backstory": "The OED traces the expression to African American usage and records its association with church gatherings.",
+    "tags": ["Food"],
     "source": {
-      "dictionary": "merriam-webster",
-      "url": "https://www.merriam-webster.com/dictionary/looksmaxxing"
+      "dictionary": "oed",
+      "url": "https://oed.com/dictionary/gospel-bird_n?tl=true"
+    },
+    "wiktionaryTitle": "gospel bird"
+  },
+  {
+    "id": "jelly-house",
+    "word": "jelly house",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "A small store or roadside stand that makes or sells jelly.",
+    "backstory": "The OED marks this name for a specialist shop as regional U.S. English.",
+    "tags": ["Food"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://oed.com/dictionary/jelly-house_n?tl=true"
     }
   },
   {
-    "id": "glow-up",
-    "word": "glow-up",
+    "id": "thrifter",
+    "word": "thrifter",
     "partOfSpeech": "noun",
-    "addedIn": "2026-09",
+    "addedIn": "2026-03",
     "status": "new-entry",
-    "gloss": "A dramatic improvement in someone’s appearance, style or prospects.",
-    "backstory": "First a social-media staple; now a dictionary headword.",
-    "tags": ["Social media"],
+    "gloss": "Someone who looks for clothes or other second-hand goods at thrift shops.",
+    "backstory": "The word turns “thrift” into a name for the shopper and is chiefly used in the U.S.",
+    "tags": ["Shopping"],
     "source": {
-      "dictionary": "merriam-webster",
-      "url": "https://www.merriam-webster.com/dictionary/glow-up"
-    }
-  },
-  {
-    "id": "parasocial",
-    "word": "parasocial",
-    "partOfSpeech": "adjective",
-    "addedIn": "2026-09",
-    "status": "new-entry",
-    "gloss": "Relating to a one-sided emotional bond with someone you don’t actually know.",
-    "backstory": "From psychology; mainstreamed by influencer culture.",
-    "tags": ["Psychology"],
-    "source": {
-      "dictionary": "merriam-webster",
-      "url": "https://www.merriam-webster.com/dictionary/parasocial"
-    }
+      "dictionary": "oed",
+      "url": "https://oed.com/dictionary/thrifter_n?tl=true"
+    },
+    "wiktionaryTitle": "thrifter"
   }
 ]

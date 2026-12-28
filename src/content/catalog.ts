@@ -1,17 +1,18 @@
 import { z } from "zod";
 
+import { catalogFromSnapshot, type CatalogSnapshot, type WordCatalog } from "./catalog-read.ts";
+import { oedEntryKey } from "./oed-entry.ts";
 import {
   type Country,
   countrySchema,
-  type TrendSeries,
-  trendSeriesSchema,
+  pronunciationsFileSchema,
   trendsFileSchema,
   type Variety,
   varietySchema,
   type Word,
   type WordEntry,
   wordsFileSchema,
-} from "./schema";
+} from "./schema.ts";
 
 export interface WordFileInput {
   readonly countryId: string;
@@ -23,29 +24,18 @@ export interface CatalogInput {
   readonly varieties: unknown;
   readonly wordFiles: readonly WordFileInput[];
   readonly trends: unknown;
+  readonly pronunciations: unknown;
 }
 
-export interface WordCatalog {
-  readonly countries: readonly Country[];
-  readonly varieties: readonly Variety[];
-  getCountry(countryId: string): Country | undefined;
-  findCountryByIso(isoCode: string): Country | undefined;
-  getVariety(varietyId: string): Variety | undefined;
-  getVarietyForCountry(countryId: string): Variety | undefined;
-  getWord(wordId: string): Word | undefined;
-  listWords(countryId: string): readonly Word[];
-  getTrend(wordId: string): TrendSeries | null;
-}
-
-/**
- * Validates raw content files and builds the read model the app consumes.
- * Throws on any dangling reference or duplicate id so bad content fails the build,
- * not the visitor's browser.
- */
 export function createCatalog(input: CatalogInput): WordCatalog {
+  return catalogFromSnapshot(validateCatalog(input));
+}
+
+export function validateCatalog(input: CatalogInput): CatalogSnapshot {
   const countries = z.array(countrySchema).parse(input.countries);
   const varieties = z.array(varietySchema).parse(input.varieties);
   const trends = trendsFileSchema.parse(input.trends);
+  const pronunciations = pronunciationsFileSchema.parse(input.pronunciations);
 
   const varietyById = new Map<string, Variety>();
   for (const variety of varieties) {
@@ -75,8 +65,8 @@ export function createCatalog(input: CatalogInput): WordCatalog {
   }
 
   const wordsById = new Map<string, Word>();
-  const wordsByCountry = new Map<string, Word[]>();
   const seenCountryFiles = new Set<string>();
+  const entryKeys = new Set<string>();
 
   for (const file of input.wordFiles) {
     if (!countryById.has(file.countryId)) {
@@ -88,37 +78,44 @@ export function createCatalog(input: CatalogInput): WordCatalog {
     seenCountryFiles.add(file.countryId);
 
     const entries: WordEntry[] = wordsFileSchema.parse(file.entries);
-    const words: Word[] = [];
     for (const entry of entries) {
       if (wordsById.has(entry.id)) {
         throw new Error(`Duplicate word id "${entry.id}"`);
       }
-      const word: Word = { ...entry, countryId: file.countryId, trend: trends[entry.id] ?? null };
+      const entryKey = oedEntryKey(entry.source.url);
+      for (const source of [entry.source, ...(entry.additionalSources ?? [])]) {
+        const key = oedEntryKey(source.url);
+        if (key) {
+          entryKeys.add(key);
+        }
+      }
+      const word: Word = {
+        ...entry,
+        countryId: file.countryId,
+        trend: trends[entry.id] ?? null,
+        pronunciation: entryKey ? (pronunciations[entryKey] ?? null) : null,
+      };
       wordsById.set(entry.id, word);
-      words.push(word);
     }
-    wordsByCountry.set(file.countryId, words);
   }
 
   for (const [wordId, series] of Object.entries(trends)) {
-    trendSeriesSchema.parse(series);
-    if (!wordsById.has(wordId)) {
+    const word = wordsById.get(wordId);
+    if (!word) {
       throw new Error(`Trend data references unknown word "${wordId}"`);
+    }
+    const title =
+      series.source === "wiktionary-pageviews" ? word.wiktionaryTitle : word.wikipediaTitle;
+    if (series.title !== title) {
+      throw new Error(`Trend data references an unmapped ${series.source} title for "${wordId}"`);
     }
   }
 
-  return {
-    countries,
-    varieties,
-    getCountry: (countryId) => countryById.get(countryId),
-    findCountryByIso: (isoCode) => countryByIso.get(isoCode.toLowerCase()),
-    getVariety: (varietyId) => varietyById.get(varietyId),
-    getVarietyForCountry: (countryId) => {
-      const country = countryById.get(countryId);
-      return country ? varietyById.get(country.varietyId) : undefined;
-    },
-    getWord: (wordId) => wordsById.get(wordId),
-    listWords: (countryId) => wordsByCountry.get(countryId) ?? [],
-    getTrend: (wordId) => wordsById.get(wordId)?.trend ?? null,
-  };
+  for (const entryKey of Object.keys(pronunciations)) {
+    if (!entryKeys.has(entryKey)) {
+      throw new Error(`Pronunciation data references unknown OED entry "${entryKey}"`);
+    }
+  }
+
+  return { countries, varieties, words: [...wordsById.values()] };
 }

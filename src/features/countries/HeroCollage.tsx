@@ -1,6 +1,5 @@
-import { useId } from "react";
-
 import { Flag } from "@/components/ui/Flag";
+import { StampButton } from "@/features/surprise/StampButton";
 import { cn } from "@/lib/cn";
 
 interface Ticket {
@@ -40,12 +39,12 @@ const TICKETS: readonly Ticket[] = [
       "desk:absolute desk:top-[26px] desk:right-0 desk:z-[3] desk:w-[218px] desk:rotate-[5deg]",
   },
   {
-    flagCodes: ["kr"],
-    flagEmoji: "🇰🇷",
-    overline: "Korean English · noun",
-    word: "ramyeon",
-    definition: "Korean instant noodles",
-    update: "Jan 2026",
+    flagCodes: ["hk"],
+    flagEmoji: "🇭🇰",
+    overline: "Hong Kong English · noun",
+    word: "dan tat",
+    definition: "an egg custard tart",
+    update: "Mar 2026",
     toneClass: "bg-[#ffd3b8]",
     tiltClass: "rotate-[1.5deg]",
     deskClass:
@@ -65,15 +64,18 @@ const TICKETS: readonly Ticket[] = [
   },
 ];
 
-export function HeroCollage() {
+interface HeroCollageProps {
+  /** Words from this place are skipped by the Surprise me stamp. */
+  readonly excludeCountryId?: string | undefined;
+}
+
+export function HeroCollage({ excludeCountryId }: HeroCollageProps) {
   return (
-    <div
-      aria-hidden="true"
-      className="relative grid max-w-[600px] min-w-0 grid-cols-2 gap-3.5 desk:block desk:h-[408px] desk:max-w-none"
-    >
+    <div className="hero-collage relative grid max-w-[600px] min-w-0 grid-cols-2 gap-3.5 desk:block desk:h-[408px] desk:max-w-none">
       {TICKETS.map((ticket) => (
         <article
           key={ticket.word}
+          aria-hidden="true"
           className={cn(
             "flex flex-col gap-0.5 rounded-[15px] border-2 border-ink px-3 pt-3 pb-2.5 shadow-pop-lg transition-transform duration-300 hover:-translate-y-1 sm:px-4 sm:pt-3.5 sm:pb-3",
             ticket.toneClass,
@@ -97,54 +99,12 @@ export function HeroCollage() {
           </span>
         </article>
       ))}
-      <PassportStamp />
-    </div>
-  );
-}
-
-function PassportStamp() {
-  const circleId = useId();
-
-  return (
-    <svg
-      viewBox="0 0 120 120"
-      aria-hidden="true"
-      className="absolute top-[152px] left-1/2 z-[6] hidden size-[104px] -translate-x-1/2 -rotate-12 drop-shadow-[2px_3px_0_rgba(28,26,23,0.9)] desk:block"
-    >
-      <defs>
-        <path id={circleId} d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0" />
-      </defs>
-      <circle cx="60" cy="60" r="56" fill="#fff6e3" stroke="#1c1a17" strokeWidth="2.5" />
-      <circle
-        cx="60"
-        cy="60"
-        r="34"
-        fill="none"
-        stroke="#d9481f"
-        strokeWidth="1.6"
-        strokeDasharray="3 3.4"
+      <StampButton
+        key={excludeCountryId}
+        variant="float"
+        excludeCountryId={excludeCountryId}
+        className="absolute top-[96px] left-1/2 z-[6] hidden w-[136px] -translate-x-1/2 desk:block"
       />
-      <text className="fill-ink font-mono text-[8.2px] font-bold tracking-[0.6px]">
-        <textPath href={`#${circleId}`} startOffset="0">
-          · WORD PASSPORT · NEW IN ENGLISH · 2026 ·{" "}
-        </textPath>
-      </text>
-      <text
-        x="60"
-        y="65"
-        textAnchor="middle"
-        className="fill-orange-deep font-display text-[34px] font-extrabold"
-      >
-        W
-      </text>
-      <text
-        x="60"
-        y="80"
-        textAnchor="middle"
-        className="fill-ink font-mono text-[7px] font-bold tracking-[1.2px]"
-      >
-        EST. 2026
-      </text>
-    </svg>
+    </div>
   );
 }

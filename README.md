@@ -1,7 +1,8 @@
 # Word Passport
 
-**What did your country give English in 2026?** A place-by-place guide to the words dictionaries
-added this year — what they mean, why they're interesting, and how the world is looking them up.
+**New dictionary words by place.** A guide to the words the Oxford English
+Dictionary added in 2026 — what they mean, why they're interesting, and how the world is looking
+them up.
 
 ![Word Passport home page](docs/preview-app.png)
 
@@ -10,16 +11,22 @@ added this year — what they mean, why they're interesting, and how the world i
 
 ## Status
 
-Repository foundation + first vertical slice:
+The 2026 catalog and content pipeline are ready for editorial review.
 
 - **Stack**: Vite 8, React 19, TypeScript 6 (strict), Tailwind CSS 4, React Router 8, Zod 4
 - **Content layer**: typed editorial files validated at load; bad references or duplicate ids fail
   fast instead of shipping
-- **First slice**: 74 sample words across 15 places, ported from the mockup; routes for `/`,
-  `/c/:countryId`, `/w/:wordId`; location-aware default country; trend component with a no-chart
-  state
-- **Not wired yet**: OED ingest script, Wikipedia pageview fetch (so every card currently shows
-  the no-chart state), spotlight dialog over the country grid, edge geo header
+- **Catalog** covers the March, June and September OED World English new entries and six
+  U.S. picks from the OED’s March new-entry list, across 15 places.
+- **Trends** use monthly English Wiktionary pageviews, with a mapped English Wikipedia article
+  as a fallback. Every word links to Google Trends.
+- **Pronunciations**: official OED factsheet IPA and respellings for 109 of the 122 OED entries (105 of the 118 cards; 330
+  accent variants — British, U.S. and regional), with OED audio clips on cards and the full accent
+  list on word pages. The 13 multiword compounds without an OED pronunciation block are skipped.
+- **Surprise stamp**: a stylised 3D rubber stamp in the hero collage (and a compact pill beside the
+  picker on small screens). Clicking it stomps, leaves an ink imprint with the chosen word and
+  country, then cross-fades to that word page via the View Transitions API. Reduced-motion users
+  navigate straight away.
 
 ## Quick start
 
@@ -30,22 +37,25 @@ npm install
 npm run dev
 ```
 
-| Script                   | What it does                                                    |
-| ------------------------ | --------------------------------------------------------------- |
-| `npm run dev`            | Start the Vite dev server                                       |
-| `npm run build`          | Type-check and build to `dist/`                                 |
-| `npm run preview`        | Serve the production build locally                              |
-| `npm run typecheck`      | `tsc -b` across app + node projects                             |
-| `npm run lint`           | ESLint (flat config, strict type-aware rules)                   |
-| `npm run lint:fix`       | ESLint with `--fix`                                             |
-| `npm run lint:css`       | Stylelint for `src/**/*.css`                                    |
-| `npm run format`         | Prettier (includes Tailwind class sorting)                      |
-| `npm run format:check`   | Prettier check                                                  |
-| `npm run test`           | Vitest (jsdom + Testing Library)                                |
-| `npm run test:watch`     | Vitest watch mode                                               |
-| `npm run test:coverage`  | Vitest with V8 coverage                                         |
-| `npm run content:review` | Regenerate `docs/review/editorial-review.md` from `src/content` |
-| `npm run check`          | Everything CI runs: typecheck, lint, css lint, format, tests    |
+| Script                           | What it does                                                        |
+| -------------------------------- | ------------------------------------------------------------------- |
+| `npm run dev`                    | Start the Vite dev server                                           |
+| `npm run build`                  | Type-check and build to `dist/`                                     |
+| `npm run preview`                | Serve the production build locally                                  |
+| `npm run typecheck`              | `tsc -b` across app + node projects                                 |
+| `npm run lint`                   | ESLint (flat config, strict type-aware rules)                       |
+| `npm run lint:fix`               | ESLint with `--fix`                                                 |
+| `npm run lint:css`               | Stylelint for `src/**/*.css`                                        |
+| `npm run format`                 | Prettier (includes Tailwind class sorting)                          |
+| `npm run format:check`           | Prettier check                                                      |
+| `npm run test`                   | Vitest (jsdom + Testing Library)                                    |
+| `npm run test:watch`             | Vitest watch mode                                                   |
+| `npm run test:coverage`          | Vitest with V8 coverage                                             |
+| `npm run content:ingest`         | Refresh OED candidates from cached release pages                    |
+| `npm run content:trends`         | Fetch monthly Wikimedia pageviews for mapped entries and articles   |
+| `npm run content:pronunciations` | Refresh OED IPA, respellings and audio URLs from cached entry pages |
+| `npm run content:review`         | Regenerate `docs/review/editorial-review.md` from `src/content`     |
+| `npm run check`                  | Everything CI runs: typecheck, lint, css lint, format, tests        |
 
 A pre-commit hook (Husky + lint-staged) lints and formats staged files.
 
@@ -64,9 +74,10 @@ A pre-commit hook (Husky + lint-staged) lints and formats staged files.
 │  ├─ components/
 │  │  ├─ layout/             # SiteHeader, SiteFooter, AppLayout
 │  │  └─ ui/                 # Primitives: Button styles, Container, Flag
-│  ├─ content/               # Content layer: schemas, registries, words/*.json, trends.json
+│  ├─ content/               # Content layer: schemas, registries, words/*.json, trends + pronunciations
 │  ├─ features/
-│  │  ├─ countries/          # Hero, picker, country view, strip, detection
+│  │  ├─ countries/          # Hero, picker, country view, detection
+│  │  ├─ surprise/           # Rubber stamp button, imprint, choreography CSS
 │  │  ├─ trends/             # Sparkline geometry + SVG component
 │  │  └─ words/              # Word card, outbound link builders
 │  ├─ lib/                   # Framework-agnostic helpers (cn, CSS vars, geo, page title)
@@ -89,35 +100,47 @@ East Africa).
   codes, and the variety they show
 - `src/content/varieties.ts` — variety label, accent palette, release link
 - `src/content/words/<place>.json` — editorial entries, one file per place
-- `src/content/trends.json` — generated Wikipedia pageview series keyed by word id (empty for now)
+- `src/content/trends.json` — generated Wikimedia pageview series keyed by word id
+- `data/trends/google-trends-2026.json` — manually reviewed Google Trends queries and weekly
+  scores for words without Wikimedia charts
 - `src/content/schema.ts` — Zod schemas and types; `catalog.ts` builds the read model and enforces
   invariants; `index.ts` exports the singleton `catalog`
 
 Each word entry carries `id`, `word`, `partOfSpeech`, `addedIn` (e.g. `2026-09`), `status`
 (`new-entry` | `new-sense` | `revised`), `gloss`, `backstory`, `tags`, `source`, and optionally
-`wikipediaTitle`. Glosses and backstories are original copy; every entry links to its dictionary
+`wiktionaryTitle` and `wikipediaTitle`. Glosses and backstories are original copy; every entry links to its dictionary
 source.
 
 ### Editing content
 
-1. Edit the relevant `src/content/words/<place>.json`.
-2. `npm run content:review` refreshes the review sheet.
-3. `npm run check` validates schema, references and tests.
+1. Run `npm run content:ingest` to rebuild `data/candidates/oed-2026.json`. Use
+   `npm run content:ingest -- --refresh` to re-fetch the OED pages.
+2. Edit the relevant `src/content/words/<place>.json`. Set `wiktionaryTitle` to the title of the
+   corresponding English Wiktionary entry when available. Use `wikipediaTitle` for a relevant
+   Wikipedia fallback and keep the article’s actual title.
+3. Run `npm run content:trends` to update the charts. Set `WORD_PASSPORT_USER_AGENT` to identify
+   your installation to Wikimedia when running it as recurring automation.
+4. Run `npm run content:pronunciations` to refresh `src/content/pronunciations.json` from the OED
+   entry pages (cached HTML lives in `data/raw/oed-entries/`).
+5. Run `npm run content:review` to refresh the review sheet and `npm run check` to validate the
+   editorial coverage and content.
 
 See [docs/architecture.md](docs/architecture.md) for the pipeline and how to plug in new
 dictionaries, trend providers or geo sources.
 
 ## Deployment
 
-The build in `dist/` is fully static. Recommended target: Cloudflare Pages with a SPA fallback
-(`/*` → `/index.html`). Until a Pages Function supplies an edge country header, the default place
-is guessed client-side from `Intl` locale and time zone (`src/lib/geo.ts`).
+Live at [word-passport.pages.dev](https://word-passport.pages.dev) on Cloudflare Pages (production
+branch: `master`).
+
+The build in `dist/` is fully static. Cloudflare Pages serves the SPA fallback for deep links. Until
+a Pages Function supplies an edge country header, the default place is guessed client-side from
+`Intl` locale and time zone (`src/lib/geo.ts`).
 
 ## Roadmap
 
-- [ ] OED World English ingest → cached snapshots → editorial candidates (`scripts/ingest-oed.ts`)
-- [ ] Wikipedia pageview fetch → `src/content/trends.json` (`scripts/fetch-trends.ts`)
-- [ ] Full 2026 coverage (~120 new OED entries) + US picks, reviewed from the sheet
+- [ ] Review glosses and backstories in the editorial sheet
 - [ ] Spotlight dialog over the country grid with deep links
-- [ ] Cloudflare Pages deploy + geo header adapter
+- [x] Cloudflare Pages deploy
+- [ ] Geo header adapter
 - [ ] Self-host flag SVGs; trim the client bundle (validation at build time)

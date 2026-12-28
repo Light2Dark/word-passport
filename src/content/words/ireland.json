@@ -1,31 +1,18 @@
 [
   {
-    "id": "skanger",
-    "word": "skanger",
+    "id": "duchas",
+    "word": "duchas",
     "partOfSpeech": "noun",
     "addedIn": "2026-03",
     "status": "new-entry",
-    "gloss": "A scruffy, working-class young person — Dublin slang.",
-    "backstory": "One of 12 Irish English additions in March 2026.",
-    "tags": ["Slang"],
+    "gloss": "Inherited traits, cultural heritage or a sense of belonging to a place.",
+    "backstory": "The Irish word “dúchas” can connect family inheritance with language and community.",
+    "tags": ["Heritage"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=skanger"
-    }
-  },
-  {
-    "id": "full-irish",
-    "word": "full Irish",
-    "partOfSpeech": "noun",
-    "addedIn": "2026-03",
-    "status": "new-entry",
-    "gloss": "A full Irish breakfast: rashers, sausage, egg, pudding, toast and more.",
-    "backstory": "The phrase now stands on its own, no “breakfast” needed.",
-    "tags": ["Food"],
-    "source": {
-      "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=full%20Irish"
-    }
+      "url": "https://www.oed.com/dictionary/duchas_n?tab=meaning_and_use&tl=true#1500425430"
+    },
+    "wiktionaryTitle": "duchas"
   },
   {
     "id": "erin-go-bragh",
@@ -38,22 +25,54 @@
     "tags": ["Phrase"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=Erin%20go%20Bragh"
-    }
+      "url": "https://www.oed.com/dictionary/erin-go-bragh_int?tab=meaning_and_use&tl=true#1499700460"
+    },
+    "wiktionaryTitle": "Erin go bragh"
   },
   {
-    "id": "back-to-porridge",
-    "word": "back to porridge",
-    "partOfSpeech": "phrase",
+    "id": "full-irish",
+    "word": "full Irish",
+    "partOfSpeech": "noun",
     "addedIn": "2026-03",
     "status": "new-entry",
-    "gloss": "Back to work or routine after a break.",
-    "backstory": "An Irish way of saying the holiday is over.",
-    "tags": ["Phrase"],
+    "gloss": "A full Irish breakfast: rashers, sausage, egg, pudding, toast and more.",
+    "backstory": "The phrase now stands on its own, no “breakfast” needed.",
+    "tags": ["Food"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=back%20to%20porridge"
-    }
+      "url": "https://www.oed.com/dictionary/full-irish_n?tab=meaning_and_use&tl=true#1498068480100"
+    },
+    "wiktionaryTitle": "full Irish"
+  },
+  {
+    "id": "full-irish-breakfast",
+    "word": "full Irish breakfast",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "A substantial cooked breakfast that can include bacon, eggs, sausages and black and white pudding.",
+    "backstory": "“Full Irish” is the short form and has its own entry in the same update.",
+    "tags": ["Food"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/full-irish-breakfast_n?tab=meaning_and_use&tl=true#1498068520100"
+    },
+    "wiktionaryTitle": "full Irish breakfast"
+  },
+  {
+    "id": "galwegian",
+    "word": "Galwegian",
+    "partOfSpeech": "noun & adjective",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "A person from Galway, or something associated with the city or county.",
+    "backstory": "The same name serves both the city and the wider county.",
+    "tags": ["Places"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/galwegian_n2?tab=meaning_and_use&tl=true#1497862340"
+    },
+    "wiktionaryTitle": "Galwegian"
   },
   {
     "id": "gubu",
@@ -61,12 +80,58 @@
     "partOfSpeech": "noun & adjective",
     "addedIn": "2026-03",
     "status": "new-entry",
-    "gloss": "Grotesque, unbelievable, bizarre and unprecedented — chaotic and absurd.",
-    "backstory": "An acronym coined in 1982 during a notorious Irish scandal.",
+    "gloss": "A political scandal or fiasco, or something as spectacularly chaotic.",
+    "backstory": "The initials come from four adjectives associated with an Irish political scandal in 1982.",
     "tags": ["Acronym"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=GUBU"
-    }
+      "url": "https://www.oed.com/dictionary/gubu_n2?tab=meaning_and_use&tl=true#1499554000"
+    },
+    "wiktionaryTitle": "GUBU"
+  },
+  {
+    "id": "hollier",
+    "word": "hollier",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "A holiday, especially in the plural “holliers”.",
+    "backstory": "You might hear that someone is “on their holliers”.",
+    "tags": ["Everyday speech"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/hollier_n?tab=meaning_and_use&tl=true#1499621880"
+    },
+    "wiktionaryTitle": "hollier"
+  },
+  {
+    "id": "nip",
+    "word": "nip",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "The state of being naked, in the expression “in the nip”.",
+    "backstory": "This Irish use has its own OED entry alongside the unrelated meanings of “nip”.",
+    "tags": ["Everyday speech"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/nip_n7?tab=meaning_and_use&tl=true#1500911490"
+    },
+    "wiktionaryTitle": "nip"
+  },
+  {
+    "id": "skanger",
+    "word": "skanger",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "A derogatory Irish label for someone stereotyped as loud, unruly and dressed in flashy sportswear.",
+    "backstory": "The slang carries a class stereotype and is typically used as an insult.",
+    "tags": ["Slang"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/skanger_n?tab=meaning_and_use&tl=true#1500475120"
+    },
+    "wiktionaryTitle": "skanger"
   }
 ]

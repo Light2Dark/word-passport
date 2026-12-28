@@ -25,4 +25,12 @@ export default {
     "value-keyword-case": null,
     "no-empty-source": null,
   },
+  overrides: [
+    {
+      files: ["src/features/surprise/stamp.css"],
+      rules: {
+        "no-descending-specificity": null,
+      },
+    },
+  ],
 };

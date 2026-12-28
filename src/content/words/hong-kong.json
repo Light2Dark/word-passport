@@ -6,12 +6,13 @@
     "addedIn": "2026-03",
     "status": "new-entry",
     "gloss": "An egg tart — a cha chaan teng staple.",
-    "backstory": "From Cantonese; one of six Hong Kong English additions.",
+    "backstory": "The Cantonese name pairs the word for egg with a borrowing of “tart”.",
     "tags": ["Cantonese loanword"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=dan%20tat"
-    }
+      "url": "https://www.oed.com/dictionary/dan-tat_n?tab=meaning_and_use&tl=true#1497094850"
+    },
+    "wiktionaryTitle": "dan tat"
   },
   {
     "id": "lap-sap",
@@ -24,21 +25,7 @@
     "tags": ["Cantonese loanword"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=lap%20sap"
-    }
-  },
-  {
-    "id": "people-mountain-people-sea",
-    "word": "people mountain people sea",
-    "partOfSpeech": "phrase",
-    "addedIn": "2026-03",
-    "status": "new-entry",
-    "gloss": "A huge, teeming crowd.",
-    "backstory": "A word-for-word rendering of a Cantonese idiom.",
-    "tags": ["Phrase"],
-    "source": {
-      "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=people%20mountain%20people%20sea"
+      "url": "https://www.oed.com/dictionary/lap-sap_n?tab=meaning_and_use&tl=true#1497245900"
     }
   },
   {
@@ -52,8 +39,24 @@
     "tags": ["Food"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=pineapple%20bun"
-    }
+      "url": "https://www.oed.com/dictionary/pineapple-bun_n?tab=meaning_and_use&tl=true#1497246380100"
+    },
+    "wiktionaryTitle": "pineapple bun"
+  },
+  {
+    "id": "singapore-noodles",
+    "word": "Singapore noodles",
+    "partOfSpeech": "plural noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "Thin rice noodles stir-fried with curry powder and ingredients such as prawns, pork or egg.",
+    "backstory": "The dish is associated with Hong Kong cookery despite its name.",
+    "tags": ["Food"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/singapore-noodles_n?tab=meaning_and_use&tl=true#1497248960100"
+    },
+    "wiktionaryTitle": "Singapore noodles"
   },
   {
     "id": "yin-yeung",
@@ -66,7 +69,8 @@
     "tags": ["Cantonese loanword"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=yin%20yeung"
-    }
+      "url": "https://www.oed.com/dictionary/yin-yeung_n?tab=meaning_and_use&tl=true#1497582320"
+    },
+    "wiktionaryTitle": "yin yeung"
   }
 ]

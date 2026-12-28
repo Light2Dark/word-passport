@@ -1,0 +1,398 @@
+.stamp-root {
+  --stamp-lift: -16px;
+  --stamp-drop: 14px;
+  --stamp-fly: -52px;
+  --stamp-tilt: -6deg;
+  --stamp-contact: 86%;
+  --imprint-size: 178px;
+}
+
+.stamp-root[data-variant="inline"] {
+  --stamp-lift: -9px;
+  --stamp-drop: 8px;
+  --stamp-fly: -34px;
+  --stamp-tilt: -5deg;
+  --imprint-size: 150px;
+}
+
+.stamp-button {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 20px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.stamp-button:disabled {
+  cursor: default;
+}
+
+.stamp-button:focus-visible {
+  outline: 2px solid var(--color-blue);
+  outline-offset: 6px;
+}
+
+.stamp-button-float {
+  position: relative;
+  flex-direction: column;
+  gap: 0;
+}
+
+.stamp-button-inline {
+  flex-direction: row;
+  gap: 6px;
+  padding: 5px 14px 5px 9px;
+  border: 2px solid var(--color-ink);
+  border-radius: 999px;
+  background: var(--color-card);
+  box-shadow: var(--shadow-pop);
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.stamp-button-inline:hover:not(:disabled) {
+  transform: translate(-1.5px, -1.5px);
+  box-shadow: var(--shadow-pop-lg);
+}
+
+/* The stage sets the object's footprint; the imprint centres on the die face. */
+.stamp-stage {
+  position: relative;
+  display: block;
+  flex: none;
+  width: 136px;
+  aspect-ratio: 448 / 528;
+}
+
+[data-variant="inline"] .stamp-stage {
+  width: 44px;
+}
+
+.stamp-object-wrap {
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform: rotate(var(--stamp-tilt));
+  transform-origin: 50% var(--stamp-contact);
+  transition: transform 0.22s cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+
+.stamp-button:hover:not(:disabled) .stamp-object-wrap {
+  transform: translateY(-4px) rotate(-2deg) scale(1.04);
+}
+
+[data-variant="inline"] .stamp-button:hover:not(:disabled) .stamp-object-wrap {
+  transform: rotate(-4deg) scale(1.06);
+}
+
+.stamp-object-bob {
+  display: block;
+  width: 100%;
+  height: 100%;
+  line-height: 0;
+  animation: stamp-bob 3.8s ease-in-out infinite;
+}
+
+.stamp-object {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(2px 4px 3px rgb(28 26 23 / 32%));
+}
+
+.stamp-caption {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 6px 11px 6px 10px;
+  border: 2px solid var(--color-ink);
+  border-radius: 999px;
+  background: var(--color-card);
+  box-shadow: var(--shadow-pop-sm);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1;
+  text-transform: none;
+  white-space: nowrap;
+  transition:
+    opacity 0.15s ease,
+    background-color 0.15s ease,
+    color 0.15s ease,
+    box-shadow 0.15s ease,
+    transform 0.15s ease;
+}
+
+.stamp-caption svg {
+  flex: none;
+  color: var(--color-orange-deep);
+  transition: color 0.15s ease;
+  animation: stamp-sparkle 3.8s ease-in-out infinite;
+}
+
+/* Desktop: a pinned-on button badge at the foot of the stamp. */
+.stamp-button-float .stamp-caption {
+  position: absolute;
+  top: calc(100% - 21px);
+  left: 50%;
+  z-index: 3;
+  transform: translateX(-50%);
+}
+
+.stamp-button-float:hover:not(:disabled) .stamp-caption,
+.stamp-button-float:focus-visible .stamp-caption {
+  background: var(--color-ink);
+  color: var(--color-cream);
+  box-shadow: 3px 3px 0 var(--color-orange);
+  transform: translate(-50%, 2px);
+}
+
+.stamp-button-float:hover:not(:disabled) .stamp-caption svg,
+.stamp-button-float:focus-visible .stamp-caption svg {
+  color: var(--color-yellow);
+}
+
+/* The badge gets out of the way while the stamp is working. */
+.stamp-root:not([data-phase="idle"]) .stamp-caption {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.stamp-root[data-variant="inline"] .stamp-caption {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  font-size: 13.5px;
+}
+
+@keyframes stamp-sparkle {
+  0%,
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+
+  50% {
+    transform: scale(1.18) rotate(14deg);
+  }
+}
+
+.stamp-imprint {
+  position: absolute;
+  top: calc(var(--stamp-contact) + var(--stamp-drop));
+  left: 50%;
+  z-index: 1;
+  display: block;
+  width: var(--imprint-size);
+  height: auto;
+  margin-top: calc(var(--imprint-size) / -2);
+  margin-left: calc(var(--imprint-size) / -2);
+  opacity: 0;
+  pointer-events: none;
+  mix-blend-mode: multiply;
+  transform-origin: 50% 50%;
+}
+
+.stamp-flecks circle {
+  opacity: 0;
+}
+
+/* ---------- choreography: anticipate → stomp → impact → reveal ---------- */
+.stamp-root[data-phase="anticipate"][data-variant] .stamp-button .stamp-object-wrap {
+  animation: stamp-anticipate 150ms cubic-bezier(0.2, 0.7, 0.3, 1) both;
+}
+
+.stamp-root[data-phase="stomp"][data-variant] .stamp-button .stamp-object-wrap {
+  animation: stamp-stomp 170ms cubic-bezier(0.55, 0, 0.85, 0.35) both;
+}
+
+.stamp-root[data-phase="impact"][data-variant] .stamp-button .stamp-object-wrap,
+.stamp-root[data-phase="reveal"][data-variant] .stamp-button .stamp-object-wrap {
+  animation: stamp-flyoff 280ms cubic-bezier(0.22, 0.75, 0.3, 1) both;
+}
+
+.stamp-root:not([data-phase="idle"]) .stamp-object-bob {
+  animation-play-state: paused;
+}
+
+.stamp-root[data-phase="impact"] .stamp-button .stamp-imprint,
+.stamp-root[data-phase="reveal"] .stamp-button .stamp-imprint {
+  animation: stamp-imprint-in 340ms cubic-bezier(0.2, 0.85, 0.3, 1.18) both;
+}
+
+.stamp-root[data-phase="impact"] .stamp-button .stamp-flecks circle,
+.stamp-root[data-phase="reveal"] .stamp-button .stamp-flecks circle {
+  animation: stamp-fleck 460ms ease-out both;
+}
+
+.stamp-root[data-phase="impact"] .stamp-button .stamp-flecks circle:nth-of-type(2n),
+.stamp-root[data-phase="reveal"] .stamp-button .stamp-flecks circle:nth-of-type(2n) {
+  animation-delay: 45ms;
+}
+
+@keyframes stamp-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes stamp-anticipate {
+  0% {
+    transform: rotate(var(--stamp-tilt));
+  }
+
+  100% {
+    transform: translateY(var(--stamp-lift)) rotate(-12deg) scale(1.05);
+  }
+}
+
+@keyframes stamp-stomp {
+  0% {
+    transform: translateY(var(--stamp-lift)) rotate(-12deg) scale(1.05);
+  }
+
+  60% {
+    transform: translateY(var(--stamp-drop)) rotate(1deg) scale(1.05, 0.88);
+  }
+
+  100% {
+    transform: translateY(var(--stamp-drop)) rotate(2deg) scale(1.06, 0.9);
+  }
+}
+
+@keyframes stamp-flyoff {
+  0% {
+    transform: translateY(var(--stamp-drop)) rotate(2deg) scale(1.06, 0.9);
+    opacity: 1;
+  }
+
+  25% {
+    transform: translateY(calc(var(--stamp-drop) - 8px)) rotate(-2deg) scale(1.04, 0.96);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(var(--stamp-fly)) rotate(9deg) scale(0.97);
+    opacity: 0;
+  }
+}
+
+@keyframes stamp-imprint-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.55) rotate(-7deg);
+  }
+
+  55% {
+    opacity: 1;
+    transform: scale(1.07) rotate(0deg);
+  }
+
+  100% {
+    opacity: 0.94;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes stamp-fleck {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) scale(0.4);
+  }
+
+  30% {
+    opacity: 0.9;
+    transform: translate(calc(var(--fx) * 0.45), calc(var(--fy) * 0.45)) scale(1.1);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(var(--fx), var(--fy)) scale(0.7);
+  }
+}
+
+/* The whole collage takes the hit. */
+.hero-collage:has(.stamp-root[data-phase="impact"]) {
+  animation: stamp-page-jolt 190ms cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+@keyframes stamp-page-jolt {
+  0% {
+    translate: 0 0;
+  }
+
+  25% {
+    translate: 0 2.5px;
+  }
+
+  50% {
+    translate: 0 -1.5px;
+  }
+
+  75% {
+    translate: 0 1px;
+  }
+
+  100% {
+    translate: 0 0;
+  }
+}
+
+/* Cross-fade into the destination word page after the imprint has landed. */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 340ms;
+  animation-timing-function: cubic-bezier(0.22, 0.8, 0.26, 1);
+  transform-origin: 50% 50%;
+}
+
+::view-transition-old(root) {
+  animation-name: stamp-page-out;
+}
+
+::view-transition-new(root) {
+  animation-name: stamp-page-in;
+}
+
+@keyframes stamp-page-out {
+  100% {
+    opacity: 0;
+    transform: scale(0.985);
+  }
+}
+
+@keyframes stamp-page-in {
+  0% {
+    opacity: 0;
+    transform: scale(1.008);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stamp-object-bob,
+  .stamp-caption svg {
+    animation: none;
+  }
+
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none;
+  }
+}

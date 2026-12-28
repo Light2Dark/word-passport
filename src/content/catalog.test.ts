@@ -3,18 +3,69 @@ import { describe, expect, it } from "vitest";
 import { createCatalog } from "@/content/catalog";
 import { COUNTRIES } from "@/content/countries";
 import { loadWordFiles } from "@/content/load-words";
+import rawPronunciations from "@/content/pronunciations.json";
 import { wordsFileSchema } from "@/content/schema";
 import rawTrends from "@/content/trends.json";
 import { VARIETIES } from "@/content/varieties";
 
+import oedCandidates from "../../data/candidates/oed-2026.json";
+import { validateGoogleTrendsReview } from "../../scripts/lib/google-trends-review";
 import { catalog } from "./index";
 
 describe("shipped catalog", () => {
-  it("loads the 2026 editorial sample", () => {
-    expect(catalog.countries).toHaveLength(15);
-    expect(catalog.varieties).toHaveLength(15);
-    const words = catalog.countries.flatMap((country) => catalog.listWords(country.id));
-    expect(words.length).toBeGreaterThanOrEqual(70);
+  it("validates the recorded Google Trends spot checks against catalog headwords", () => {
+    const words = catalog.countries.flatMap(({ id }) => catalog.listWords(id));
+    const review = validateGoogleTrendsReview(words);
+
+    expect(Object.keys(review.words)).toContain("tanzanian-english");
+  });
+
+  it("has editorial copy for every verified regional OED entry", () => {
+    const entries = catalog.countries.flatMap(({ id, varietyId }) =>
+      catalog.listWords(id).flatMap((word) =>
+        [word.source, ...(word.additionalSources ?? [])]
+          .filter((source) => source.dictionary === "oed")
+          .map((source) => ({
+            varietyId,
+            addedIn: word.addedIn,
+            word: word.word,
+            url: source.url,
+          })),
+      ),
+    );
+    expect(entries).toHaveLength(oedCandidates.length);
+    expect(entries).toEqual(
+      expect.arrayContaining(
+        oedCandidates.map(({ varietyId, addedIn, word, url }) => ({
+          varietyId,
+          addedIn,
+          word,
+          url,
+        })),
+      ),
+    );
+  });
+
+  it("attaches official OED pronunciations to most words", () => {
+    const words = catalog.countries.flatMap(({ id }) => catalog.listWords(id));
+    expect(words.filter((word) => word.pronunciation !== null).length).toBeGreaterThanOrEqual(100);
+    const hamma = catalog.getWord("hamma");
+    expect(hamma?.pronunciation?.accents.map((accent) => accent.accent)).toEqual([
+      "British English",
+      "U.S. English",
+      "Bermudian English",
+    ]);
+    expect(hamma?.pronunciation?.accents[0]?.audioUrl).toMatch(/^https:\/\//);
+  });
+
+  it("lists each spelling at most once per place by folding parts of speech together", () => {
+    for (const country of catalog.countries) {
+      const spellings = catalog.listWords(country.id).map((word) => word.word.toLowerCase());
+      expect(new Set(spellings).size).toBe(spellings.length);
+    }
+    const agak = catalog.listWords("malaysia-singapore").find((word) => word.word === "agak-agak");
+    expect(agak?.partOfSpeech).toBe("noun & verb");
+    expect(agak?.additionalSources).toHaveLength(1);
   });
 
   it("maps places to a variety and every variety back to at least one place", () => {
@@ -52,7 +103,22 @@ describe("createCatalog validation", () => {
     varieties: VARIETIES,
     wordFiles: loadWordFiles(),
     trends: rawTrends,
+    pronunciations: rawPronunciations,
   };
+
+  it("rejects pronunciation data for an unknown OED entry", () => {
+    expect(() =>
+      createCatalog({
+        ...baseInput,
+        pronunciations: {
+          "not-an-entry_n": {
+            headword: "ghost",
+            accents: [{ accent: "British English", ipa: "/ɡəʊst/" }],
+          },
+        },
+      }),
+    ).toThrow(/unknown OED entry/);
+  });
 
   it("rejects a country that references an unknown variety", () => {
     const countries = [
@@ -108,7 +174,7 @@ describe("createCatalog validation", () => {
         ...baseInput,
         trends: {
           "not-a-word": {
-            source: "wikipedia-pageviews",
+            source: "wiktionary-pageviews",
             title: "Nothing",
             year: 2026,
             points: [

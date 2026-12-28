@@ -2,7 +2,6 @@ import { useNavigate, useParams } from "react-router";
 
 import { Container } from "@/components/ui/Container";
 import { catalog } from "@/content";
-import { CountryStrip } from "@/features/countries/CountryStrip";
 import { CountryView } from "@/features/countries/CountryView";
 import { Hero } from "@/features/countries/Hero";
 import { usePageTitle } from "@/lib/use-page-title";
@@ -23,13 +22,11 @@ export function CountryPage() {
     <Container>
       <Hero
         countryId={country.id}
-        hint={`Browsing ${country.name} — switch countries anytime.`}
         onSelectCountry={(nextCountryId) => {
           void navigate(`/c/${nextCountryId}`);
         }}
       />
       <CountryView country={country} />
-      <CountryStrip currentCountryId={country.id} />
     </Container>
   );
 }

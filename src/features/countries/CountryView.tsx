@@ -2,7 +2,6 @@ import { ArrowUpRight } from "lucide-react";
 
 import { Flag } from "@/components/ui/Flag";
 import { catalog, type Country } from "@/content";
-import { updateLong } from "@/content/updates";
 import { WordCard } from "@/features/words/WordCard";
 import { accentVars, type CSSVars } from "@/lib/css";
 
@@ -17,7 +16,6 @@ export function CountryView({ country }: CountryViewProps) {
     return null;
   }
 
-  const firstWord = words[0];
   const style: CSSVars = accentVars(variety.accent, variety.accentSoft);
 
   return (
@@ -32,35 +30,22 @@ export function CountryView({ country }: CountryViewProps) {
           <span className="flex h-16 min-w-16 flex-none items-center justify-center rounded-[18px] border-2 border-ink bg-card px-2.5 text-[30px] shadow-pop">
             <Flag codes={country.flagCodes} emoji={country.flagEmoji} />
           </span>
-          <div>
-            <p className="mb-1 font-mono text-[11px] leading-tight font-bold tracking-[0.13em] text-muted uppercase">
-              {variety.label}
-            </p>
-            <h2
-              id="country-title"
-              className="font-display text-[clamp(32px,3.7vw,46px)] leading-none font-bold tracking-[-0.022em]"
-            >
-              {country.name}
-            </h2>
-          </div>
+          <h2
+            id="country-title"
+            className="font-display text-[clamp(32px,3.7vw,46px)] leading-[1.02] font-bold tracking-[-0.022em] text-balance"
+          >
+            {variety.label}
+          </h2>
         </div>
 
-        <div className="flex flex-col items-start gap-2 wide:items-end">
-          <p className="text-[14.5px] font-semibold text-ink-soft">
-            <b className="font-extrabold text-ink">
-              {words.length} {words.length === 1 ? "word" : "words"}
-            </b>
-            {firstWord ? ` from the ${updateLong(firstWord.addedIn)} update` : null}
-          </p>
-          <a
-            href={variety.release.url}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-center gap-1.5 rounded-full border-[1.5px] border-ink bg-card px-3 py-[7px] text-[13px] leading-tight font-bold no-underline transition-[background-color,color,transform] duration-150 hover:-translate-y-px hover:bg-ink hover:text-cream"
-          >
-            {variety.release.label} <ArrowUpRight className="size-3.5" aria-hidden="true" />
-          </a>
-        </div>
+        <a
+          href={variety.release.url}
+          target="_blank"
+          rel="noreferrer"
+          className="inline-flex items-center gap-1.5 rounded-full border-[1.5px] border-ink bg-card px-3 py-[7px] text-[13px] leading-tight font-bold no-underline transition-[background-color,color,transform] duration-150 hover:-translate-y-px hover:bg-ink hover:text-cream"
+        >
+          {variety.release.label} <ArrowUpRight className="size-3.5" aria-hidden="true" />
+        </a>
       </div>
 
       {words.length > 0 ? (

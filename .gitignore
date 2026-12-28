@@ -36,3 +36,6 @@ coverage
 .stylelintcache
 .vite
 *.tsbuildinfo
+
+# Cached source snapshots (fetched by scripts/ingest-oed.ts)
+data/raw

@@ -1,0 +1,181 @@
+[
+  {
+    "id": "bliksem",
+    "word": "bliksem",
+    "partOfSpeech": "noun, verb, interjection & adjective",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "An Afrikaans-derived insult or exclamation — or, as a verb, to hit or beat someone.",
+    "backstory": "From Afrikaans; its force depends on how it is said and who it is aimed at. The verb has its own entry alongside the insult and exclamation.",
+    "tags": ["Slang"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/bliksem_n?tab=meaning_and_use&tl=true#1499388990"
+    },
+    "wiktionaryTitle": "bliksem",
+    "additionalSources": [
+      {
+        "dictionary": "oed",
+        "url": "https://www.oed.com/dictionary/bliksem_v?tab=meaning_and_use&tl=true#1499468880",
+        "label": "verb"
+      }
+    ]
+  },
+  {
+    "id": "bosberaad",
+    "word": "bosberaad",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "A meeting or retreat held somewhere remote to make space for fresh thinking.",
+    "backstory": "The Afrikaans compound evokes taking a discussion out into the bush.",
+    "tags": ["Work"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/bosberaad_n?tab=meaning_and_use&tl=true#1499482520"
+    },
+    "wiktionaryTitle": "bosberaad"
+  },
+  {
+    "id": "broekie",
+    "word": "broekie",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "Women’s or girls’ underwear, usually referred to in the plural.",
+    "backstory": "The name is an Afrikaans diminutive.",
+    "tags": ["Clothing"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/broekie_n?tab=meaning_and_use&tl=true#1500204380"
+    },
+    "wiktionaryTitle": "broekie"
+  },
+  {
+    "id": "chakalaka",
+    "word": "chakalaka",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "A spicy South African vegetable relish, often made with tomatoes, onions and beans.",
+    "backstory": "Served as a side, it can add heat to a stew or to a meal of pap.",
+    "tags": ["Food"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/chakalaka_n?tab=meaning_and_use&tl=true"
+    },
+    "wiktionaryTitle": "chakalaka"
+  },
+  {
+    "id": "degazette-south-africa",
+    "word": "degazette",
+    "partOfSpeech": "verb",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "To take land off an official register so its protected status is removed.",
+    "backstory": "The word is also listed in the Malaysian and Singapore English section of the same release.",
+    "tags": ["Public policy"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/degazette_v?tab=meaning_and_use&tl=true#1498307120"
+    },
+    "wiktionaryTitle": "degazette"
+  },
+  {
+    "id": "entjie",
+    "word": "entjie",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "A cigarette, a cigarette butt or the end of a partly smoked cigarette.",
+    "backstory": "The older use refers to the small piece left after smoking.",
+    "tags": ["Slang"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/entjie_n?tab=meaning_and_use&tl=true#1500271690"
+    },
+    "wiktionaryTitle": "entjie"
+  },
+  {
+    "id": "isicholo",
+    "word": "isicholo",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "A broad, flat-topped hat traditionally worn by married Zulu women.",
+    "backstory": "The hat is especially associated with ceremonies and special occasions.",
+    "tags": ["Clothing"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/isicholo_n?tab=meaning_and_use&tl=true#1500197490"
+    },
+    "wiktionaryTitle": "isicholo"
+  },
+  {
+    "id": "izinyoka",
+    "word": "izinyoka",
+    "partOfSpeech": "plural noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "A collective term for people who steal electricity cables or make illegal power connections.",
+    "backstory": "It is used in South African discussions of cable theft and electricity supply.",
+    "tags": ["Public life"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/izinyoka_n?tab=meaning_and_use&tl=true#1499266000"
+    },
+    "wiktionaryTitle": "izinyoka"
+  },
+  {
+    "id": "papgeld",
+    "word": "papgeld",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "Money paid towards raising a child or children.",
+    "backstory": "It is a South African term for child maintenance.",
+    "tags": ["Family"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/papgeld_n?tab=meaning_and_use&tl=true#1500079630"
+    },
+    "wiktionaryTitle": "papgeld"
+  },
+  {
+    "id": "plakkie",
+    "word": "plakkie",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "A lightweight flat sandal — or, under the same spelling, any of several southern African succulents.",
+    "backstory": "The footwear and the plant share a spelling but have separate OED entries.",
+    "tags": ["Clothing", "Plants"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/plakkie_n2?tab=meaning_and_use&tl=true#1550932220"
+    },
+    "wiktionaryTitle": "plakkie",
+    "additionalSources": [
+      {
+        "dictionary": "oed",
+        "url": "https://www.oed.com/dictionary/plakkie_n1?tab=meaning_and_use&tl=true#1500254480",
+        "label": "plant"
+      }
+    ]
+  },
+  {
+    "id": "representivity",
+    "word": "representivity",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-03",
+    "status": "new-entry",
+    "gloss": "How well a group represents the people it is drawn from or serves.",
+    "backstory": "In South Africa the term often comes up in discussions of whose backgrounds are represented.",
+    "tags": ["Public life"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/representivity_n?tab=meaning_and_use&tl=true#1498981590"
+    },
+    "wiktionaryTitle": "representivity"
+  }
+]

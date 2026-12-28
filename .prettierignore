@@ -6,3 +6,4 @@ design
 .husky
 node_modules
 docs/review
+data/raw

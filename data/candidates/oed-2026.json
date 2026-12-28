@@ -1,0 +1,863 @@
+[
+  {
+    "varietyId": "hong-kong",
+    "addedIn": "2026-03",
+    "word": "dan tat",
+    "label": "dan tat, n.",
+    "url": "https://www.oed.com/dictionary/dan-tat_n?tab=meaning_and_use&tl=true#1497094850"
+  },
+  {
+    "varietyId": "hong-kong",
+    "addedIn": "2026-03",
+    "word": "lap sap",
+    "label": "lap sap, n.",
+    "url": "https://www.oed.com/dictionary/lap-sap_n?tab=meaning_and_use&tl=true#1497245900"
+  },
+  {
+    "varietyId": "hong-kong",
+    "addedIn": "2026-03",
+    "word": "pineapple bun",
+    "label": "pineapple bun, n.",
+    "url": "https://www.oed.com/dictionary/pineapple-bun_n?tab=meaning_and_use&tl=true#1497246380100"
+  },
+  {
+    "varietyId": "hong-kong",
+    "addedIn": "2026-03",
+    "word": "Singapore noodles",
+    "label": "Singapore noodles, n.",
+    "url": "https://www.oed.com/dictionary/singapore-noodles_n?tab=meaning_and_use&tl=true#1497248960100"
+  },
+  {
+    "varietyId": "hong-kong",
+    "addedIn": "2026-03",
+    "word": "yin yeung",
+    "label": "yin yeung, n.",
+    "url": "https://www.oed.com/dictionary/yin-yeung_n?tab=meaning_and_use&tl=true#1497582320"
+  },
+  {
+    "varietyId": "irish",
+    "addedIn": "2026-03",
+    "word": "duchas",
+    "label": "duchas, n.",
+    "url": "https://www.oed.com/dictionary/duchas_n?tab=meaning_and_use&tl=true#1500425430"
+  },
+  {
+    "varietyId": "irish",
+    "addedIn": "2026-03",
+    "word": "Erin go Bragh",
+    "label": "Erin go Bragh, int.",
+    "url": "https://www.oed.com/dictionary/erin-go-bragh_int?tab=meaning_and_use&tl=true#1499700460"
+  },
+  {
+    "varietyId": "irish",
+    "addedIn": "2026-03",
+    "word": "full Irish",
+    "label": "full Irish, n. in full, adj., n.2, and adv.",
+    "url": "https://www.oed.com/dictionary/full-irish_n?tab=meaning_and_use&tl=true#1498068480100"
+  },
+  {
+    "varietyId": "irish",
+    "addedIn": "2026-03",
+    "word": "full Irish breakfast",
+    "label": "full Irish breakfast, n. n. in full, adj., n.2, and adv.",
+    "url": "https://www.oed.com/dictionary/full-irish-breakfast_n?tab=meaning_and_use&tl=true#1498068520100"
+  },
+  {
+    "varietyId": "irish",
+    "addedIn": "2026-03",
+    "word": "Galwegian",
+    "label": "Galwegian, n.2 and adj.1",
+    "url": "https://www.oed.com/dictionary/galwegian_n2?tab=meaning_and_use&tl=true#1497862340"
+  },
+  {
+    "varietyId": "irish",
+    "addedIn": "2026-03",
+    "word": "GUBU",
+    "label": "GUBU, n.2 and adj.",
+    "url": "https://www.oed.com/dictionary/gubu_n2?tab=meaning_and_use&tl=true#1499554000"
+  },
+  {
+    "varietyId": "irish",
+    "addedIn": "2026-03",
+    "word": "hollier",
+    "label": "hollier, n.",
+    "url": "https://www.oed.com/dictionary/hollier_n?tab=meaning_and_use&tl=true#1499621880"
+  },
+  {
+    "varietyId": "irish",
+    "addedIn": "2026-03",
+    "word": "nip",
+    "label": "nip, n.7",
+    "url": "https://www.oed.com/dictionary/nip_n7?tab=meaning_and_use&tl=true#1500911490"
+  },
+  {
+    "varietyId": "irish",
+    "addedIn": "2026-03",
+    "word": "skanger",
+    "label": "skanger, n.",
+    "url": "https://www.oed.com/dictionary/skanger_n?tab=meaning_and_use&tl=true#1500475120"
+  },
+  {
+    "varietyId": "malaysian-singapore",
+    "addedIn": "2026-03",
+    "word": "assam laksa",
+    "label": "assam laksa, n.",
+    "url": "https://www.oed.com/dictionary/assam-laksa_n?tab=meaning_and_use&tl=true#1498343920"
+  },
+  {
+    "varietyId": "malaysian-singapore",
+    "addedIn": "2026-03",
+    "word": "agak-agak",
+    "label": "agak-agak, n.",
+    "url": "https://www.oed.com/dictionary/agak-agak_n?tab=meaning_and_use&tl=true#1498418820"
+  },
+  {
+    "varietyId": "malaysian-singapore",
+    "addedIn": "2026-03",
+    "word": "agak-agak",
+    "label": "agak-agak, v.",
+    "url": "https://www.oed.com/dictionary/agak-agak_v?tab=meaning_and_use&tl=true#1498410160"
+  },
+  {
+    "varietyId": "malaysian-singapore",
+    "addedIn": "2026-03",
+    "word": "boleh",
+    "label": "boleh, v. and int.",
+    "url": "https://www.oed.com/dictionary/boleh_v?tab=meaning_and_use&tl=true#1498321460"
+  },
+  {
+    "varietyId": "malaysian-singapore",
+    "addedIn": "2026-03",
+    "word": "BTO",
+    "label": "BTO, n.",
+    "url": "https://www.oed.com/dictionary/bto_n?tab=meaning_and_use&tl=true#1499842080"
+  },
+  {
+    "varietyId": "malaysian-singapore",
+    "addedIn": "2026-03",
+    "word": "BTO",
+    "label": "BTO, v.",
+    "url": "https://www.oed.com/dictionary/bto_v?tab=meaning_and_use&tl=true#1499863420"
+  },
+  {
+    "varietyId": "malaysian-singapore",
+    "addedIn": "2026-03",
+    "word": "degazette",
+    "label": "degazette, v.",
+    "url": "https://www.oed.com/dictionary/degazette_v?tab=meaning_and_use&tl=true#1498307120"
+  },
+  {
+    "varietyId": "malaysian-singapore",
+    "addedIn": "2026-03",
+    "word": "ice kacang",
+    "label": "ice kacang, n.",
+    "url": "https://www.oed.com/dictionary/ice-kacang_n?tab=meaning_and_use&tl=true#1498399430"
+  },
+  {
+    "varietyId": "malaysian-singapore",
+    "addedIn": "2026-03",
+    "word": "jialat",
+    "label": "jialat, adj.",
+    "url": "https://www.oed.com/dictionary/jialat_adj?tab=meaning_and_use&tl=true#1499294940"
+  },
+  {
+    "varietyId": "malaysian-singapore",
+    "addedIn": "2026-03",
+    "word": "kaypoh",
+    "label": "kaypoh, n. and adj.",
+    "url": "https://www.oed.com/dictionary/kaypoh_n?tab=meaning_and_use&tl=true#1500543390"
+  },
+  {
+    "varietyId": "malaysian-singapore",
+    "addedIn": "2026-03",
+    "word": "kaypoh",
+    "label": "kaypoh, v.",
+    "url": "https://www.oed.com/dictionary/kaypoh_v?tab=meaning_and_use&tl=true#1500576350"
+  },
+  {
+    "varietyId": "malaysian-singapore",
+    "addedIn": "2026-03",
+    "word": "Mat Salleh",
+    "label": "Mat Salleh, n. and adj.",
+    "url": "https://www.oed.com/dictionary/mat-salleh_n?tab=meaning_and_use&tl=true#1499965800"
+  },
+  {
+    "varietyId": "malaysian-singapore",
+    "addedIn": "2026-03",
+    "word": "play play",
+    "label": "play play, v.",
+    "url": "https://www.oed.com/dictionary/play-play_v?tab=meaning_and_use&tl=true#1499889820"
+  },
+  {
+    "varietyId": "philippine",
+    "addedIn": "2026-03",
+    "word": "boodle fight",
+    "label": "boodle fight, n.",
+    "url": "https://www.oed.com/dictionary/boodle-fight_n?tab=meaning_and_use&tl=true#1382183130"
+  },
+  {
+    "varietyId": "philippine",
+    "addedIn": "2026-03",
+    "word": "bunso",
+    "label": "bunso, n.",
+    "url": "https://www.oed.com/dictionary/bunso_n?tab=meaning_and_use&tl=true#1506191040"
+  },
+  {
+    "varietyId": "philippine",
+    "addedIn": "2026-03",
+    "word": "inasal",
+    "label": "inasal, n.",
+    "url": "https://www.oed.com/dictionary/inasal_n?tab=meaning_and_use&tl=true#1512000840"
+  },
+  {
+    "varietyId": "philippine",
+    "addedIn": "2026-03",
+    "word": "palengke",
+    "label": "palengke, n.",
+    "url": "https://www.oed.com/dictionary/palengke_n?tab=meaning_and_use&tl=true#1513912850"
+  },
+  {
+    "varietyId": "philippine",
+    "addedIn": "2026-03",
+    "word": "promdi",
+    "label": "promdi, n. and adj.",
+    "url": "https://www.oed.com/dictionary/promdi_n?tab=meaning_and_use&tl=true#1512204150"
+  },
+  {
+    "varietyId": "philippine",
+    "addedIn": "2026-03",
+    "word": "bolo knife",
+    "label": "bolo knife, n.",
+    "url": "https://www.oed.com/dictionary/bolo-knife_n?tab=meaning_and_use&tl=true#1499289380"
+  },
+  {
+    "varietyId": "south-african",
+    "addedIn": "2026-03",
+    "word": "bliksem",
+    "label": "bliksem, n., int., and adj.",
+    "url": "https://www.oed.com/dictionary/bliksem_n?tab=meaning_and_use&tl=true#1499388990"
+  },
+  {
+    "varietyId": "south-african",
+    "addedIn": "2026-03",
+    "word": "bliksem",
+    "label": "bliksem, v.",
+    "url": "https://www.oed.com/dictionary/bliksem_v?tab=meaning_and_use&tl=true#1499468880"
+  },
+  {
+    "varietyId": "south-african",
+    "addedIn": "2026-03",
+    "word": "bosberaad",
+    "label": "bosberaad, n.",
+    "url": "https://www.oed.com/dictionary/bosberaad_n?tab=meaning_and_use&tl=true#1499482520"
+  },
+  {
+    "varietyId": "south-african",
+    "addedIn": "2026-03",
+    "word": "broekie",
+    "label": "broekie, n.",
+    "url": "https://www.oed.com/dictionary/broekie_n?tab=meaning_and_use&tl=true#1500204380"
+  },
+  {
+    "varietyId": "south-african",
+    "addedIn": "2026-03",
+    "word": "chakalaka",
+    "label": "chakalaka, n.",
+    "url": "https://www.oed.com/dictionary/chakalaka_n?tab=meaning_and_use&tl=true"
+  },
+  {
+    "varietyId": "south-african",
+    "addedIn": "2026-03",
+    "word": "degazette",
+    "label": "degazette, v.",
+    "url": "https://www.oed.com/dictionary/degazette_v?tab=meaning_and_use&tl=true#1498307120"
+  },
+  {
+    "varietyId": "south-african",
+    "addedIn": "2026-03",
+    "word": "entjie",
+    "label": "entjie, n.",
+    "url": "https://www.oed.com/dictionary/entjie_n?tab=meaning_and_use&tl=true#1500271690"
+  },
+  {
+    "varietyId": "south-african",
+    "addedIn": "2026-03",
+    "word": "isicholo",
+    "label": "isicholo, n.",
+    "url": "https://www.oed.com/dictionary/isicholo_n?tab=meaning_and_use&tl=true#1500197490"
+  },
+  {
+    "varietyId": "south-african",
+    "addedIn": "2026-03",
+    "word": "izinyoka",
+    "label": "izinyoka, n.",
+    "url": "https://www.oed.com/dictionary/izinyoka_n?tab=meaning_and_use&tl=true#1499266000"
+  },
+  {
+    "varietyId": "south-african",
+    "addedIn": "2026-03",
+    "word": "papgeld",
+    "label": "papgeld, n.",
+    "url": "https://www.oed.com/dictionary/papgeld_n?tab=meaning_and_use&tl=true#1500079630"
+  },
+  {
+    "varietyId": "south-african",
+    "addedIn": "2026-03",
+    "word": "plakkie",
+    "label": "plakkie, n.1",
+    "url": "https://www.oed.com/dictionary/plakkie_n1?tab=meaning_and_use&tl=true#1500254480"
+  },
+  {
+    "varietyId": "south-african",
+    "addedIn": "2026-03",
+    "word": "plakkie",
+    "label": "plakkie, n.2",
+    "url": "https://www.oed.com/dictionary/plakkie_n2?tab=meaning_and_use&tl=true#1550932220"
+  },
+  {
+    "varietyId": "south-african",
+    "addedIn": "2026-03",
+    "word": "representivity",
+    "label": "representivity, n.",
+    "url": "https://www.oed.com/dictionary/representivity_n?tab=meaning_and_use&tl=true#1498981590"
+  },
+  {
+    "varietyId": "us-english",
+    "addedIn": "2026-03",
+    "word": "college woman",
+    "label": "college woman, n.",
+    "url": "https://oed.com/dictionary/college-woman_n?tl=true"
+  },
+  {
+    "varietyId": "us-english",
+    "addedIn": "2026-03",
+    "word": "drop cloth",
+    "label": "drop cloth, n.",
+    "url": "https://oed.com/dictionary/drop-cloth_n?tl=true"
+  },
+  {
+    "varietyId": "us-english",
+    "addedIn": "2026-03",
+    "word": "drop drill",
+    "label": "drop drill, n.²",
+    "url": "https://oed.com/dictionary/drop-drill_n2?tl=true"
+  },
+  {
+    "varietyId": "us-english",
+    "addedIn": "2026-03",
+    "word": "gospel bird",
+    "label": "gospel bird, n.",
+    "url": "https://oed.com/dictionary/gospel-bird_n?tl=true"
+  },
+  {
+    "varietyId": "us-english",
+    "addedIn": "2026-03",
+    "word": "jelly house",
+    "label": "jelly house, n.",
+    "url": "https://oed.com/dictionary/jelly-house_n?tl=true"
+  },
+  {
+    "varietyId": "us-english",
+    "addedIn": "2026-03",
+    "word": "thrifter",
+    "label": "thrifter, n.",
+    "url": "https://oed.com/dictionary/thrifter_n?tl=true"
+  },
+  {
+    "varietyId": "australian",
+    "addedIn": "2026-06",
+    "word": "branch stacking",
+    "label": "branch stacking, n. in branch, n.",
+    "url": "https://www.oed.com/dictionary/branch-stacking_n?tab=meaning_and_use&tl=true#1628927100100"
+  },
+  {
+    "varietyId": "australian",
+    "addedIn": "2026-06",
+    "word": "checkout chick",
+    "label": "checkout chick, n. in checkout, adj. and n.2",
+    "url": "https://www.oed.com/dictionary/check-out-chick_n?tab=meaning_and_use&tl=true#1631042770100"
+  },
+  {
+    "varietyId": "australian",
+    "addedIn": "2026-06",
+    "word": "dishlicker",
+    "label": "dishlicker, n.",
+    "url": "https://www.oed.com/dictionary/dishlicker_n?tab=meaning_and_use&tl=true#1470574880"
+  },
+  {
+    "varietyId": "australian",
+    "addedIn": "2026-06",
+    "word": "donkey vote",
+    "label": "donkey vote, n.",
+    "url": "https://www.oed.com/dictionary/donkey-vote_n?tab=meaning_and_use&tl=true#1628917940"
+  },
+  {
+    "varietyId": "australian",
+    "addedIn": "2026-06",
+    "word": "doover",
+    "label": "doover, n.",
+    "url": "https://www.oed.com/dictionary/doover_n2?tab=meaning_and_use&tl=true#1628985460"
+  },
+  {
+    "varietyId": "australian",
+    "addedIn": "2026-06",
+    "word": "flannie",
+    "label": "flannie, n.",
+    "url": "https://www.oed.com/dictionary/flannie_n?tab=meaning_and_use&tl=true#1628861670"
+  },
+  {
+    "varietyId": "australian",
+    "addedIn": "2026-06",
+    "word": "flog",
+    "label": "flog, n.",
+    "url": "https://www.oed.com/dictionary/flog_n?tab=meaning_and_use&tl=true#1631043090"
+  },
+  {
+    "varietyId": "australian",
+    "addedIn": "2026-06",
+    "word": "grey nomad",
+    "label": "grey nomad, n. in grey | gray, adj. and n.",
+    "url": "https://www.oed.com/dictionary/grey-nomad_n?tab=meaning_and_use&tl=true#1631055250100"
+  },
+  {
+    "varietyId": "australian",
+    "addedIn": "2026-06",
+    "word": "horse doovers",
+    "label": "horse doovers, n.",
+    "url": "https://www.oed.com/dictionary/horse-doovers_n?tab=meaning_and_use&tl=true#1628988760"
+  },
+  {
+    "varietyId": "australian",
+    "addedIn": "2026-06",
+    "word": "Kafoops",
+    "label": "Kafoops, n.",
+    "url": "https://www.oed.com/dictionary/kafoops_n?tab=meaning_and_use&tl=true#1628779040"
+  },
+  {
+    "varietyId": "australian",
+    "addedIn": "2026-06",
+    "word": "love job",
+    "label": "love job, n.",
+    "url": "https://www.oed.com/dictionary/love-job_n?tab=factsheet&tl=true#1628777820"
+  },
+  {
+    "varietyId": "australian",
+    "addedIn": "2026-06",
+    "word": "saltie",
+    "label": "saltie, n.",
+    "url": "https://www.oed.com/dictionary/saltie_n?tab=factsheet&tl=true#1628778270"
+  },
+  {
+    "varietyId": "australian",
+    "addedIn": "2026-06",
+    "word": "scungies",
+    "label": "scungies, n.",
+    "url": "https://www.oed.com/dictionary/scungies_n?tab=meaning_and_use&tl=true#1628861370"
+  },
+  {
+    "varietyId": "australian",
+    "addedIn": "2026-06",
+    "word": "snot block",
+    "label": "snot block, n.",
+    "url": "https://www.oed.com/dictionary/snot-block_n?tl=true"
+  },
+  {
+    "varietyId": "australian",
+    "addedIn": "2026-06",
+    "word": "to arc up",
+    "label": "to arc up, phrasal verb in arc, v.",
+    "url": "https://www.oed.com/dictionary/to-arc-up_x?tab=meaning_and_use&tl=true#1631042850100"
+  },
+  {
+    "varietyId": "australian",
+    "addedIn": "2026-06",
+    "word": "yeah nah",
+    "label": "yeah nah, adv.",
+    "url": "https://www.oed.com/dictionary/yeah-nah_adv?tab=meaning_and_use&tl=true#1628990680"
+  },
+  {
+    "varietyId": "canadian",
+    "addedIn": "2026-06",
+    "word": "cashspiel",
+    "label": "cashspiel, n.",
+    "url": "https://www.oed.com/dictionary/cashspiel_n?tab=meaning_and_use&tl=true#1629020540"
+  },
+  {
+    "varietyId": "canadian",
+    "addedIn": "2026-06",
+    "word": "elbows up",
+    "label": "elbows up, phrase in elbow, n.",
+    "url": "https://www.oed.com/dictionary/elbows-up_phr?tab=meaning_and_use&tl=true#1629198450100"
+  },
+  {
+    "varietyId": "canadian",
+    "addedIn": "2026-06",
+    "word": "kitty-corner",
+    "label": "kitty-corner, adj. and n.",
+    "url": "https://www.oed.com/dictionary/kitty-corner_adj?tab=meaning_and_use&tl=true#1629060060"
+  },
+  {
+    "varietyId": "canadian",
+    "addedIn": "2026-06",
+    "word": "kokum",
+    "label": "kokum, n.2",
+    "url": "https://www.oed.com/dictionary/kokum_n2?tab=meaning_and_use&tl=true#1628978740"
+  },
+  {
+    "varietyId": "canadian",
+    "addedIn": "2026-06",
+    "word": "land acknowledgement",
+    "label": "land acknowledgement, n. in land, n.1",
+    "url": "https://www.oed.com/dictionary/land-acknowledgement_n?tab=meaning_and_use&tl=true#1629117660100"
+  },
+  {
+    "varietyId": "canadian",
+    "addedIn": "2026-06",
+    "word": "point form",
+    "label": "point form, n. and adj.",
+    "url": "https://www.oed.com/dictionary/point-form_n?tab=meaning_and_use&tl=true#1629299590"
+  },
+  {
+    "varietyId": "scottish",
+    "addedIn": "2026-06",
+    "word": "chippy sauce",
+    "label": "chippy sauce, n. in chippy, n.2",
+    "url": "https://www.oed.com/dictionary/chippy-sauce_n?tab=meaning_and_use&tl=true#1650556800100"
+  },
+  {
+    "varietyId": "scottish",
+    "addedIn": "2026-06",
+    "word": "crow road",
+    "label": "crow road, n.",
+    "url": "https://www.oed.com/dictionary/crow-road_n?tab=meaning_and_use&tl=true#1651340770"
+  },
+  {
+    "varietyId": "scottish",
+    "addedIn": "2026-06",
+    "word": "gowp",
+    "label": "gowp, v.",
+    "url": "https://www.oed.com/dictionary/gowp_v?tab=meaning_and_use&tl=true#1650269180"
+  },
+  {
+    "varietyId": "scottish",
+    "addedIn": "2026-06",
+    "word": "rowie",
+    "label": "rowie, n.",
+    "url": "https://www.oed.com/dictionary/rowie_n?tab=meaning_and_use&tl=true#1650833940"
+  },
+  {
+    "varietyId": "scottish",
+    "addedIn": "2026-06",
+    "word": "scaffie",
+    "label": "scaffie, adj.",
+    "url": "https://www.oed.com/dictionary/scaffie_adj?tab=meaning_and_use&tl=true#1651333750"
+  },
+  {
+    "varietyId": "scottish",
+    "addedIn": "2026-06",
+    "word": "scrunted",
+    "label": "scrunted, adj.",
+    "url": "https://www.oed.com/dictionary/scrunted_adj?tab=meaning_and_use&tl=true#1651213860"
+  },
+  {
+    "varietyId": "scottish",
+    "addedIn": "2026-06",
+    "word": "toorie",
+    "label": "toorie, n.",
+    "url": "https://www.oed.com/dictionary/toorie_n?tab=meaning_and_use&tl=true#1650027820"
+  },
+  {
+    "varietyId": "south-asian",
+    "addedIn": "2026-06",
+    "word": "affectee",
+    "label": "affectee, n.",
+    "url": "https://www.oed.com/dictionary/affectee_n?tab=meaning_and_use&tl=true#1547474380"
+  },
+  {
+    "varietyId": "south-asian",
+    "addedIn": "2026-06",
+    "word": "alpana",
+    "label": "alpana, n.",
+    "url": "https://www.oed.com/dictionary/alpana_n?tab=meaning_and_use&tl=true#1529312660"
+  },
+  {
+    "varietyId": "south-asian",
+    "addedIn": "2026-06",
+    "word": "chapan",
+    "label": "chapan, n.",
+    "url": "https://www.oed.com/dictionary/chapan_n?tab=meaning_and_use&tl=true#1497996470"
+  },
+  {
+    "varietyId": "south-asian",
+    "addedIn": "2026-06",
+    "word": "chapkan",
+    "label": "chapkan, n.",
+    "url": "https://www.oed.com/dictionary/chapkan_n?tab=meaning_and_use&tl=true#1548631000"
+  },
+  {
+    "varietyId": "south-asian",
+    "addedIn": "2026-06",
+    "word": "karahi",
+    "label": "karahi, n.",
+    "url": "https://www.oed.com/dictionary/karahi_n?tab=meaning_and_use&tl=true#1548096610"
+  },
+  {
+    "varietyId": "south-asian",
+    "addedIn": "2026-06",
+    "word": "Nazim",
+    "label": "Nazim, n.",
+    "url": "https://www.oed.com/dictionary/nazim_n?tab=meaning_and_use&tl=true#1547886430"
+  },
+  {
+    "varietyId": "south-asian",
+    "addedIn": "2026-06",
+    "word": "nihari",
+    "label": "nihari, n.",
+    "url": "https://www.oed.com/dictionary/nihari_n?tab=meaning_and_use&tl=true#1547421050"
+  },
+  {
+    "varietyId": "south-asian",
+    "addedIn": "2026-06",
+    "word": "public call office",
+    "label": "public call office, n. in public, adj. and n.",
+    "url": "https://www.oed.com/dictionary/public-call-office_n?tab=meaning_and_use&tl=true#1547715330100"
+  },
+  {
+    "varietyId": "south-asian",
+    "addedIn": "2026-06",
+    "word": "shutki",
+    "label": "shutki, n.",
+    "url": "https://www.oed.com/dictionary/shutki_n?tab=meaning_and_use&tl=true#1529288650"
+  },
+  {
+    "varietyId": "south-asian",
+    "addedIn": "2026-06",
+    "word": "upazila",
+    "label": "upazila, n.",
+    "url": "https://www.oed.com/dictionary/upazila_n?tab=meaning_and_use&tl=true#1548251130"
+  },
+  {
+    "varietyId": "bermudian",
+    "addedIn": "2026-09",
+    "word": "bimpert",
+    "label": "bimpert, n.",
+    "url": "https://www.oed.com/dictionary/bimpert_n?tab=factsheet&tl=true#1648611980"
+  },
+  {
+    "varietyId": "bermudian",
+    "addedIn": "2026-09",
+    "word": "hamma",
+    "label": "hamma, n.",
+    "url": "https://www.oed.com/dictionary/hamma_n?tab=meaning_and_use&tl=true#1648986500"
+  },
+  {
+    "varietyId": "bermudian",
+    "addedIn": "2026-09",
+    "word": "shadeesh",
+    "label": "shadeesh, n.",
+    "url": "https://www.oed.com/dictionary/shadeesh_n?tab=meaning_and_use&tl=true#1648828550"
+  },
+  {
+    "varietyId": "caribbean",
+    "addedIn": "2026-09",
+    "word": "Canboulay",
+    "label": "Canboulay, n.",
+    "url": "https://www.oed.com/dictionary/canboulay_n?tab=meaning_and_use&tl=true#1596608120"
+  },
+  {
+    "varietyId": "caribbean",
+    "addedIn": "2026-09",
+    "word": "douen",
+    "label": "douen, n.",
+    "url": "https://www.oed.com/dictionary/douen_n?tab=meaning_and_use&tl=true#1629466300"
+  },
+  {
+    "varietyId": "caribbean",
+    "addedIn": "2026-09",
+    "word": "hornerman",
+    "label": "hornerman, n.",
+    "url": "https://www.oed.com/dictionary/hornerman_n?tab=meaning_and_use&tl=true#1552120650"
+  },
+  {
+    "varietyId": "caribbean",
+    "addedIn": "2026-09",
+    "word": "jablesse",
+    "label": "jablesse, n.",
+    "url": "https://www.oed.com/dictionary/jablesse_n?tab=meaning_and_use&tl=true#1560456150"
+  },
+  {
+    "varietyId": "caribbean",
+    "addedIn": "2026-09",
+    "word": "nana",
+    "label": "nana, n.3",
+    "url": "https://www.oed.com/dictionary/nana_n3?tab=meaning_and_use&tl=true#1630356720"
+  },
+  {
+    "varietyId": "caribbean",
+    "addedIn": "2026-09",
+    "word": "nani",
+    "label": "nani, n.",
+    "url": "https://www.oed.com/dictionary/nani_n?tab=meaning_and_use&tl=true#1628401250"
+  },
+  {
+    "varietyId": "caribbean",
+    "addedIn": "2026-09",
+    "word": "peanut punch",
+    "label": "peanut punch, n. in peanut, n.",
+    "url": "https://www.oed.com/dictionary/peanut-punch_n?tab=meaning_and_use&tl=true#1552147870100"
+  },
+  {
+    "varietyId": "caribbean",
+    "addedIn": "2026-09",
+    "word": "Trinbagonian",
+    "label": "Trinbagonian, adj. and n.",
+    "url": "https://www.oed.com/dictionary/trinbagonian_adj?tab=meaning_and_use&tl=true#1560500690"
+  },
+  {
+    "varietyId": "caribbean",
+    "addedIn": "2026-09",
+    "word": "vex money",
+    "label": "vex money, n. in vex, adj.",
+    "url": "https://www.oed.com/dictionary/vex-money_n?tab=meaning_and_use&tl=true#1671325420"
+  },
+  {
+    "varietyId": "east-african",
+    "addedIn": "2026-09",
+    "word": "ablution block",
+    "label": "ablution block, n. in ablution, n.",
+    "url": "https://www.oed.com/dictionary/ablution-block_n?tab=meaning_and_use&tl=true#1630267670100"
+  },
+  {
+    "varietyId": "east-african",
+    "addedIn": "2026-09",
+    "word": "Azmari",
+    "label": "Azmari, n.",
+    "url": "https://www.oed.com/dictionary/azmari_n?tab=meaning_and_use&tl=true#1631723840"
+  },
+  {
+    "varietyId": "east-african",
+    "addedIn": "2026-09",
+    "word": "berbere",
+    "label": "berbere, n.",
+    "url": "https://www.oed.com/dictionary/berbere_n?tab=meaning_and_use&tl=true#1631611650"
+  },
+  {
+    "varietyId": "east-african",
+    "addedIn": "2026-09",
+    "word": "campuser",
+    "label": "campuser, n.",
+    "url": "https://www.oed.com/dictionary/campuser_n?tab=meaning_and_use&tl=true#1631594010"
+  },
+  {
+    "varietyId": "east-african",
+    "addedIn": "2026-09",
+    "word": "detoother",
+    "label": "detoother, n.",
+    "url": "https://www.oed.com/dictionary/detoother_n?tab=meaning_and_use&tl=true#1631046230"
+  },
+  {
+    "varietyId": "east-african",
+    "addedIn": "2026-09",
+    "word": "East African English",
+    "label": "East African English, n. and adj.",
+    "url": "https://www.oed.com/dictionary/east-african-english_n?tab=meaning_and_use&tl=true#1630443000"
+  },
+  {
+    "varietyId": "east-african",
+    "addedIn": "2026-09",
+    "word": "Kenyan English",
+    "label": "Kenyan English, adj. and n.",
+    "url": "https://www.oed.com/dictionary/kenyan-english_adj?tab=meaning_and_use&tl=true#1630624450"
+  },
+  {
+    "varietyId": "east-african",
+    "addedIn": "2026-09",
+    "word": "muchomo",
+    "label": "muchomo, n.",
+    "url": "https://www.oed.com/dictionary/muchomo_n?tab=meaning_and_use&tl=true#1631574390"
+  },
+  {
+    "varietyId": "east-african",
+    "addedIn": "2026-09",
+    "word": "Tanzanian English",
+    "label": "Tanzanian English, n. and adj.",
+    "url": "https://www.oed.com/dictionary/tanzanian-english_n?tab=meaning_and_use&tl=true#1630636010"
+  },
+  {
+    "varietyId": "east-african",
+    "addedIn": "2026-09",
+    "word": "Ugandan English",
+    "label": "Ugandan English, n. and adj.",
+    "url": "https://www.oed.com/dictionary/ugandan-english_n?tab=meaning_and_use&tl=true#1631042120"
+  },
+  {
+    "varietyId": "new-zealand",
+    "addedIn": "2026-09",
+    "word": "Crate Day",
+    "label": "Crate Day, n.",
+    "url": "https://www.oed.com/dictionary/crate-day_n?tab=meaning_and_use&tl=true#1631986160"
+  },
+  {
+    "varietyId": "new-zealand",
+    "addedIn": "2026-09",
+    "word": "hospo",
+    "label": "hospo, n.",
+    "url": "https://www.oed.com/dictionary/hospo_n?tab=meaning_and_use&tl=true#1631948650"
+  },
+  {
+    "varietyId": "new-zealand",
+    "addedIn": "2026-09",
+    "word": "streety",
+    "label": "streety, n.",
+    "url": "https://www.oed.com/dictionary/streety_n?tab=meaning_and_use&tl=true#1632542930"
+  },
+  {
+    "varietyId": "new-zealand",
+    "addedIn": "2026-09",
+    "word": "unco",
+    "label": "unco, adj./2 and n./2",
+    "url": "https://www.oed.com/dictionary/unco_adj2?tab=meaning_and_use&tl=true#1632025980"
+  },
+  {
+    "varietyId": "new-zealand",
+    "addedIn": "2026-09",
+    "word": "whakapapa",
+    "label": "whakapapa, v.",
+    "url": "https://www.oed.com/dictionary/whakapapa_v?tab=meaning_and_use&tl=true#1632552020"
+  },
+  {
+    "varietyId": "new-zealand",
+    "addedIn": "2026-09",
+    "word": "New Zealand English",
+    "label": "New Zealand English, n. and adj.",
+    "url": "https://www.oed.com/dictionary/new-zealand-english_n?tab=meaning_and_use&tl=true#1631789870"
+  },
+  {
+    "varietyId": "welsh",
+    "addedIn": "2026-09",
+    "word": "bachgen",
+    "label": "bachgen, n.",
+    "url": "https://www.oed.com/dictionary/bachgen_n?tab=meaning_and_use&tl=true#1629557560"
+  },
+  {
+    "varietyId": "welsh",
+    "addedIn": "2026-09",
+    "word": "boys bach",
+    "label": "boys bach, n. and int.",
+    "url": "https://www.oed.com/dictionary/boys-bach_n?tab=meaning_and_use&tl=true#1630534710"
+  },
+  {
+    "varietyId": "welsh",
+    "addedIn": "2026-09",
+    "word": "Bwbach",
+    "label": "Bwbach, n.",
+    "url": "https://www.oed.com/dictionary/bwbach_n?tab=meaning_and_use&tl=true#1629920990"
+  },
+  {
+    "varietyId": "welsh",
+    "addedIn": "2026-09",
+    "word": "twpsyn",
+    "label": "twpsyn, n.",
+    "url": "https://www.oed.com/dictionary/twpsyn_n?tab=meaning_and_use&tl=true#1629677480"
+  }
+]

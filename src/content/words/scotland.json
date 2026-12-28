@@ -6,12 +6,42 @@
     "addedIn": "2026-06",
     "status": "new-entry",
     "gloss": "Edinburgh’s chip-shop sauce: brown sauce thinned with malt vinegar.",
-    "backstory": "A local condiment now with its own dictionary entry.",
+    "backstory": "The term can cover several chip-shop condiments. Edinburgh has its own brown-sauce version.",
     "tags": ["Food"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=chippy%20sauce"
+      "url": "https://www.oed.com/dictionary/chippy-sauce_n?tab=meaning_and_use&tl=true#1650556800100"
+    },
+    "wiktionaryTitle": "chippy sauce"
+  },
+  {
+    "id": "crow-road",
+    "word": "crow road",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "The shortest route between two places. In “take the crow road”, a way of talking about dying.",
+    "backstory": "Iain Banks helped popularise the latter meaning with his 1992 novel The Crow Road.",
+    "tags": ["Scots"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/crow-road_n?tab=meaning_and_use&tl=true#1651340770"
     }
+  },
+  {
+    "id": "gowp",
+    "word": "gowp",
+    "partOfSpeech": "verb",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "To pound, pulse or throb, as a heart or an aching body part does.",
+    "backstory": "You might say your head is gowping when it aches in waves.",
+    "tags": ["Scots"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/gowp_v?tab=meaning_and_use&tl=true#1650269180"
+    },
+    "wiktionaryTitle": "gowp"
   },
   {
     "id": "rowie",
@@ -24,8 +54,39 @@
     "tags": ["Food"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=rowie"
-    }
+      "url": "https://www.oed.com/dictionary/rowie_n?tab=meaning_and_use&tl=true#1650833940"
+    },
+    "wiktionaryTitle": "rowie"
+  },
+  {
+    "id": "scaffie",
+    "word": "scaffie",
+    "partOfSpeech": "adjective",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "Shabby or scruffy.",
+    "backstory": "This Scots adjective describes a person or thing that looks a bit worse for wear.",
+    "tags": ["Slang"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/scaffie_adj?tab=meaning_and_use&tl=true#1651333750"
+    },
+    "wiktionaryTitle": "scaffie"
+  },
+  {
+    "id": "scrunted",
+    "word": "scrunted",
+    "partOfSpeech": "adjective",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "Stunted or shrivelled, especially of a plant, or unusually short in stature.",
+    "backstory": "The OED traces the word back to the sixteenth century.",
+    "tags": ["Scots"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/scrunted_adj?tab=meaning_and_use&tl=true#1651213860"
+    },
+    "wiktionaryTitle": "scrunted"
   },
   {
     "id": "toorie",
@@ -33,26 +94,13 @@
     "partOfSpeech": "noun",
     "addedIn": "2026-06",
     "status": "new-entry",
-    "gloss": "The pom-pom on top of a tam o’ shanter.",
-    "backstory": "From Scots; one of nine Scottish English additions.",
+    "gloss": "A round Scottish cap with a bobble, or the bobble itself.",
+    "backstory": "An older Scots sense described something shaped like a tower or pinnacle.",
     "tags": ["Scots"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=toorie"
-    }
-  },
-  {
-    "id": "scaffie",
-    "word": "scaffie",
-    "partOfSpeech": "noun",
-    "addedIn": "2026-06",
-    "status": "new-entry",
-    "gloss": "A street cleaner or refuse collector.",
-    "backstory": "Scots slang; recorded in the June 2026 update.",
-    "tags": ["Slang"],
-    "source": {
-      "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=scaffie"
-    }
+      "url": "https://www.oed.com/dictionary/toorie_n?tab=meaning_and_use&tl=true#1650027820"
+    },
+    "wiktionaryTitle": "toorie"
   }
 ]

@@ -31,14 +31,6 @@ export const COUNTRIES: readonly Country[] = [
     flagEmoji: "🇧🇲",
   },
   {
-    id: "korea",
-    name: "South Korea",
-    varietyId: "korean",
-    isoCodes: ["kr"],
-    flagCodes: ["kr"],
-    flagEmoji: "🇰🇷",
-  },
-  {
     id: "australia",
     name: "Australia",
     varietyId: "australian",
@@ -106,7 +98,7 @@ export const COUNTRIES: readonly Country[] = [
     id: "east-africa",
     name: "East Africa",
     varietyId: "east-african",
-    isoCodes: ["ke", "tz", "ug"],
+    isoCodes: ["ke", "tz", "ug", "et", "er"],
     flagCodes: ["ke"],
     flagEmoji: "🇰🇪",
   },
@@ -117,6 +109,14 @@ export const COUNTRIES: readonly Country[] = [
     isoCodes: ["tt", "jm", "bb", "bs", "bz", "gy", "lc", "vc", "gd", "kn", "ag", "dm"],
     flagCodes: ["tt"],
     flagEmoji: "🇹🇹",
+  },
+  {
+    id: "south-africa",
+    name: "South Africa",
+    varietyId: "south-african",
+    isoCodes: ["za"],
+    flagCodes: ["za"],
+    flagEmoji: "🇿🇦",
   },
   {
     id: "us",

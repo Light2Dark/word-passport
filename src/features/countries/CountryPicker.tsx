@@ -13,14 +13,8 @@ export function CountryPicker({ value, onValueChange }: CountryPickerProps) {
   const selected = value ? catalog.getCountry(value) : undefined;
 
   return (
-    <div className="flex max-w-[360px] min-w-[230px] flex-1 basis-[250px] flex-col gap-0.5 rounded-2xl border-2 border-ink bg-card px-3.5 pt-2.5 pb-2.5 shadow-pop focus-within:outline-[3px] focus-within:outline-offset-2 focus-within:outline-blue/40">
-      <label
-        htmlFor="country-picker"
-        className="font-mono text-[9.5px] leading-none font-bold tracking-[0.14em] text-muted uppercase"
-      >
-        Your country
-      </label>
-      <div className="relative flex items-center gap-2">
+    <div className="flex max-w-[360px] min-w-[230px] flex-1 basis-[250px] items-center rounded-2xl border-2 border-ink bg-card px-3.5 py-2 shadow-pop focus-within:outline-[3px] focus-within:outline-offset-2 focus-within:outline-blue/40">
+      <div className="relative flex w-full items-center gap-2">
         {selected ? (
           <Flag codes={selected.flagCodes} emoji={selected.flagEmoji} className="text-[21px]" />
         ) : (
@@ -28,6 +22,7 @@ export function CountryPicker({ value, onValueChange }: CountryPickerProps) {
         )}
         <select
           id="country-picker"
+          aria-label="Country"
           value={value ?? ""}
           onChange={(event) => {
             if (event.target.value) {

@@ -10,8 +10,9 @@
     "tags": ["Kiwi tradition"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=Crate%20Day"
-    }
+      "url": "https://www.oed.com/dictionary/crate-day_n?tab=meaning_and_use&tl=true#1631986160"
+    },
+    "wiktionaryTitle": "Crate Day"
   },
   {
     "id": "hospo",
@@ -24,8 +25,9 @@
     "tags": ["Clipped word"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=hospo"
-    }
+      "url": "https://www.oed.com/dictionary/hospo_n?tab=meaning_and_use&tl=true#1631948650"
+    },
+    "wiktionaryTitle": "hospo"
   },
   {
     "id": "streety",
@@ -38,8 +40,9 @@
     "tags": ["Slang"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=streety"
-    }
+      "url": "https://www.oed.com/dictionary/streety_n?tab=meaning_and_use&tl=true#1632542930"
+    },
+    "wiktionaryTitle": "streety"
   },
   {
     "id": "unco",
@@ -47,26 +50,43 @@
     "partOfSpeech": "adj. & noun",
     "addedIn": "2026-09",
     "status": "new-entry",
-    "gloss": "Clumsy or awkward, all elbows and knees — from “uncoordinated”.",
-    "backstory": "Recorded from 1984; shared with Australian English and usually said with affection.",
+    "gloss": "Clumsy or uncoordinated. As a noun, a physically awkward person.",
+    "backstory": "A shortening of “uncoordinated” shared with Australian English.",
     "tags": ["Said with affection"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=unco"
-    }
+      "url": "https://www.oed.com/dictionary/unco_adj2?tab=meaning_and_use&tl=true#1632025980"
+    },
+    "wiktionaryTitle": "unco"
   },
   {
     "id": "whakapapa",
     "word": "whakapapa",
-    "partOfSpeech": "verb & noun",
+    "partOfSpeech": "verb",
     "addedIn": "2026-09",
     "status": "new-entry",
-    "gloss": "To trace your ancestry or recite your lineage; also the genealogy itself.",
-    "backstory": "The noun dates to 1880; the verb, first recorded in 1990, is new to the OED.",
+    "gloss": "To trace or recite a person’s lineage.",
+    "backstory": "The older Māori noun names the genealogy itself. The verb entered the OED in this update.",
     "tags": ["Māori loanword"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=whakapapa"
-    }
+      "url": "https://www.oed.com/dictionary/whakapapa_v?tab=meaning_and_use&tl=true#1632552020"
+    },
+    "wiktionaryTitle": "whakapapa"
+  },
+  {
+    "id": "new-zealand-english",
+    "word": "New Zealand English",
+    "partOfSpeech": "noun & adjective",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "The English spoken and written in New Zealand, or relating to that variety.",
+    "backstory": "The OED also records “Kiwi” as a colloquial name for the variety.",
+    "tags": ["Language"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/new-zealand-english_n?tab=meaning_and_use&tl=true#1631789870"
+    },
+    "wiktionaryTitle": "New Zealand English"
   }
 ]

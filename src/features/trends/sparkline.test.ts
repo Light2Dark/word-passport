@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { buildSparklineGeometry, trendValues } from "./sparkline";
+import { buildSparklineGeometry } from "./sparkline";
 
 describe("buildSparklineGeometry", () => {
   const values = [0, 50, 100];
@@ -33,17 +33,5 @@ describe("buildSparklineGeometry", () => {
 
   it("requires at least two values", () => {
     expect(() => buildSparklineGeometry([1], { width: 100, height: 40 })).toThrow(/two values/);
-  });
-});
-
-describe("trendValues", () => {
-  it("sorts points by month", () => {
-    expect(
-      trendValues([
-        { month: 3, views: 30 },
-        { month: 1, views: 10 },
-        { month: 2, views: 20 },
-      ]),
-    ).toEqual([10, 20, 30]);
   });
 });

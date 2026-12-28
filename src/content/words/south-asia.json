@@ -1,31 +1,18 @@
 [
   {
-    "id": "karahi",
-    "word": "karahi",
+    "id": "affectee",
+    "word": "affectee",
     "partOfSpeech": "noun",
     "addedIn": "2026-06",
     "status": "new-entry",
-    "gloss": "A deep cooking pot — and the curry cooked and served in it.",
-    "backstory": "From Urdu and Hindi; also spelled kadai.",
-    "tags": ["Food"],
+    "gloss": "Someone harmed or otherwise affected by an event or decision.",
+    "backstory": "The word is now chiefly used in Pakistani English.",
+    "tags": ["Public life"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=karahi"
-    }
-  },
-  {
-    "id": "nihari",
-    "word": "nihari",
-    "partOfSpeech": "noun",
-    "addedIn": "2026-06",
-    "status": "new-entry",
-    "gloss": "A slow-cooked meat stew, traditionally eaten for breakfast.",
-    "backstory": "From Urdu; one of 11 South Asian English additions.",
-    "tags": ["Food"],
-    "source": {
-      "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=nihari"
-    }
+      "url": "https://www.oed.com/dictionary/affectee_n?tab=meaning_and_use&tl=true#1547474380"
+    },
+    "wiktionaryTitle": "affectee"
   },
   {
     "id": "alpana",
@@ -38,21 +25,128 @@
     "tags": ["Art"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=alpana"
-    }
+      "url": "https://www.oed.com/dictionary/alpana_n?tab=meaning_and_use&tl=true#1529312660"
+    },
+    "wiktionaryTitle": "alpana"
   },
   {
-    "id": "out-of-station",
-    "word": "out of station",
-    "partOfSpeech": "phrase",
+    "id": "chapan",
+    "word": "chapan",
+    "partOfSpeech": "noun",
     "addedIn": "2026-06",
     "status": "new-entry",
-    "gloss": "Away from home or out of town.",
-    "backstory": "Indian English; also heard in East and West Africa.",
-    "tags": ["Phrase"],
+    "gloss": "A long robe or coat traditionally worn in parts of Central and South Asia.",
+    "backstory": "The garment is also associated with traditional dress in Afghanistan.",
+    "tags": ["Clothing"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=out%20of%20station"
-    }
+      "url": "https://www.oed.com/dictionary/chapan_n?tab=meaning_and_use&tl=true#1497996470"
+    },
+    "wiktionaryTitle": "chapan"
+  },
+  {
+    "id": "chapkan",
+    "word": "chapkan",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "A long, close-fitting coat with buttons down the front.",
+    "backstory": "It is associated with men’s dress in northern India and Pakistan.",
+    "tags": ["Clothing"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/chapkan_n?tab=meaning_and_use&tl=true#1548631000"
+    },
+    "wiktionaryTitle": "chapkan"
+  },
+  {
+    "id": "karahi",
+    "word": "karahi",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "A deep cooking pot — and the curry cooked and served in it.",
+    "backstory": "From Urdu and Hindi; also spelled kadai.",
+    "tags": ["Food"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/karahi_n?tab=meaning_and_use&tl=true#1548096610"
+    },
+    "wiktionaryTitle": "karahi"
+  },
+  {
+    "id": "nazim",
+    "word": "Nazim",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "A Mughal provincial governor or, in modern Pakistan, the head of a local council.",
+    "backstory": "An old administrative title found a new use in elected local government.",
+    "tags": ["Public life"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/nazim_n?tab=meaning_and_use&tl=true#1547886430"
+    },
+    "wiktionaryTitle": "nazim"
+  },
+  {
+    "id": "nihari",
+    "word": "nihari",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "A slow-cooked meat stew, traditionally eaten for breakfast.",
+    "backstory": "Its name goes back to a word for breakfast, even though the stew takes hours to cook.",
+    "tags": ["Food"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/nihari_n?tab=meaning_and_use&tl=true#1547421050"
+    },
+    "wiktionaryTitle": "nihari"
+  },
+  {
+    "id": "public-call-office",
+    "word": "public call office",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "A place where the public can make telephone calls, or the public phone itself.",
+    "backstory": "In India and Pakistan the name is also familiar in its abbreviated form, PCO.",
+    "tags": ["Telecoms"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/public-call-office_n?tab=meaning_and_use&tl=true#1547715330100"
+    },
+    "wikipediaTitle": "Telephone booth"
+  },
+  {
+    "id": "shutki",
+    "word": "shutki",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "Dried fish used in Bengali cooking.",
+    "backstory": "Drying preserves the fish and gives it a strong, concentrated flavour.",
+    "tags": ["Food"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/shutki_n?tab=meaning_and_use&tl=true#1529288650"
+    },
+    "wiktionaryTitle": "shutki"
+  },
+  {
+    "id": "upazila",
+    "word": "upazila",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "An administrative subdivision of a district in Bangladesh.",
+    "backstory": "The name belongs to the level of local administration just below a district.",
+    "tags": ["Public life"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/upazila_n?tab=meaning_and_use&tl=true#1548251130"
+    },
+    "wiktionaryTitle": "upazila"
   }
 ]

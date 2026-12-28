@@ -1,16 +1,46 @@
 [
   {
+    "id": "canboulay",
+    "word": "Canboulay",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "Nineteenth-century Trinidadian festivities celebrating emancipation.",
+    "backstory": "A precursor to Trinidad and Tobago’s Carnival, remembered today through historical re-enactment.",
+    "tags": ["History"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/canboulay_n?tab=meaning_and_use&tl=true#1596608120"
+    },
+    "wiktionaryTitle": "Canboulay"
+  },
+  {
     "id": "douen",
     "word": "douen",
     "partOfSpeech": "noun",
     "addedIn": "2026-09",
     "status": "new-entry",
     "gloss": "A folk spirit: the ghost of a child who died before baptism, said to lure children into the forest.",
-    "backstory": "From Trinidad and Tobago folklore; a variant of Spanish duende.",
+    "backstory": "Its name may be linked to Spanish “duende”, Efik “dwen”, or both.",
     "tags": ["Folklore"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=douen"
+      "url": "https://www.oed.com/dictionary/douen_n?tab=meaning_and_use&tl=true#1629466300"
+    },
+    "wiktionaryTitle": "douen"
+  },
+  {
+    "id": "hornerman",
+    "word": "hornerman",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "An unfaithful man, or a man seeing someone else’s partner.",
+    "backstory": "Recorded in Trinidad and Tobago since 1975.",
+    "tags": ["Trinidad & Tobago"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/hornerman_n?tab=meaning_and_use&tl=true#1552120650"
     }
   },
   {
@@ -24,36 +54,39 @@
     "tags": ["Folklore"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=jablesse"
-    }
+      "url": "https://www.oed.com/dictionary/jablesse_n?tab=meaning_and_use&tl=true#1560456150"
+    },
+    "wiktionaryTitle": "jablesse"
   },
   {
-    "id": "vex-money",
-    "word": "vex money",
+    "id": "nana",
+    "word": "nana",
     "partOfSpeech": "noun",
     "addedIn": "2026-09",
     "status": "new-entry",
-    "gloss": "Emergency money a woman keeps tucked away for a rainy day.",
-    "backstory": "Recorded in Caribbean English for decades; now in the OED.",
-    "tags": ["Everyday"],
+    "gloss": "One’s mother’s father, or a familiar way to address him.",
+    "backstory": "Borrowed from Hindi and used in both South Asia and the Caribbean.",
+    "tags": ["Family"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=vex%20money"
-    }
+      "url": "https://www.oed.com/dictionary/nana_n3?tab=meaning_and_use&tl=true#1630356720"
+    },
+    "wiktionaryTitle": "nana"
   },
   {
-    "id": "hornerman",
-    "word": "hornerman",
+    "id": "nani",
+    "word": "nani",
     "partOfSpeech": "noun",
     "addedIn": "2026-09",
     "status": "new-entry",
-    "gloss": "An unfaithful man, or a man seeing someone else’s partner.",
-    "backstory": "Recorded in Trinidad and Tobago since 1975.",
-    "tags": ["Trinidad & Tobago"],
+    "gloss": "One’s mother’s mother, or a familiar way to address her.",
+    "backstory": "In Caribbean English it can also be a respectful way to address an older woman.",
+    "tags": ["Family"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=hornerman"
-    }
+      "url": "https://www.oed.com/dictionary/nani_n?tab=meaning_and_use&tl=true#1628401250"
+    },
+    "wiktionaryTitle": "nani"
   },
   {
     "id": "peanut-punch",
@@ -62,11 +95,42 @@
     "addedIn": "2026-09",
     "status": "new-entry",
     "gloss": "A rich, frothy peanut drink.",
-    "backstory": "A Christmas staple in Trinidad and across the Caribbean.",
+    "backstory": "Versions made with milk, peanuts or peanut butter, and spices are popular across the Caribbean.",
     "tags": ["Food"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=peanut%20punch"
-    }
+      "url": "https://www.oed.com/dictionary/peanut-punch_n?tab=meaning_and_use&tl=true#1552147870100"
+    },
+    "wiktionaryTitle": "peanut punch"
+  },
+  {
+    "id": "trinbagonian",
+    "word": "Trinbagonian",
+    "partOfSpeech": "adjective & noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "From Trinidad and Tobago, or a person from the country.",
+    "backstory": "The blend fits both island names into a single word.",
+    "tags": ["Places"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/trinbagonian_adj?tab=meaning_and_use&tl=true#1560500690"
+    },
+    "wiktionaryTitle": "Trinbagonian"
+  },
+  {
+    "id": "vex-money",
+    "word": "vex money",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-09",
+    "status": "new-entry",
+    "gloss": "Emergency money a woman keeps tucked away for a rainy day.",
+    "backstory": "The term is also recorded in Nigerian English.",
+    "tags": ["Everyday"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/vex-money_n?tab=meaning_and_use&tl=true#1671325420"
+    },
+    "wiktionaryTitle": "vex money"
   }
 ]

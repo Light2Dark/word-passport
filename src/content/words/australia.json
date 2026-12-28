@@ -1,5 +1,65 @@
 [
   {
+    "id": "branch-stacking",
+    "word": "branch stacking",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "Signing up members to a political party branch to swing an internal vote.",
+    "backstory": "The tactic can determine who gets selected to stand for the party.",
+    "tags": ["Politics"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/branch-stacking_n?tab=meaning_and_use&tl=true#1628927100100"
+    },
+    "wiktionaryTitle": "branch stacking"
+  },
+  {
+    "id": "checkout-chick",
+    "word": "checkout chick",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "An informal term for a woman or girl who works a shop checkout.",
+    "backstory": "“Chick” gives this job title a distinctly casual register.",
+    "tags": ["Work"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/check-out-chick_n?tab=meaning_and_use&tl=true#1631042770100"
+    },
+    "wiktionaryTitle": "checkout chick"
+  },
+  {
+    "id": "dishlicker",
+    "word": "dishlicker",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "A racing greyhound.",
+    "backstory": "An Australian racing nickname recorded in print by the 1970s.",
+    "tags": ["Sport"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/dishlicker_n?tab=meaning_and_use&tl=true#1470574880"
+    },
+    "wiktionaryTitle": "dishlicker"
+  },
+  {
+    "id": "donkey-vote",
+    "word": "donkey vote",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "A preferential vote that ranks candidates straight down the ballot paper.",
+    "backstory": "An older Tasmanian use referred to the extra voting power of property owners.",
+    "tags": ["Politics"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/donkey-vote_n?tab=meaning_and_use&tl=true#1628917940"
+    },
+    "wiktionaryTitle": "donkey vote"
+  },
+  {
     "id": "doover",
     "word": "doover",
     "partOfSpeech": "noun",
@@ -10,7 +70,97 @@
     "tags": ["Slang"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=doover"
+      "url": "https://www.oed.com/dictionary/doover_n2?tab=meaning_and_use&tl=true#1628985460"
+    },
+    "wiktionaryTitle": "doover"
+  },
+  {
+    "id": "flannie",
+    "word": "flannie",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "A flannel shirt.",
+    "backstory": "Often made up in checks, it takes its nickname from flannel or flannelette.",
+    "tags": ["Clipped word"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/flannie_n?tab=meaning_and_use&tl=true#1628861670"
+    },
+    "wiktionaryTitle": "flannie"
+  },
+  {
+    "id": "flog",
+    "word": "flog",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "An insult for someone considered useless or obnoxious.",
+    "backstory": "The OED traces an earlier sense for an overly studious person to Australian universities.",
+    "tags": ["Slang"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/flog_n?tab=meaning_and_use&tl=true#1631043090"
+    },
+    "wiktionaryTitle": "flog"
+  },
+  {
+    "id": "grey-nomad",
+    "word": "grey nomad",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "A retiree touring Australia in a caravan or camper.",
+    "backstory": "A sun-seeking migration with its own dictionary entry.",
+    "tags": ["Lifestyle"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/grey-nomad_n?tab=meaning_and_use&tl=true#1631055250100"
+    },
+    "wiktionaryTitle": "grey nomad"
+  },
+  {
+    "id": "horse-doovers",
+    "word": "horse doovers",
+    "partOfSpeech": "plural noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "Small savoury bites served before a meal.",
+    "backstory": "A playful English rendering of the French “hors d’œuvres”.",
+    "tags": ["Food"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/horse-doovers_n?tab=meaning_and_use&tl=true#1628988760"
+    },
+    "wiktionaryTitle": "horse doovers"
+  },
+  {
+    "id": "kafoops",
+    "word": "Kafoops",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "A made-up surname for someone whose real name is unknown, forgotten or beside the point.",
+    "backstory": "Mrs Kafoops also appears as a stock name for a snooty woman.",
+    "tags": ["Humour"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/kafoops_n?tab=meaning_and_use&tl=true#1628779040"
+    },
+    "wiktionaryTitle": "Kafoops"
+  },
+  {
+    "id": "love-job",
+    "word": "love job",
+    "partOfSpeech": "noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "A job done as a favour, without payment.",
+    "backstory": "The phrase might describe a tradesperson fixing something for a friend.",
+    "tags": ["Work"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/love-job_n?tab=factsheet&tl=true#1628777820"
     }
   },
   {
@@ -24,8 +174,24 @@
     "tags": ["Wildlife"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=saltie"
-    }
+      "url": "https://www.oed.com/dictionary/saltie_n?tab=factsheet&tl=true#1628778270"
+    },
+    "wiktionaryTitle": "saltie"
+  },
+  {
+    "id": "scungies",
+    "word": "scungies",
+    "partOfSpeech": "plural noun",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "Close-fitting swimming trunks or the briefs worn with some school sports uniforms.",
+    "backstory": "The word once also meant shabby or worn-out clothes.",
+    "tags": ["Clothing"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/scungies_n?tab=meaning_and_use&tl=true#1628861370"
+    },
+    "wiktionaryTitle": "scungies"
   },
   {
     "id": "snot-block",
@@ -38,7 +204,22 @@
     "tags": ["Food"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=snot%20block"
+      "url": "https://www.oed.com/dictionary/snot-block_n?tl=true"
+    },
+    "wiktionaryTitle": "snot block"
+  },
+  {
+    "id": "to-arc-up",
+    "word": "to arc up",
+    "partOfSpeech": "phrasal verb",
+    "addedIn": "2026-06",
+    "status": "new-entry",
+    "gloss": "To get worked up, angry or hostile.",
+    "backstory": "The image is of an engine revving as someone loses their temper.",
+    "tags": ["Slang"],
+    "source": {
+      "dictionary": "oed",
+      "url": "https://www.oed.com/dictionary/to-arc-up_x?tab=meaning_and_use&tl=true#1631042850100"
     }
   },
   {
@@ -52,35 +233,8 @@
     "tags": ["Phrase"],
     "source": {
       "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=yeah%20nah"
-    }
-  },
-  {
-    "id": "flannie",
-    "word": "flannie",
-    "partOfSpeech": "noun",
-    "addedIn": "2026-06",
-    "status": "new-entry",
-    "gloss": "A flannel shirt.",
-    "backstory": "One of 17 Australian words added in the June 2026 update.",
-    "tags": ["Clipped word"],
-    "source": {
-      "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=flannie"
-    }
-  },
-  {
-    "id": "grey-nomad",
-    "word": "grey nomad",
-    "partOfSpeech": "noun",
-    "addedIn": "2026-06",
-    "status": "new-entry",
-    "gloss": "A retiree touring Australia in a caravan or camper.",
-    "backstory": "A sun-seeking migration with its own dictionary entry.",
-    "tags": ["Lifestyle"],
-    "source": {
-      "dictionary": "oed",
-      "url": "https://www.oed.com/search/dictionary/?scope=Entries&q=grey%20nomad"
-    }
+      "url": "https://www.oed.com/dictionary/yeah-nah_adv?tab=meaning_and_use&tl=true#1628990680"
+    },
+    "wiktionaryTitle": "yeah nah"
   }
 ]
