@@ -61,7 +61,7 @@ export function CountryView({ country }: CountryViewProps) {
           </h3>
           <p className="mt-2 max-w-xl text-sm leading-relaxed text-ink-soft">
             Dictionaries only record words that have been in use for a while, and only some
-            varieties were updated this year. Try another place below.
+            varieties were updated this year. Try another place above.
           </p>
         </div>
       )}

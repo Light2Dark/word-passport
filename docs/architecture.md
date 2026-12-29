@@ -1,8 +1,9 @@
 # Architecture
 
 Word Passport is a static site. Every page is built from committed content; nothing is fetched at
-runtime except flag images and fonts (fonts are self-hosted via Fontsource; flags come from
-flagcdn.com with an emoji fallback).
+runtime except flag images, pronunciation audio and fonts (fonts are self-hosted via Fontsource;
+flags come from flagcdn.com with an emoji fallback; pronunciation clips stream from OED audio
+URLs).
 
 ## Layers
 
@@ -16,7 +17,7 @@ flagcdn.com with an emoji fallback).
 │ components/ui            Button styles, Container, Flag             │
 ├─────────────────────────────────────────────────────────────────────┤
 │ content/                 schema (Zod) → catalog (read model)        │
-│   countries · varieties · words/*.json · trends.json                │
+│   countries · varieties · words/*.json · trends/pronunciations     │
 ├─────────────────────────────────────────────────────────────────────┤
 │ lib/                     cn, CSS vars, geo guessing                 │
 └─────────────────────────────────────────────────────────────────────┘
@@ -43,9 +44,12 @@ inside the app, while keeping the same canonical URL.
 ```ts
 Country  { id, name, isoCodes[], flagCodes[], flagEmoji, varietyId }
 Variety  { id, label, accent, accentSoft, release: { label, url } }
+WordSource { dictionary, url, label? }
 WordEntry{ id, word, partOfSpeech, addedIn, status, gloss, backstory, tags[],
-           source: { dictionary, url }, wiktionaryTitle?, wikipediaTitle? }
-Word     = WordEntry & { countryId, trend: TrendSeries | null }
+           source: WordSource, additionalSources?: WordSource[],
+           wiktionaryTitle?, wikipediaTitle? }
+EntryPronunciation { headword, accents[{ accent, ipa, respelling?, audioUrl? }] }
+Word     = WordEntry & { countryId, trend: TrendSeries | null, pronunciation: EntryPronunciation | null }
 TrendSeries { source: "wiktionary-pageviews" | "wikipedia-pageviews", title, year, points[{ month, views }], fetchedAt }
 ```
 
@@ -57,34 +61,35 @@ and throws on:
 - an ISO code mapped to two places
 - a word file with no country, or two files for one country
 - trend data for an unknown word or one that names a title other than the word’s mapping for that source
+- pronunciation data for an unknown OED entry
 
 Development and tests validate the catalog at module load. The production build validates the
 same source files and embeds a snapshot that the browser indexes.
 
 ### Why places and varieties are separate
 
-The seven words from the Caribbean update are largely Trinidadian; East African English spans
+The nine words from the Caribbean update are largely Trinidadian; East African English spans
 Kenya, Tanzania and Uganda; "Malaysia & Singapore" is one OED variety. Modelling `Country` as the
 thing visitors pick and `Variety` as what the OED calls it keeps labels honest without making
 visitors pick a linguistics term. `Country.isoCodes` powers location detection: any covered
 country code resolves to its place (e.g. `ke`, `tz`, `ug` → East Africa).
 
-Wales and Scotland have empty `isoCodes` because IP geolocation only reports `GB`; the browser
-guess returns nothing for them, which is honest. An edge header could later map constituent
-regions if the host provides it.
+Wales and Scotland have empty `isoCodes` because browser locale detection only reports `GB`; the
+browser guess returns nothing for them, which is honest. An edge header could later map
+constituent regions if the host provides it.
 
 ## Content lifecycle
 
 ```text
-dictionary releases ──► ingest candidates ──► editorial overlay ──► trend enrichment ──► catalog
-   (OED, M-W, …)         scripts/ingest-*      src/content/words   scripts/fetch-*     src/content/index.ts
+OED releases ──► ingest candidates ──► editorial overlay ──► trend/pronunciation enrichment ──► catalog
+                scripts/ingest-oed.ts  src/content/words   scripts/fetch-*.ts              src/content/index.ts
 ```
 
 1. **Candidates** (`npm run content:ingest`) caches OED release pages in `data/raw/`.
    It joins the World English lists to each release’s official New Word Entries list using the
-   dictionary-entry URLs. This keeps revised senses out and preserves the regional groupings.
-   The U.S. selection uses explicit usage labels in the main new-entry lists where those labels
-   are visible. The output is `data/candidates/oed-2026.json`.
+   dictionary-entry URLs. This filters the roundups to entries OED lists there and preserves the
+   regional groupings. The U.S. selection uses explicit usage labels in the main new-entry lists
+   where those labels are visible. The output is `data/candidates/oed-2026.json`.
 2. **Editorial** lives in `src/content/words/*.json`. Each entry gets an original gloss and
    backstory, a direct source link, and an English Wiktionary entry title when there is a match.
    `npm run content:review` generates one sheet from the editorial files.
@@ -119,7 +124,8 @@ dictionary releases ──► ingest candidates ──► editorial overlay ─�
 
 `detectCountry()` tries ISO codes from locale region tags first (`en-NZ` → `nz`), then a curated
 time-zone table (`Asia/Kolkata` → `in` → South Asia). It is pure and covered by tests with
-injected signals. `HomePage` memoizes the browser read; `/c/:id` bypasses it entirely.
+injected signals. `HomePage` reads the browser guess through `useSyncExternalStore`; `/c/:id`
+bypasses it entirely.
 
 ## Styling
 

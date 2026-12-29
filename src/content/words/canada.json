@@ -5,7 +5,7 @@
     "partOfSpeech": "noun",
     "addedIn": "2026-06",
     "status": "new-entry",
-    "gloss": "A curling bonspiel with cash prizes.",
+    "gloss": "A competition or tournament held for cash prizes.",
     "backstory": "Canadian English; curling’s answer to a prize tournament.",
     "tags": ["Sport"],
     "source": {
@@ -77,10 +77,10 @@
   {
     "id": "point-form",
     "word": "point form",
-    "partOfSpeech": "noun & adverb",
+    "partOfSpeech": "noun & adjective",
     "addedIn": "2026-06",
     "status": "new-entry",
-    "gloss": "In bullet points.",
+    "gloss": "Information set out as a bulleted list; as an adjective, in bullet points.",
     "backstory": "A Canadian classroom staple.",
     "tags": ["Canadian English"],
     "source": {

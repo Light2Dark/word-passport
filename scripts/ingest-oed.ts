@@ -48,18 +48,24 @@ for (const release of OED_RELEASES) {
       throw new Error(`Unmapped OED variety: ${group.varietyLabel}`);
     }
     for (const entry of group.entries) {
-      // The June roundup links this entry to “scungies” by mistake.
       const url = new URL(
+        // The June roundup links these entries to the wrong OED entries.
         release.id === "2026-06" && entry.headword === "snot block"
           ? "https://www.oed.com/dictionary/snot-block_n"
           : entry.url,
       );
-      if (officialPaths.has(url.pathname)) {
+      let officialPath = url.pathname;
+      if (release.id === "2026-06" && entry.headword === "doover") {
+        url.pathname = "/dictionary/doover_n2";
+        officialPath = "/dictionary/doover_n";
+      }
+      if (officialPaths.has(officialPath)) {
         url.searchParams.set("tl", "true");
         candidates.push({
           varietyId,
           addedIn: release.id,
-          word: entry.headword,
+          // The roundup capitalizes this headword; OED lists it in lowercase.
+          word: entry.headword === "Azmari" ? "azmari" : entry.headword,
           label: entry.label,
           url: url.href,
         });
