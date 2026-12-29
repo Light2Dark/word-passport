@@ -66,7 +66,7 @@
     "addedIn": "2026-06",
     "status": "new-entry",
     "gloss": "A thingummy: the word for whatever-it-is when you can’t remember its name.",
-    "backstory": "From “dooverlackie” — the classic Australian placeholder.",
+    "backstory": "Probably an alteration of “doofer” (from “do for”), an older placeholder word.",
     "tags": ["Slang"],
     "source": {
       "dictionary": "oed",
@@ -82,7 +82,7 @@
     "status": "new-entry",
     "gloss": "A flannel shirt.",
     "backstory": "Often made up in checks, it takes its nickname from flannel or flannelette.",
-    "tags": ["Clipped word"],
+    "tags": ["Australian English"],
     "source": {
       "dictionary": "oed",
       "url": "https://www.oed.com/dictionary/flannie_n?tab=meaning_and_use&tl=true#1628861670"
@@ -184,7 +184,7 @@
     "partOfSpeech": "plural noun",
     "addedIn": "2026-06",
     "status": "new-entry",
-    "gloss": "Close-fitting swimming trunks or the briefs worn with some school sports uniforms.",
+    "gloss": "Close-fitting swimming briefs, or the briefs worn with some school sports uniforms.",
     "backstory": "The word once also meant shabby or worn-out clothes.",
     "tags": ["Clothing"],
     "source": {
@@ -228,7 +228,7 @@
     "partOfSpeech": "adverb",
     "addedIn": "2026-06",
     "status": "new-entry",
-    "gloss": "Australian for “no” — or a resigned “fair enough”, depending on the tone.",
+    "gloss": "A context-dependent Australian response: “no”, a resigned “fair enough”, or a hesitant “yes, but…”.",
     "backstory": "Also common in New Zealand English; the meaning lives in the intonation.",
     "tags": ["Phrase"],
     "source": {

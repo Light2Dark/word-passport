@@ -5,8 +5,8 @@
     "partOfSpeech": "noun",
     "addedIn": "2026-03",
     "status": "new-entry",
-    "gloss": "A communal meal spread over banana leaves and eaten with the hands.",
-    "backstory": "An army tradition turned Filipino feast.",
+    "gloss": "A communal meal typically spread over banana leaves and eaten with the hands.",
+    "backstory": "Rooted in U.S. military slang, it became a Philippine military tradition and then a public feast.",
     "tags": ["Food"],
     "source": {
       "dictionary": "oed",
@@ -36,7 +36,7 @@
     "addedIn": "2026-03",
     "status": "new-entry",
     "gloss": "Grilled, marinated chicken — a Filipino barbecue staple.",
-    "backstory": "From Hiligaynon; best with rice and a vinegar dip.",
+    "backstory": "From Tagalog; the -asal comes from Spanish asar, “to grill or roast”.",
     "tags": ["Food"],
     "source": {
       "dictionary": "oed",
@@ -51,7 +51,7 @@
     "addedIn": "2026-03",
     "status": "new-entry",
     "gloss": "A market.",
-    "backstory": "From Tagalog; the word you’ll see on every jeepney route.",
+    "backstory": "A specific sense development of Spanish palenque, “enclosure”.",
     "tags": ["Tagalog loanword"],
     "source": {
       "dictionary": "oed",
@@ -79,7 +79,7 @@
     "word": "bolo knife",
     "partOfSpeech": "noun",
     "addedIn": "2026-03",
-    "status": "new-entry",
+    "status": "revised",
     "gloss": "A long Filipino chopping blade, or a similar knife.",
     "backstory": "The same name was used for military knives modelled on the Filipino blade.",
     "tags": ["Tools"],

@@ -16,7 +16,7 @@
   },
   {
     "id": "azmari",
-    "word": "Azmari",
+    "word": "azmari",
     "partOfSpeech": "noun",
     "addedIn": "2026-09",
     "status": "new-entry",
@@ -66,7 +66,7 @@
     "addedIn": "2026-09",
     "status": "new-entry",
     "gloss": "A person who pursues a romantic relationship for money.",
-    "backstory": "The related Ugandan verb “detooth” comes from a Luganda metaphor about pulling a tooth.",
+    "backstory": "The related Ugandan verb “detooth” is a calque of Luganda (o)kukuula, literally “to extract a tooth”.",
     "tags": ["Slang"],
     "source": {
       "dictionary": "oed",

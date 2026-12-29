@@ -20,7 +20,7 @@
     "partOfSpeech": "noun",
     "addedIn": "2026-06",
     "status": "new-entry",
-    "gloss": "Traditional Bengali folk art: patterns painted on floors and walls.",
+    "gloss": "Traditional Bengali folk art: patterns painted on floors and other flat surfaces.",
     "backstory": "From Bengali; still made for festivals.",
     "tags": ["Art"],
     "source": {
@@ -65,8 +65,8 @@
     "partOfSpeech": "noun",
     "addedIn": "2026-06",
     "status": "new-entry",
-    "gloss": "A deep cooking pot — and the curry cooked and served in it.",
-    "backstory": "From Urdu and Hindi; also spelled kadai.",
+    "gloss": "A bowl-shaped cooking pot with two handles — and the curry cooked and served in it.",
+    "backstory": "From Hindi; also spelled kadai.",
     "tags": ["Food"],
     "source": {
       "dictionary": "oed",
@@ -80,7 +80,7 @@
     "partOfSpeech": "noun",
     "addedIn": "2026-06",
     "status": "new-entry",
-    "gloss": "A Mughal provincial governor or, in modern Pakistan, the head of a local council.",
+    "gloss": "A Mughal provincial governor or, in modern Pakistan, the elected head of a local council.",
     "backstory": "An old administrative title found a new use in elected local government.",
     "tags": ["Public life"],
     "source": {
