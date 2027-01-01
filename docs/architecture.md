@@ -1,9 +1,10 @@
 # Architecture
 
-Word Passport is a static site. Every page is built from committed content; nothing is fetched at
-runtime except flag images, pronunciation audio and fonts (fonts are self-hosted via Fontsource;
-flags come from flagcdn.com with an emoji fallback; pronunciation clips stream from OED audio
-URLs).
+Word Passport is a static site. Every page is built from committed content. The only runtime network
+requests are flag images, pronunciation audio, fonts and the Cloudflare Web Analytics beacon. Fonts
+are self-hosted via Fontsource; flags come from flagcdn.com with an emoji fallback; pronunciation
+clips stream from OED audio URLs; Web Analytics is a cookieless pageview and Web Vitals beacon
+injected by Cloudflare Pages at deploy time, including on client-side route changes.
 
 ## Layers
 
