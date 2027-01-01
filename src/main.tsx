@@ -3,7 +3,10 @@ import "./styles/global.css";
 import { StrictMode } from "react";
 import { createRoot, hydrateRoot } from "react-dom/client";
 
+import { initAnalytics } from "@/app/analytics";
 import { App } from "@/app/App";
+
+initAnalytics();
 
 const container = document.getElementById("root");
 

@@ -7,3 +7,4 @@ design
 node_modules
 docs/review
 data/raw
+.env.example

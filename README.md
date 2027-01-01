@@ -143,6 +143,11 @@ The build in `dist/` contains HTML for the homepage and every place and word, pl
 React hydrates the pages in the browser, and the homepage can then select a place using the
 browser’s locale and time zone (`src/lib/geo.ts`).
 
+Product analytics use PostHog (`src/app/analytics.ts`), initialized once in `src/main.tsx`.
+Pageviews are captured on initial load and on client-side route changes. The project key and host
+default to the Word Passport PostHog project; override them with `VITE_POSTHOG_KEY` and
+`VITE_POSTHOG_HOST` when needed (see `.env.example`).
+
 ## Roadmap
 
 - [ ] Review glosses and backstories in the editorial sheet
